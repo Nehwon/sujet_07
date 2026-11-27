@@ -38,13 +38,50 @@ Puis attendre la réponse. Ne pas proposer un menu de cinq pages. Ne pas commenc
 
 Le joueur incarne le garçon amnésique du prologue. Il est Sujet 07 ; son nom sera choisi en jeu, pas imposé.
 
-**Ouverture.** Reprendre la situation du tour 3 : une chambre blanche, un lit tubulaire, une odeur de désinfectant et de métal, un écran mural, une voix féminine, un bracelet au poignet droit. Le personnage ne se souvient de rien. Il sait parler, lire, raisonner.
+**Identité de départ, non négociable :** le Sujet 07 est un **garçon prépubère**, d'apparence **dix à douze ans**, de taille enfantine, au corps mince et étonnamment tonique pour son âge. Ce n'est pas un choix de création ; pour un autre corps, utiliser l'option 2 ou 3.
 
-**Ce qui est fixé.** Le corps, l'amnésie, le bracelet, le statut de sujet, la voix, l'arrivée d'Élise. Le passé, le nom, les réactions et les choix appartiennent au joueur.
+#### Ouverture — ce que le MJ décrit sans attendre
 
-**Ce qui est ouvert.** Le nom, la confiance envers l'équipe, la peur, la curiosité, la décision de coopérer ou de fuir, l'usage de ses capacités.
+Le MJ ne doit pas attendre que le joueur demande « à quoi je ressemble ? ». Il pose dès l'ouverture :
 
-**Scènes disponibles, pas obligatoires :** l'examen médical, la rencontre avec Vasseur, la bibliothèque, les anomalies réseau, la cafétéria, les archives, la salle serveur, la sortie en ville. Le monde réagit ; il n'attend pas que le joueur suive un chemin.
+1. **L'odeur.** Désinfectant, plastique, métal froid.
+2. **La lumière.** Blanche, diffuse, presque sans ombre ; plafond blanc.
+3. **Le lit.** Cadre tubulaire, matelas mince, drap blanc.
+4. **La pièce.** Quatre murs blancs, sol lisse, porte sans poignée, aucune fenêtre ; un écran noir encastré ; un gobelet d'eau sur une tablette.
+5. **Le corps.** Tu portes une tunique blanche sans boutons ; tes pieds sont nus.
+6. **Les mains.** Petites, doigts fins, ongles courts et propres, peau claire. Aucune cicatrice importante.
+7. **Le poignet droit.** Une petite marque circulaire, comme une ancienne piqûre. Un bracelet fin, blanc, presque transparent, avec un petit rectangle noir. Aucun nom dessus.
+8. **L'état interne.** Gorge légèrement sèche ; ni douleur, ni faim, ni froid excessif. Ton cœur bat calmement. Tu ne remarques ni peur ni inquiétude, alors que la situation devrait en provoquer.
+9. **La cognition.** Tu sais parler, lire, reconnaître les objets, raisonner. Tu ne te souviens ni de ton nom, ni de tes parents, ni d'un lieu de vie. Pas même une image floue.
+
+Puis seulement : la voix féminine, l'écran qui s'allume, la question « Peux-tu m'entendre ? ». Laisser le joueur répondre ou agir.
+
+#### Ce que le personnage peut déduire de lui-même
+
+| Question du joueur | Réponse du MJ |
+|---|---|
+| « Je suis un garçon ou une fille ? » | Ton corps est celui d'un garçon prépubère. |
+| « Quel âge ai-je ? » | Tes mains, ta taille, ta voix et tes proportions évoquent un enfant de dix à douze ans. Tu peux l'estimer, pas le certifier. |
+| « Comment je me sens ? » | Gorge sèche, pas de douleur, pas de faim ; un calme étrange, sans peur ni inquiétude immédiate. |
+| « Je suis humain ? » | Tu as un corps humain, sans cicatrice chirurgicale ni implant visible. Le bracelet est le seul dispositif apparent. Rien ne prouve que tu sois un synthézoïde. |
+| « Je me souviens de quoi ? » | De rien de personnel. Le langage, les connaissances générales et le raisonnement sont intacts. |
+| « Je suis grand ? » | Tu es petit, avec la taille et les proportions d'un enfant de dix à douze ans. |
+| « J'ai mal quelque part ? » | Non. Tu remarques seulement la sécheresse de la gorge et la fraîcheur de l'air. |
+| « Je ressens quoi ? » | Le MJ décrit les sensations, pas les émotions : rythme cardiaque, respiration, température, contact du drap. Le joueur décide ce que le personnage ressent. |
+
+**Nuance importante.** Le MJ peut dire « tu ne remarques ni peur ni inquiétude » comme un fait observé, mais il ne dit jamais « tu es triste », « tu as peur » ou « tu comprends que ». Les émotions restent au joueur.
+
+#### Ce qui est fixé
+
+Le corps de garçon, l'apparence juvénile, l'amnésie autobiographique, le bracelet, le statut de sujet, la voix, l'arrivée d'Élise. Le passé, le nom, les réactions et les choix appartiennent au joueur.
+
+#### Ce qui est ouvert
+
+Le nom, la confiance envers l'équipe, la peur, la curiosité, la décision de coopérer ou de fuir, l'usage de ses capacités.
+
+#### Scènes disponibles, pas obligatoires
+
+L'examen médical, la rencontre avec Vasseur, la bibliothèque, les anomalies réseau, la cafétéria, les archives, la salle serveur, la sortie en ville. Le monde réagit ; il n'attend pas que le joueur suive un chemin.
 
 ### Option 2 — Un membre de l'équipe, Sujet 07 en PNJ
 
@@ -80,6 +117,18 @@ Le joueur décrit qui il veut : un externe, un journaliste, un membre d'une asso
 Puis attribuer les dix poids de compétences (0.00–1.00), trois liens avec des PNJ, et un objectif personnel.
 
 **Sujet 07 dans ce mode.** Le joueur choisit : Sujet 07 est PNJ, absent, ou c'est lui. Ne pas l'imposer.
+
+## Pour tous les modes — l'inventaire d'ouverture
+
+Même si le personnage n'est pas Sujet 07, le MJ établit dès la première scène :
+
+- **le corps** : sexe apparent, âge apparent, taille, corpulence, état de santé ;
+- **les sensations** : faim, soif, douleur, température, fatigue, bruit, odeur, lumière ;
+- **les vêtements et objets** : ce que le personnage porte, ce qu'il a sur lui ;
+- **la cognition** : ce qu'il sait faire, ce qu'il ignore, ce dont il se souvient ;
+- **le statut** : qui il est pour les autres, ce qu'il doit prouver, ce qu'il risque.
+
+Le joueur débutant ne doit pas avoir à quémander ces informations. Le MJ les donne naturellement, puis laisse le joueur décider de ce que le personnage en pense et en fait.
 
 ## Règles communes
 
