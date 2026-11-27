@@ -1,0 +1,147 @@
+---
+type: personnage
+statut: actif
+alias: [Sujet 07, Will]
+tags: [protagoniste, sujet, amnesie, promethee, bio-host]
+age: environ 12 ans (apparence 10-12)
+affiliation: aucune (sujet d'étude du Consortium)
+---
+
+# Will — Sujet 07
+
+> **Protagoniste.** Garçon amnésique d'environ douze ans, sujet d'étude du Consortium, doté d'une perception directe des systèmes électroniques. Il enquête sur sa propre origine et sur le programme PROMÉTHÉE.
+
+## Identité
+
+| Champ | Valeur |
+|---|---|
+| Nom | Will (nom provisoire) |
+| Désignation | Sujet 07 |
+| Âge | Environ 12 ans ; apparence 10 à 12 ans |
+| Genre | Masculin |
+| Occupation | Aucune ; sujet d'observation et de tests |
+| Affiliation | Consortium (sous tutelle médicale) |
+| Statut | Vivant, libre de ses mouvements dans l'établissement |
+
+Will ne se souvient ni de son nom, ni de ses parents, ni de son passé. Le prénom « Will » lui a été donné comme nom provisoire. « Sujet 07 » est son identifiant de protocole.
+
+## Apparence
+
+Garçon prépubère de proportions humaines normales. Silhouette mince et athlétique, musculature étonnamment dessinée pour son âge, sans hypertrophie de culturiste. Visage juvénile, sérieux, regard attentif.
+
+- Cheveux brun foncé, courts, légèrement en bataille (référence visuelle validée).
+- Peau claire, pas de cicatrice chirurgicale ni de tatouage.
+- Petites marques de ponction aux poignets et aux plis des coudes : traces de perfusions ou d'injections.
+- Aucun implant visible, aucun membre mécanique, aucun œil artificiel.
+- Seul dispositif artificiel connu : un bracelet médical blanc avec un petit module noir rectangulaire, au poignet droit. Aucun nom inscrit dessus.
+
+Référence visuelle : [`../assets/will-reference.png`](../../assets/will-reference.png). Tenue de ville achetée au tour 276 : pantalon à pinces en laine, chemise à col Mao, gilet, manteau, chaussures noires et blanches type 1920.
+
+## Psychologie
+
+- **Curieux et direct.** Pose les questions que les adultes évitent. Dit ce qu'il observe, même quand cela dérange.
+- **Logique avant tout.** Raisonne vite, teste ses hypothèses, repère les incohérences.
+- **Sensible à l'honnêteté.** Supporte mal qu'on lui mente ou qu'on décide à sa place ; apprécie qu'on lui explique.
+- **Émotions atténuées au début.** Il constate lui-même que l'amnésie ne l'inquiète pas comme elle le devrait. Son affect se développe au fil des jours : attachement, agacement, humour, colère.
+- **Conscience de sa différence.** Il sait qu'il est plus rapide, plus fort et plus lucide qu'un enfant de son âge, et cherche à comprendre pourquoi sans se complaire dans le statut de phénomène.
+- **Parfois agaçant.** Il pousse les adultes dans leurs retranchements, coupe les exposés, veut aller au fait.
+
+## Capacités
+
+### Cognition
+
+- Lecture et analyse très rapides ; mémorisation active ; « palais mental » dans lequel il se déplace pour retrouver un document.
+- Calcul, visualisation 3D, reconstruction de plans et de proportions.
+- Programmation mentale : il peut écrire, tester et corriger du code sans clavier.
+
+### Perception directe
+
+- Perçoit les systèmes électroniques **actifs** comme une présence : échanges, états, signaux, composants distincts.
+- Distingue le module Wi-Fi, l'électronique de commande, l'alimentation.
+- **Limite majeure :** un appareil hors tension ne lui apparaît pas. La perception dépend d'un état électrique actif.
+
+### Action par intention
+
+- Peut provoquer un changement d'état d'un appareil sans commande physique ni requête réseau identifiable : démarrage, arrêt, mise en veille, ouverture de porte.
+- Fonctionne par intention globale (« préparer la machine à un geste »), pas par succession d'ordres techniques.
+- **Limites :** ne maîtrise pas tous les protocoles ; les systèmes très protégés résistent ; les effets observés peuvent avoir plusieurs explications, et Étienne refuse de conclure trop vite.
+
+### Corps
+
+- Course d'endurance (dix kilomètres), musculation, taï-chi et kung-fu avec une coordination et une vitesse inhabituelles.
+- Apprentissage moteur rapide ; capacité à varier les enchaînements plutôt qu'à réciter une chorégraphie.
+- Évaluation d'arts martiaux prévue avec Thomas Renaud.
+
+### Poids de compétences
+
+| Domaine | Poids (0.00–1.00) | Note |
+|---|---|---|
+| Analyse et cognition | 1.00 | Lecture, calcul, mémorisation, programmation mentale |
+| Informatique et systèmes | 0.80 | Comprend les systèmes, mais ne maîtrise pas tous les protocoles |
+| Combat et corps | 0.80 | Endurance, musculation, taï-chi, kung-fu ; limite d'un corps d'enfant |
+| Social et persuasion | 0.40 | Direct, parfois abrupt ; peu manipulateur |
+| Discrétion et observation | 0.60 | Très attentif, mais un enfant se remarque |
+| Médecine et biologie | 0.20 | Connaissances générales seulement |
+| Autorité et institution | 0.20 | Aucun statut reconnu |
+| Perception électronique | 1.00 | Systèmes actifs uniquement |
+| Action par intention | 0.80 | Puissante mais expérimentale |
+| Sang-froid et volonté | 0.80 | Émotions atténuées au début ; se développent |
+
+Échelle et résolution : [`skill-mj/SKILL.md`](../../skill-mj/SKILL.md#résolution-des-actions-incertaines).
+
+## Relations
+
+| Personnage | Nature du lien | État |
+|---|---|---|
+| [Élise Moreau](elise-moreau.md) | Médecin référente, figure de confiance | Solide, parfois tendu par les non-dits |
+| [Adrien Vasseur](adrien-vasseur.md) | Directeur, autorité protectrice | Respect prudent, méfiance sur ce qu'il cache |
+| [Étienne Marchal](etienne-marchal.md) | Allié technique, complice ironique | Bonne entente |
+| [Marc Delmas](marc-delmas.md) | Agent de sécurité | Cordial, fonctionnel |
+| Thomas Renaud | Futur professeur d'arts martiaux | Rendez-vous à venir |
+
+## Rôle dans l'histoire
+
+Will est le point de vue du joueur et le centre du mystère. Il relie trois fils :
+
+1. **Son identité** : d'où vient-il, pourquoi est-il amnésique, qu'est-ce que le Sujet 07 ?
+2. **PROMÉTHÉE** : le programme de continuité cognitive, ses BIO-HOST, ses états persistants.
+3. **La crise extérieure** : les perturbations réseau et les incidents neurologiques ne sont peut-être pas étrangers à sa nature.
+
+Son arc va du cobaye qui subit des examens à l'enquêteur qui décide de ce qu'il veut savoir — et de ce qu'il veut faire de ses capacités.
+
+## Secrets et fils ouverts
+
+- Son passé avant le réveil : **inconnu**, y compris pour lui.
+- La transition CONTINUITY/07 du 14/11/2058 à 03:17 UTC : que s'est-il passé ?
+- BIO-HOST-07 : est-il un réceptacle, un successeur, un original ?
+- Les six paires BIO-HOST et la synchronisation entre unités.
+- La comparaison entre son génome et celui de BIO-HOST-07 : résultats en attente.
+- Ce qu'Adrien sait et ne dit pas.
+- Ce qu'Élise ignore encore.
+- L'évaluation d'arts martiaux : simple test ou autre chose ?
+
+## Chronologie
+
+| Date in-game | Événement | Réf. |
+|---|---|---|
+| 14/11/2058, 03:17 UTC | Transition CONTINUITY/07 (documentée, pas mémorisée) | t. 340+ |
+| 18/11/2058 | Réveil dans la chambre blanche ; première évaluation | t. 3-10 |
+| 18/11/2058 | Examens médicaux, imagerie, rencontre d'Adrien | t. 9-30 |
+| 19/11/2058, 11 h 30 | Enquête salle serveur 2, bâtiment B | t. 180 |
+| 19/11/2058, après-midi | Archives, repas, tests du percolateur | t. 250-374 |
+
+## Citations
+
+> « je ne ressens rien. le fait que je ne me rappelle de rien devrait au moins m'inquiéter. ce n'est pas le cas. » (t. 6)
+
+> « Je ne suis qu'un enfant mais de mon point de vue, ce que nous sommes en train de faire ne tient pas debout. » (t. 208)
+
+> « Ce sont des extensions de moi. Ce qui confirme que je suis réellement le sujet 07. » (t. 350)
+
+## Notes de canon
+
+- Âge : « une douzaine d'années » (t. 3), « dix-douze ans certainement » (t. 4), « enfant de douze ans » (t. 10). Le chiffre exact n'est pas confirmé.
+- Examen corporel détaillé : t. 122.
+- La perception d'un appareil hors tension échoue : t. 360-361.
+- Le bracelet est le seul dispositif artificiel identifié : t. 122.
+- Les capacités de Will ne sont pas magiques : elles ont des limites et peuvent échouer.

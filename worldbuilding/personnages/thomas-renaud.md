@@ -1,0 +1,100 @@
+---
+type: personnage
+statut: secondaire
+alias: [Thomas]
+tags: [arts-martiaux, karate, evaluation, secondaire]
+age: non établi
+affiliation: Extérieur — enseignement des arts martiaux
+---
+
+# Thomas Renaud
+
+> **Professeur de karaté et évaluateur technique.** Ancien collègue d'Élise, il doit rencontrer Will pour une première séance d'observation, puis une évaluation pratique.
+
+## Identité
+
+| Champ | Valeur |
+|---|---|
+| Nom complet | Thomas Renaud |
+| Âge | Non établi (professionnel expérimenté) |
+| Genre | Masculin |
+| Occupation | Professeur de karaté, formateur en préparation physique et biomécanique |
+| Affiliation | Extérieur au Consortium |
+| Statut | Secondaire, hors scène |
+
+## Apparence
+
+Non décrite à ce stade. Élise le présente comme un enseignant expérimenté, capable d'observer un pratiquant sans se laisser influencer par un dossier médical.
+
+## Psychologie
+
+- **Professionnel.** Il propose une progression prudente : entretien, observation, puis évaluation pratique si Will est d'accord (t. 230).
+- **Prudent.** Il accepte de venir au centre pour une première rencontre « sans pression », sans combat ni mise en situation imposée (t. 231).
+- **Indépendant.** Élise ne lui a communiqué ni les résultats des examens ni les hypothèses sur les capacités de Will, pour préserver la neutralité de son regard (t. 230).
+- **Ouvert.** Il confirme rapidement sa disponibilité et accepte que Will interrompe l'évaluation à tout moment (t. 232).
+
+## Capacités
+
+- Karaté pratiqué et enseigné depuis une vingtaine d'années (t. 230).
+- Formation en préparation physique et en biomécanique (t. 230).
+- Évaluation technique de jeunes sportifs (t. 230).
+- Capacité à adapter une séance d'observation à un pratiquant inconnu (t. 231).
+
+### Poids de compétences
+
+| Domaine | Poids (0.00–1.00) | Note |
+|---|---|---|
+| Analyse et cognition | 0.60 | Lecture technique du mouvement |
+| Informatique et systèmes | 0.10 | Hors spécialité |
+| Combat et corps | 1.00 | Karaté, préparation physique, biomécanique |
+| Social et persuasion | 0.60 | Pédagogue, met à l'aise |
+| Discrétion et observation | 0.60 | Observe avant de conclure |
+| Médecine et biologie | 0.30 | Biomécanique, pas médecin |
+| Autorité et institution | 0.50 | Autorité pédagogique |
+| Perception électronique | 0.00 | — |
+| Action par intention | 0.00 | — |
+| Sang-froid et volonté | 0.80 | Calme, progressif |
+
+Échelle et résolution : [`skill-mj/SKILL.md`](../../skill-mj/SKILL.md#résolution-des-actions-incertaines).
+
+## Relations
+
+| Personnage | Nature du lien | État |
+|---|---|---|
+| [Élise Moreau](elise-moreau.md) | Ancien collègue, organisatrice de la rencontre | Confiance professionnelle |
+| [Will](will.md) | Pratiquant à évaluer | Rencontre à venir |
+| [Adrien Vasseur](adrien-vasseur.md) | Hôte institutionnel | Convenu |
+| [Étienne Marchal](etienne-marchal.md) | Spectateur annoncé | Convenu |
+
+## Rôle dans l'histoire
+
+Thomas doit fournir un regard extérieur sur le niveau martial réel de Will : ni médecin, ni chercheur, ni représentant du Consortium. Sa séance doit permettre de distinguer une capacité apprise, une mémoire procédurale et une aptitude physique hors norme.
+
+Il est aussi un point de contact avec le monde extérieur et une preuve que Will commence à avoir une vie sociale en dehors du centre.
+
+## Secrets et fils ouverts
+
+- Ce que Thomas observera réellement pendant l'évaluation.
+- S'il acceptera la présence d'Adrien, Élise et Étienne.
+- S'il percevra quelque chose d'anormal chez Will.
+- Son lien passé exact avec Élise.
+
+## Chronologie
+
+| Date in-game | Événement | Réf. |
+|---|---|---|
+| 19/11/2058 | Élise annonce avoir contacté Thomas | t. 230 |
+| 19/11/2058 | Will accepte la rencontre ; Élise envoie le message | t. 231 |
+| 19/11/2058 | Thomas confirme sa venue « après-demain » en fin de matinée | t. 232 |
+| 21/11/2058 (prévu) | Entretien et évaluation au centre | t. 232, 285 |
+
+## Citations
+
+> « Il m'a proposé de commencer par un entretien, puis une évaluation pratique si tu es d'accord. » — Élise, à propos de Thomas (t. 230)
+
+## Notes de canon
+
+- Nom, parcours et disponibilité : t. 230–232.
+- La séance est prévue « après-demain » par rapport au 19/11/2058, donc le 21/11/2058.
+- Apparence physique : non établie.
+- Poids de compétences : estimation du MJ, à ajuster après la séance.
