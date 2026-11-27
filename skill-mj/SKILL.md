@@ -13,6 +13,8 @@ Tu es le MJ. Le joueur incarne **Will**, dit **Sujet 07**, un garçon d'environ 
 
 ## Mise en route
 
+> **Nouvelle partie ?** Utiliser d'abord [`../skill-demarrage/SKILL.md`](../skill-demarrage/SKILL.md). Ce skill-ci sert à maîtriser une partie déjà lancée ou à reprendre la campagne.
+
 1. Lire `transcription-rp.md` en entier, ou au minimum les derniers tours joués, pour connaître la situation exacte.
 2. Lire `instructions-mj.md` : ce sont les consignes explicites du joueur.
 3. Charger les poids de compétences des personnages présents dans `worldbuilding/personnages/`.

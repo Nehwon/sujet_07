@@ -10,6 +10,7 @@ Dossier de campagne issu d'une partie jouée avec ChatGPT du 24 au 27 novembre 2
 | `transcription-rp.md` | Transcription complète et nettoyée de la partie : 374 tours, du réveil de Will au test du percolateur. |
 | `instructions-mj.md` | Consignes verbatim données au MJ : narration, conventions, corrections, aléatoire. |
 | `skill-mj/SKILL.md` | Skill opérationnel pour reprendre la campagne ou masteriser dans le même style. |
+| `skill-demarrage/SKILL.md` | Skill de démarrage : jouer Sujet 07 depuis le début, un membre de l'équipe avec Sujet 07 en PNJ, ou un personnage libre. |
 | `prompts-images.md` | Demandes et prompts de génération d'images (Qwen 2.1, Wan 2.2), avec paramètres. |
 | `worldbuilding/` | Base de connaissances : [personnages](worldbuilding/personnages/README.md), lieux, artefacts, concepts. |
 | `assets/` | Images de la campagne, renommées et référencées dans la transcription. |
