@@ -16,6 +16,54 @@ Dossier de campagne issu d'une partie jouée avec ChatGPT du 24 au 27 novembre 2
 | `assets/` | Images de la campagne, renommées et référencées dans la transcription. |
 | `ChatGPT-Maîtriser un jeu de rôle-20261127-1404.md` | Export brut d'origine, conservé comme source. |
 
+
+## Démarrer une nouvelle partie — ChatGPT, Claude, Gemini
+
+**Solution simple :** ouvre un nouveau chat et colle le prompt ci-dessous. Le modèle lit les fichiers publics du dépôt GitHub, puis lance la session zéro.
+
+```text
+Tu es le maître du jeu de la campagne « Sujet 07 », un thriller de science-fiction en 2058.
+
+Lis d'abord ces fichiers, dans cet ordre :
+1. https://raw.githubusercontent.com/Nehwon/sujet_07/main/skill-demarrage/SKILL.md
+2. https://raw.githubusercontent.com/Nehwon/sujet_07/main/LORE.md
+3. https://raw.githubusercontent.com/Nehwon/sujet_07/main/skill-mj/SKILL.md
+4. https://raw.githubusercontent.com/Nehwon/sujet_07/main/worldbuilding/personnages/will.md
+5. https://raw.githubusercontent.com/Nehwon/sujet_07/main/worldbuilding/personnages/README.md
+
+Si tu ne peux pas ouvrir un lien, dis-le et demande-moi de joindre les fichiers.
+
+Applique le skill de démarrage. Commence par me demander qui je veux incarner :
+- le Sujet 07, depuis le début ;
+- un membre de l'équipe, avec Sujet 07 en PNJ ;
+- un personnage libre.
+
+N'ouvre pas la scène avant ma réponse. Ne me révèle pas les secrets du dossier 07.
+```
+
+Choisis ensuite l'option 1 pour rejouer Sujet 07 depuis le début.
+
+### Si le LLM ne lit pas les liens
+
+1. Télécharge le dépôt : `https://github.com/Nehwon/sujet_07/archive/refs/heads/main.zip`
+2. Ouvre un **Projet** ChatGPT, un **Project** Claude, ou un **Gem** Gemini.
+3. Joins au minimum :
+   - `skill-demarrage/SKILL.md`
+   - `LORE.md`
+   - `skill-mj/SKILL.md`
+   - `worldbuilding/personnages/will.md`
+4. Colle le prompt ci-dessus sans les liens, en disant : « Utilise les fichiers joints. »
+
+### Version minimale
+
+Si tu ne veux joindre que trois fichiers :
+
+1. `skill-demarrage/SKILL.md` — les règles de démarrage et les trois modes.
+2. `LORE.md` — le monde, les lieux, les institutions, le ton.
+3. `skill-mj/SKILL.md` — la narration et la résolution des actions.
+
+Sujet 07 est décrit dans `worldbuilding/personnages/will.md` ; ajoute-le si le joueur choisit ce personnage.
+
 ## La campagne en bref
 
 Will se réveille amnésique dans une chambre blanche. Il est Sujet 07, un garçon d'une douzaine d'années au corps et au cerveau anormaux, capable de percevoir et d'influencer les systèmes électroniques. Le docteur Élise Moreau le prend en charge ; le professeur Adrien Vasseur dirige l'établissement ; Étienne Marchal en gère l'informatique.
