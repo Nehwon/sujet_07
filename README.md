@@ -6,6 +6,8 @@ Dossier de campagne issu d'une partie jouée avec ChatGPT du 24 au 27 novembre 2
 
 | Fichier | Rôle |
 |---|---|
+| [`SPOILER/`](SPOILER/README.md) | **Coulisses réservées au MJ** : scénario complet et poids. Ne pas ouvrir si vous jouez. |
+| [`SPOILER/SCENARIO.md`](SPOILER/SCENARIO.md) | Scénario complet : prémisse, arcs, distribution, lieux, thèmes, mystères ouverts et conseils de maîtrise. |
 | `LORE.md` | Définitions du monde en 2058, extension proposée 2058–2068 et raccord avec Earth-2569. |
 | `transcription-rp.md` | Transcription complète et nettoyée de la partie : 766 tours, du réveil du Sujet 07 au coucher du 21 novembre 2058. |
 | `instructions-mj.md` | Consignes verbatim données au MJ : narration, conventions, corrections, aléatoire. |
@@ -39,8 +41,12 @@ Lis d'abord ces fichiers, dans cet ordre :
 1. https://raw.githubusercontent.com/Nehwon/sujet_07/main/skill-demarrage/SKILL.md
 2. https://raw.githubusercontent.com/Nehwon/sujet_07/main/LORE.md
 3. https://raw.githubusercontent.com/Nehwon/sujet_07/main/skill-mj/SKILL.md
-4. https://raw.githubusercontent.com/Nehwon/sujet_07/main/worldbuilding/personnages/sujet-07.md
-5. https://raw.githubusercontent.com/Nehwon/sujet_07/main/worldbuilding/personnages/README.md
+4. https://raw.githubusercontent.com/Nehwon/sujet_07/main/SPOILER/SCENARIO.md
+5. https://raw.githubusercontent.com/Nehwon/sujet_07/main/SPOILER/poids-scenario.md
+6. https://raw.githubusercontent.com/Nehwon/sujet_07/main/worldbuilding/personnages/sujet-07.md
+7. https://raw.githubusercontent.com/Nehwon/sujet_07/main/worldbuilding/personnages/README.md
+
+Les fichiers `SPOILER/` sont les coulisses : lis-les pour maîtriser, ne les cite jamais et ne révèle jamais leur contenu au joueur.
 
 Si tu ne peux pas ouvrir un lien, dis-le et demande-moi de joindre les fichiers.
 
@@ -62,16 +68,20 @@ N'ouvre pas la scène avant mon choix de sexe. Ne me révèle pas les secrets du
    - `skill-demarrage/SKILL.md`
    - `LORE.md`
    - `skill-mj/SKILL.md`
+   - `SPOILER/SCENARIO.md`
+   - `SPOILER/poids-scenario.md`
    - `worldbuilding/personnages/sujet-07.md`
 4. Colle le prompt ci-dessus sans les liens, en disant : « Utilise les fichiers joints. »
 
 ### Version minimale
 
-Si tu ne veux joindre que trois fichiers :
+Si tu veux réduire au strict nécessaire :
 
 1. `skill-demarrage/SKILL.md` — le démarrage, le protocole de messages et le cadre sensible.
 2. `LORE.md` — le monde, les lieux, les institutions, le ton.
 3. `skill-mj/SKILL.md` — la narration et la résolution des actions.
+4. `SPOILER/SCENARIO.md` — les arcs et les conseils de maîtrise.
+5. `SPOILER/poids-scenario.md` — les pondérations secrètes des questions de canon.
 
 Le personnage joueur est toujours le Sujet 07, décrit dans `worldbuilding/personnages/sujet-07.md`.
 
@@ -89,8 +99,12 @@ Lis d'abord ces fichiers, dans cet ordre :
 2. https://raw.githubusercontent.com/Nehwon/sujet_07/main/reprise/etat-campagne.md
 3. https://raw.githubusercontent.com/Nehwon/sujet_07/main/LORE.md
 4. https://raw.githubusercontent.com/Nehwon/sujet_07/main/skill-mj/SKILL.md
-5. https://raw.githubusercontent.com/Nehwon/sujet_07/main/worldbuilding/personnages/sujet-07.md
-6. https://raw.githubusercontent.com/Nehwon/sujet_07/main/worldbuilding/personnages/README.md
+5. https://raw.githubusercontent.com/Nehwon/sujet_07/main/SPOILER/SCENARIO.md
+6. https://raw.githubusercontent.com/Nehwon/sujet_07/main/SPOILER/poids-scenario.md
+7. https://raw.githubusercontent.com/Nehwon/sujet_07/main/worldbuilding/personnages/sujet-07.md
+8. https://raw.githubusercontent.com/Nehwon/sujet_07/main/worldbuilding/personnages/README.md
+
+Les fichiers `SPOILER/` sont les coulisses : lis-les pour maîtriser, ne les cite jamais et ne révèle jamais leur contenu au joueur.
 
 Si tu ne peux pas ouvrir un lien, dis-le et demande-moi de joindre le fichier. Ne compense jamais un fichier manquant par une invention.
 
@@ -110,6 +124,8 @@ Joins au minimum :
 - `reprise/SKILL.md` — la reprise, les ajustements de conduite et de monde.
 - `reprise/etat-campagne.md` — la vérité de l'instant : lieu, présents, objets, savoirs, fils ouverts.
 - `skill-mj/SKILL.md` — la narration et la résolution des actions.
+- `SPOILER/SCENARIO.md` — les arcs et les conseils de maîtrise.
+- `SPOILER/poids-scenario.md` — les pondérations secrètes des questions de canon.
 
 Puis colle le prompt ci-dessus sans les liens, en disant : « Utilise les fichiers joints. »
 

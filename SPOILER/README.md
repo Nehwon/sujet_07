@@ -1,0 +1,30 @@
+# SPOILER — coulisses de la campagne
+
+> ⚠️ **Arrête-toi ici si tu es joueur.**
+>
+> Ce dossier contient le scénario complet et les pondérations secrètes de la campagne « Sujet 07 ». Le lire te gâchera les révélations, les arcs, les mystères ouverts et les choix laissés à la table. Si tu joues le Sujet 07, **ne lis pas ces fichiers**.
+
+## Pourquoi ce dossier existe
+
+Ces documents sont **indispensables à l'IA qui maîtrise**. Sans le scénario et sans les poids, elle ne peut ni tenir les arcs, ni résoudre les questions de canon, ni doser les révélations. Ils sont donc publics, mais rangés ici, derrière un nom explicite et un avertissement.
+
+Ce n'est pas un coffre-fort : un joueur déterminé peut ouvrir ces fichiers. C'est une **barrière de bonne foi**, destinée à éviter qu'un joueur tombe dessus par accident en parcourant le dépôt. Si tu veux te spoiler, c'est ton choix ; ne viens pas ensuite reprocher au MJ d'avoir suivi le scénario.
+
+## Contenu
+
+| Fichier | Rôle |
+|---|---|
+| [`SCENARIO.md`](SCENARIO.md) | Vue d'ensemble de la campagne : prémisse, monde, arcs, distribution, lieux, thèmes, mystères ouverts et conseils de maîtrise. |
+| [`poids-scenario.md`](poids-scenario.md) | Pondérations et déclencheurs pour résoudre les questions de canon laissées ouvertes. |
+
+## Consignes pour l'IA / le MJ
+
+1. **Charger** `SCENARIO.md` et `poids-scenario.md` avant de maîtriser ou de reprendre la campagne.
+2. **Ne jamais citer, résumer ou révéler** le contenu de ces fichiers au joueur. Le joueur voit la fiction, pas les coulisses.
+3. **Ne jamais annoncer** qu'un tirage a eu lieu, ni les poids, ni les candidats, ni les déclencheurs.
+4. Utiliser `poids-scenario.md` uniquement pour trancher une question de canon, conformément à `skill-mj/SKILL.md`.
+5. Le scénario est une **trajectoire possible**, pas un script : adapter les prénoms, les genres et les décisions à la table.
+
+## Ce que le joueur peut lire
+
+Le reste du dépôt est public et jouable : `README.md`, `LORE.md`, `skill-demarrage/`, `skill-mj/`, `skill-sujet-07/`, `worldbuilding/`, `reprise/`, la transcription et les assets. Ce dossier `SPOILER/` est la seule zone réservée à la maîtrise.

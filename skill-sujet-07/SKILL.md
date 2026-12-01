@@ -309,6 +309,6 @@ Ces pistes sont **hors canon**. Elles ne doivent être introduites qu'avec l'acc
 - **Source première :** [`../transcription-rp.md`](../transcription-rp.md), 766 tours. Ne pas la modifier.
 - **Synthèse :** [`../worldbuilding/personnages/sujet-07.md`](../worldbuilding/personnages/sujet-07.md), fiches de concepts et d'artefacts liées.
 - **État courant :** [`../reprise/etat-campagne.md`](../reprise/etat-campagne.md).
-- **Monde et secrets :** [`../LORE.md`](../LORE.md).
+- **Monde et secrets :** [`../LORE.md`](../LORE.md), [`../SPOILER/SCENARIO.md`](../SPOILER/SCENARIO.md).
 - **Ce qui relève de l'hypothèse** est signalé comme tel dans les fiches (`statut: hypothese`). Ne pas le promouvoir en canon.
 - **L'avenir du Sujet 07 n'est pas fixé.** `LORE.md` ne décide ni de sa mort, ni de sa disparition, ni de son rôle futur.

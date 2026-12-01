@@ -526,7 +526,7 @@ Le monde n'est pas un décor de ruines. C'est un monde sous tension, avec des in
 ### Sujet 07
 
 - `transcription-rp.md` — 766 tours ; tours 1, 54, 77–81, 122, 132, 162–164, 206, 209, 226, 257–258, 301–305, 323–334, 375–452, 463–474, 485–550, 571–574, 587–647, 664–712, 722–766.
-- `SCENARIO.md` — vue d'ensemble, arcs, distribution, mystères ouverts et conseils de maîtrise.
+- `SPOILER/SCENARIO.md` — vue d'ensemble, arcs, distribution, mystères ouverts et conseils de maîtrise.
 - `worldbuilding/concepts/` — fiches détaillées : PROMÉTHÉE, CONTINUITY, BIO-HOST, PHASE-IV, substrat biologique, états persistants, dossier 07, site expérimental, canal de transfert, consolidation nocturne, compartimentation.
 - `worldbuilding/lieux/monde-exterieur.md` — description du monde extérieur.
 - `Archives/` — exports ChatGPT d'origine, compressés en `.xz`.

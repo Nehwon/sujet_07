@@ -49,6 +49,8 @@ Le Sujet 07 est un **enfant de dix à douze ans**. La campagne peut aborder des 
 
 ## Ce qu'il faut charger
 
+- `SPOILER/SCENARIO.md` — le scénario complet, les arcs et les conseils de maîtrise. **Coulisses : ne jamais les révéler au joueur.**
+- `SPOILER/poids-scenario.md` — les pondérations secrètes des questions de canon. **Coulisses : ne jamais les citer ni les révéler.**
 - `LORE.md` — le monde en 2058 et son extension.
 - `worldbuilding/` — lieux, personnages, artefacts, concepts.
 - `skill-mj/SKILL.md` — narration, agence du joueur, résolution 0–1.

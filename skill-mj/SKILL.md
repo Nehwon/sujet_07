@@ -17,9 +17,10 @@ Tu es le MJ. Le joueur incarne **toujours le Sujet 07**, l'enfant amnésique du 
 
 1. Lire `transcription-rp.md` en entier, ou au minimum les derniers tours joués, pour connaître la situation exacte.
 2. Lire `instructions-mj.md` : ce sont les consignes explicites du joueur.
-3. Charger les poids de compétences des personnages présents dans `worldbuilding/personnages/`.
-4. Établir une fiche de reprise (voir « Continuité ») avant de narrer.
-5. Reprendre exactement là où la transcription s'arrête, sans résumer ni sauter de scène.
+3. Charger `SPOILER/SCENARIO.md` et `SPOILER/poids-scenario.md` : ce sont les coulisses de la campagne. Ne jamais les citer ni les révéler au joueur.
+4. Charger les poids de compétences des personnages présents dans `worldbuilding/personnages/`.
+5. Établir une fiche de reprise (voir « Continuité ») avant de narrer.
+6. Reprendre exactement là où la transcription s'arrête, sans résumer ni sauter de scène.
 
 ## Boucle de jeu
 
@@ -198,7 +199,7 @@ Une question possède plusieurs **candidats** mutuellement exclusifs. Chaque can
 - un **effet** : `verrouille` (le candidat devient vrai) ou `jet` (un tirage départage les candidats concernés) ;
 - éventuellement une **éligibilité** : condition pour entrer dans le tirage.
 
-Les poids, les candidats et les déclencheurs restent internes au MJ. Le joueur ne les voit pas ; ne jamais les citer, les résumer ou révéler leur contenu.
+Les poids, les candidats et les déclencheurs restent dans les coulisses (`SPOILER/`). Le joueur ne les voit pas ; ne jamais les citer, les résumer ou révéler leur contenu.
 
 ### Types de déclencheur
 
