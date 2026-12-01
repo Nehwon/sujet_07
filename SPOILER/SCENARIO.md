@@ -185,6 +185,8 @@ La journée se termine par un dîner, un concert, l'intégration de Brahim au gr
 
 La fiche du personnage joueur est [Sujet 07](../worldbuilding/personnages/sujet-07.md).
 
+> **Deux Lucas distincts.** Le Lucas de la photographie de Noël 2049 (t. 12) est le petit frère d'Élise Moreau, mort d'une leucémie en novembre 2051. Il n'a aucun lien avec Lucas Favre, fils de Sophie.
+
 ### Alliés et secondaires
 
 | Personnage | Fonction |
@@ -193,6 +195,7 @@ La fiche du personnage joueur est [Sujet 07](../worldbuilding/personnages/sujet-
 | [Thomas Renaud](../worldbuilding/personnages/thomas-renaud.md) | Instructeur sportif, évaluateur du corps |
 | [Brahim Malime](../worldbuilding/personnages/brahim-malime.md) | Médecin d'Élise, oudiste, nouveau membre du groupe |
 | [Sophie Favre](../worldbuilding/personnages/sophie-favre.md) | Cafétéria, présence chaleureuse |
+| [Lucas Favre](../worldbuilding/personnages/lucas-favre.md) | Fils de Sophie, 11 ans, chez sa grand-mère ; aucun lien avec le Sujet 07 ni avec le Lucas de la photo |
 | [Camille](../worldbuilding/personnages/camille.md) et [Julien](../worldbuilding/personnages/julien.md) | « Groupies », public et premier cercle social du Sujet 07 |
 | [Newton](../worldbuilding/personnages/newton.md) | Chat d'Élise, empereur domestique |
 
@@ -203,7 +206,6 @@ La fiche du personnage joueur est [Sujet 07](../worldbuilding/personnages/sujet-
 | [Julien Morel](../worldbuilding/personnages/julien-morel.md) | Badge et traces d'un ancien personnel |
 | [Laurent Paccard](../worldbuilding/personnages/laurent-paccard.md) | Archives, paperasse, silences |
 | [E. Kallistratos](../worldbuilding/personnages/e-kallistratos.md) | Nom qui revient dans les documents |
-| [Lucas Favre](../worldbuilding/personnages/lucas-favre.md) | Photo « Notre petit Lucas — 8 ans — Noël 2049 » ; lien avec le Sujet 07 non établi |
 
 ---
 
@@ -241,13 +243,12 @@ Ton : **SF discret, réaliste, empathique**. Pas de jargon gratuit, pas de cours
 1. **Qui est le Sujet 07 avant intégration ?** Document manquant, site extérieur, parents.
 2. **Qu'a fait PROMÉTHÉE ?** Résultat de l'intégration inconnu ; protocole de consolidation partiellement décrit.
 3. **Qui est le promoteur ?** Entité extérieure au Consortium, autorisation de recherche distincte.
-4. **Qu'est-ce que Sixt ?** Une ou plusieurs consciences ; fonction d'origine perdue.
+4. **Qu'est-ce que Sixt ?** Proto-entité d'IA générale ; composition et origine ouvertes.
 5. **Que sont les trois familles de séquences NIGHT WATCH ?** Une corrélée aux synchronisations, deux inexpliquées.
 6. **Pourquoi l'arythmie d'Élise ?** Lien environnemental possible, non démontré.
-7. **Quel est le lien entre Lucas (Noël 2049) et le Sujet 07 ?** Hypothèse non confirmée.
-8. **Que veut l'association contactée ?** Accusé de réception seulement.
-9. **Que cache Marc ?** Il demande un entretien direct après le message confidentiel.
-10. **Le Consortium est-il responsable ?** Preuves insuffisantes ; ne pas trancher.
+7. **Que veut l'association contactée ?** Accusé de réception seulement.
+8. **Que cache Marc ?** Il demande un entretien direct après le message confidentiel.
+9. **Le Consortium est-il responsable ?** Preuves insuffisantes ; ne pas trancher.
 
 ---
 

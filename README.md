@@ -1,38 +1,59 @@
-# Sujet 07 — campagne « Maîtriser un jeu de rôle »
+# Sujet 07 — *Maîtriser un jeu de rôle*
 
-Dossier de campagne issu d'une partie jouée avec ChatGPT du 24 au 27 novembre 2026. Le joueur incarne **toujours le Sujet 07** dans un thriller de science-fiction en 2058.
+**Un thriller de science-fiction en 2058. Un enfant sans mémoire. Un monde qui déraille.**
 
-## Contenu
+Dossier de campagne issu d'une partie jouée avec ChatGPT du 24 au 27 novembre 2026.
 
-| Fichier | Rôle |
+> 🎭 **Vous incarnez toujours le Sujet 07.** Jamais un autre personnage. Le sexe est choisi avant l'ouverture ; le prénom est proposé par Élise dans les premières répliques.
+
+<div align="center">
+
+![Version](https://img.shields.io/badge/version-2.6.0-blue?style=for-the-badge)
+![Langue](https://img.shields.io/badge/langue-fran%C3%A7ais-6f42c1?style=for-the-badge)
+![Genre](https://img.shields.io/badge/genre-thriller%20SF-8a2be2?style=for-the-badge)
+![Joueur](https://img.shields.io/badge/joueur-Sujet%2007-2ea44f?style=for-the-badge)
+![Statut](https://img.shields.io/badge/statut-pr%C3%AAt%20%C3%A0%20jouer-brightgreen?style=for-the-badge)
+
+</div>
+
+---
+
+<div align="center">
+
+![Teaser](https://img.shields.io/badge/-TEASER-6f42c1?style=for-the-badge)
+
+</div>
+
+## 🎬 La campagne en bref
+
+Une chambre blanche. Un enfant se réveille sans savoir qui il est. Autour de lui, des adultes qui l'observent, un bracelet médical, et des machines qui semblent réagir à sa présence.
+
+2058, à l'est de Lyon. Un centre de recherche veille sur lui. Dehors, les réseaux mondiaux se dérèglent ; dedans, les questions s'accumulent. Qui est cet enfant ? Que lui a-t-on fait ? Et pourquoi certains documents semblent-ils avoir été écrits pour ne jamais être lus ?
+
+Le Sujet 07 devra apprendre à connaître ses capacités, choisir à qui faire confiance et décider ce qu'il veut savoir de lui-même. Les réponses existent. Elles se découvrent en jouant.
+
+*Le sexe du Sujet 07 est choisi avant l'ouverture ; son prénom lui est proposé par Élise dans les premières répliques.*
+
+---
+
+<div align="center">
+
+![Démarrer](https://img.shields.io/badge/-D%C3%89MARRER-2ea44f?style=for-the-badge)
+
+</div>
+
+## 🚀 Démarrer la campagne avec votre IA préférée
+
+Le protocole fonctionne avec **ChatGPT**, **Claude**, **Gemini** ou un agent local capable de lire des fichiers. Le plus simple : ouvrir un nouveau chat, coller le prompt ci-dessous, et laisser le modèle charger les fichiers du dépôt.
+
+| IA | Mode recommandé |
 |---|---|
-| [`SPOILER/`](SPOILER/README.md) | **Coulisses réservées au MJ** : scénario complet et poids. Ne pas ouvrir si vous jouez. |
-| [`SPOILER/SCENARIO.md`](SPOILER/SCENARIO.md) | Scénario complet : prémisse, arcs, distribution, lieux, thèmes, mystères ouverts et conseils de maîtrise. |
-| `LORE.md` | Définitions du monde en 2058, extension proposée 2058–2068 et raccord avec Earth-2569. |
-| `transcription-rp.md` | Transcription complète et nettoyée de la partie : 766 tours, du réveil du Sujet 07 au coucher du 21 novembre 2058. |
-| `instructions-mj.md` | Consignes verbatim données au MJ : narration, conventions, corrections, aléatoire. |
-| `skill-mj/SKILL.md` | Skill opérationnel pour reprendre la campagne ou masteriser dans le même style. |
-| `skill-demarrage/SKILL.md` | Skill de démarrage : jouer le Sujet 07 depuis le début, protocole de messages (`(( ))`, `( )`, `(VOILE)`) et cadre sensible. |
-| `skill-sujet-07/SKILL.md` | Dossier détaillé sur le Sujet 07 : identité, capacités, limites, relations, chronologie, lacunes du canon et pistes non canon pour les combler. |
-| `reprise/SKILL.md` | Skill de reprise : continuer la campagne en cours, avec les ajustements de conduite et de monde. |
-| `reprise/etat-campagne.md` | État exact de la campagne au dernier tour joué : lieu, présents, objets, savoirs, fils ouverts. |
-| `prompts-images.md` | Demandes et prompts de génération d'images (Qwen 2.1, Wan 2.2), avec paramètres. |
-| `worldbuilding/` | Base de connaissances : [personnages](worldbuilding/personnages/README.md), lieux, artefacts, concepts. |
-| `assets/` | Images de la campagne, renommées et référencées dans la transcription. |
+| **ChatGPT** | Nouveau chat ou **Projet** avec les fichiers joints |
+| **Claude** | Nouveau chat ou **Project** avec les fichiers joints |
+| **Gemini** | Nouveau chat ou **Gem** avec les fichiers joints |
+| **Agent local** | Dossier cloné, ou lecture directe des URLs |
 
-## Écrire ses messages
-
-Le joueur incarne **toujours le Sujet 07**. Trois écritures suffisent :
-
-- `(( ... ))` : **hors-jeu (HRP)**. Question de règle, pause, correction, méta. Le MJ répond sans narrer.
-- `( ... )` : **action ou demande d'information**. Le joueur décrit ce que fait le Sujet 07, ou demande ce qu'il perçoit ou sait. Le MJ résout dans la fiction.
-- `(VOILE)` : **signal de sécurité**. Le joueur est mal à l'aise ; le MJ arrête la scène, retire le sujet difficile ou la solution agressive et propose une sortie douce.
-
-Le détail du protocole et le cadre sensible sont dans [`skill-demarrage/SKILL.md`](skill-demarrage/SKILL.md).
-
-## Démarrer une nouvelle partie — ChatGPT, Claude, Gemini
-
-**Solution simple :** ouvre un nouveau chat et colle le prompt ci-dessous. Le modèle lit les fichiers publics du dépôt GitHub, puis lance la session zéro.
+### Le prompt de démarrage
 
 ```text
 Tu es le maître du jeu de la campagne « Sujet 07 », un thriller de science-fiction en 2058.
@@ -57,42 +78,39 @@ Rappelle-moi le protocole de messages :
 - `( )` = action ou demande d'information ;
 - `(VOILE)` = je suis mal à l'aise, corrige le tir et propose une sortie douce.
 
-N'ouvre pas la scène avant mon choix de sexe. Ne me révèle pas les secrets du dossier 07.
+N'ouvre pas la scène avant mon choix de sexe. Ne me révèle pas les secrets du scénario.
 ```
 
-### Si le LLM ne lit pas les liens
+### ✍️ Écrire ses messages
 
-1. Télécharge le dépôt : `https://github.com/Nehwon/sujet_07/archive/refs/heads/main.zip`
-2. Ouvre un **Projet** ChatGPT, un **Project** Claude, ou un **Gem** Gemini.
-3. Joins au minimum :
-   - `skill-demarrage/SKILL.md`
-   - `LORE.md`
-   - `skill-mj/SKILL.md`
-   - `SPOILER/SCENARIO.md`
-   - `SPOILER/poids-scenario.md`
-   - `worldbuilding/personnages/sujet-07.md`
-4. Colle le prompt ci-dessus sans les liens, en disant : « Utilise les fichiers joints. »
+Trois écritures suffisent. Elles sont rappelées au début de chaque partie.
 
-### Version minimale
+> 🟣 **`(( ... ))` — hors-jeu (HRP).** Question de règle, pause, correction, méta. Le MJ répond sans narrer.
 
-Si tu veux réduire au strict nécessaire :
+> 🟢 **`( ... )` — action ou demande d'information.** Le joueur décrit ce que fait le Sujet 07, ou demande ce qu'il perçoit ou sait. Le MJ résout dans la fiction.
 
-1. `skill-demarrage/SKILL.md` — le démarrage, le protocole de messages et le cadre sensible.
-2. `LORE.md` — le monde, les lieux, les institutions, le ton.
-3. `skill-mj/SKILL.md` — la narration et la résolution des actions.
-4. `SPOILER/SCENARIO.md` — les arcs et les conseils de maîtrise.
-5. `SPOILER/poids-scenario.md` — les pondérations secrètes des questions de canon.
+> 🟠 **`(VOILE)` — signal de sécurité.** Le joueur est mal à l'aise ; le MJ arrête la scène, retire le sujet difficile ou la solution agressive et propose une sortie douce.
 
-Le personnage joueur est toujours le Sujet 07, décrit dans `worldbuilding/personnages/sujet-07.md`.
+Le détail du protocole et le cadre sensible sont dans [`skill-demarrage/SKILL.md`](skill-demarrage/SKILL.md).
 
-## Reprendre la partie en cours — ChatGPT, Claude, Gemini
+---
 
-**Solution simple :** quand la conversation d'origine sature, ouvre un nouveau chat et colle le prompt ci-dessous. Le modèle lit l'état de la campagne et les ajustements de conduite, puis reprend exactement au point d'arrêt, sans rejouer le début.
+<div align="center">
+
+![Poursuivre](https://img.shields.io/badge/-POURSUIVRE-1f6feb?style=for-the-badge)
+
+</div>
+
+## 🔁 Poursuivre la campagne
+
+Quand la conversation d'origine sature, ou quand vous voulez reprendre plus tard, ouvrez un nouveau chat et collez le prompt ci-dessous. Le modèle lit l'état de la campagne et les ajustements de conduite, puis reprend exactement au point d'arrêt, sans rejouer le début.
+
+### Le prompt de reprise
 
 ```text
 Tu es le maître du jeu de la campagne « Sujet 07 », un thriller de science-fiction en 2058.
 
-La campagne est déjà en cours. Tu ne la redémarres pas : tu la reprends exactement à son point d'arrêt, dans la nuit du vendredi 21 au samedi 22 novembre 2058, dans la chambre du Sujet 07 au Consortium, au moment où il s'endort après la découverte des documents PROMÉTHÉE.
+La campagne est déjà en cours. Tu ne la redémarres pas : tu la reprends exactement à son point d'arrêt, dans la nuit du vendredi 21 au samedi 22 novembre 2058, dans la chambre du Sujet 07 au Consortium, au moment où il s'endort.
 
 Lis d'abord ces fichiers, dans cet ordre :
 1. https://raw.githubusercontent.com/Nehwon/sujet_07/main/reprise/SKILL.md
@@ -110,42 +128,135 @@ Si tu ne peux pas ouvrir un lien, dis-le et demande-moi de joindre le fichier. N
 
 Applique le skill de reprise. Je suis Sujet 07 : ne me demande pas qui je veux incarner, ne rejoue pas la session zéro et ne recommence pas l'histoire.
 
-Avant d'ouvrir la scène, confirme en cinq lignes maximum : la date et le lieu, les personnes présentes ou joignables, ce que le Sujet 07 a appris la veille (PROMÉTHÉE, dossier 07, site expérimental) et ce que chaque PNJ sait. Puis enchaîne immédiatement sur la scène, à la deuxième personne, sans résumé de la partie et sans rappeler les règles.
+Avant d'ouvrir la scène, confirme en cinq lignes maximum : la date et le lieu, les personnes présentes ou joignables, ce que le Sujet 07 sait à ce stade et ce que chaque PNJ sait. Puis enchaîne immédiatement sur la scène, à la deuxième personne, sans résumé de la partie et sans rappeler les règles.
 
-N'ouvre pas une nouvelle intrigue : poursuis celle qui est en cours. Ne me révèle pas ce que le Sujet 07 ne sait pas encore : l'identité du site extérieur, celle du promoteur, le contenu du document manquant sur l'origine du Sujet 07, l'identité de ses parents. Ne décide jamais de ce que le Sujet 07 pense, ressent, dit ou fait.
+N'ouvre pas une nouvelle intrigue : poursuis celle qui est en cours. Ne me révèle pas ce que le Sujet 07 ne sait pas encore. Ne décide jamais de ce que le Sujet 07 pense, ressent, dit ou fait.
 
 Protocole de messages : `(( ))` = hors-jeu (HRP) ; `( )` = action ou demande d'information ; `(VOILE)` = je suis mal à l'aise, arrête la scène et propose une sortie douce.
 ```
 
-### Si le LLM ne lit pas les liens
+### 💾 Reprise locale — même conversation
 
-Joins au minimum :
+Si vous gardez la conversation d'origine, pas besoin de prompt de reprise :
 
-- `reprise/SKILL.md` — la reprise, les ajustements de conduite et de monde.
-- `reprise/etat-campagne.md` — la vérité de l'instant : lieu, présents, objets, savoirs, fils ouverts.
-- `skill-mj/SKILL.md` — la narration et la résolution des actions.
-- `SPOILER/SCENARIO.md` — les arcs et les conseils de maîtrise.
-- `SPOILER/poids-scenario.md` — les pondérations secrètes des questions de canon.
-
-Puis colle le prompt ci-dessus sans les liens, en disant : « Utilise les fichiers joints. »
-
-## La campagne en bref
-
-Le Sujet 07 se réveille amnésique dans une chambre blanche. C'est un enfant d'une douzaine d'années au corps et au cerveau anormaux, capable de percevoir et d'influencer les systèmes électroniques. Le sexe et le prénom sont choisis à l'introduction. Le docteur Élise Moreau le prend en charge ; Adrien Vasseur est responsable technique et sécurité des systèmes ; Marc Delmas dirige le complexe ; Étienne Marchal est chercheur en systèmes cognitifs distribués.
-
-Très vite, la question dépasse celle de l'identité du Sujet 07 : les réseaux mondiaux dérivent, le programme PROMÉTHÉE cache une architecture de communication bidirectionnelle entre cognition biologique et processus numériques, et des documents relient le Sujet 07 au dossier 07. Le Sujet 07, Élise, Adrien et Étienne enquêtent entre laboratoires, archives, salle serveur et repas en ville, jusqu'à tester ses capacités sur un percolateur, puis à accueillir dans STATE LAB une entité numérique nommée Sixt.
-
-**Dernier état connu :** nuit du 21 au 22 novembre 2058. Le Sujet 07 s'endort dans sa chambre après avoir appris de Sixt que son dossier est lié à PROMÉTHÉE version 4.7, qu'il a été « identifié, puis recruté », qu'un site expérimental extérieur existe et que le document « Origine et statut du sujet avant intégration » manque. Marc Delmas a accusé réception d'un message confidentiel et veut en parler de vive voix. Élise est enceinte (β-hCG 1 860 UI/L), suivie par le docteur Brahim Malime.
-
-## Reprise locale — même conversation
-
-1. Lire `skill-mj/SKILL.md`.
-2. Lire les derniers tours de `transcription-rp.md` (à partir du tour 740 environ).
-3. Ouvrir `assets/will-reference.png` pour garder le Sujet 07 en tête.
+1. Lire [`skill-mj/SKILL.md`](skill-mj/SKILL.md).
+2. Lire les derniers tours de [`transcription-rp.md`](transcription-rp.md) — à partir du tour 740 environ.
+3. Ouvrir [`assets/will-reference.png`](assets/will-reference.png) pour garder le Sujet 07 en tête.
 4. Reprendre la scène au moment où le Sujet 07 s'endort, tour 766.
 
-## Notes
+---
+
+<div align="center">
+
+![Dépannage](https://img.shields.io/badge/-D%C3%89PANNAGE-d29922?style=for-the-badge)
+
+</div>
+
+## 🧰 Dépannage — troubleshooting
+
+### 📎 Le LLM ne lit pas les liens
+
+Certains modèles n'ouvrent pas les URLs, ou refusent de le faire. Dans ce cas :
+
+1. Téléchargez le dépôt : [`Nehwon/sujet_07/main.zip`](https://github.com/Nehwon/sujet_07/archive/refs/heads/main.zip).
+2. Ouvrez un **Projet** ChatGPT, un **Project** Claude, ou un **Gem** Gemini.
+3. Joignez au minimum :
+   - `skill-demarrage/SKILL.md`
+   - `LORE.md`
+   - `skill-mj/SKILL.md`
+   - `SPOILER/SCENARIO.md`
+   - `SPOILER/poids-scenario.md`
+   - `worldbuilding/personnages/sujet-07.md`
+4. Collez le prompt de démarrage **sans les liens**, en disant : « Utilise les fichiers joints. »
+
+Pour une reprise, joignez plutôt `reprise/SKILL.md`, `reprise/etat-campagne.md`, `skill-mj/SKILL.md`, `SPOILER/SCENARIO.md`, `SPOILER/poids-scenario.md` et `worldbuilding/personnages/sujet-07.md`.
+
+### 🧠 Le LLM oublie un fichier ou invente
+
+Le prompt demande déjà au modèle de signaler un lien inaccessible. Si malgré tout il invente :
+
+> `(( Tu as inventé une information absente des fichiers. Reprends uniquement ce que disent les documents, et dis-moi ce qui manque. ))`
+
+Ne laissez pas le modèle « compenser » un fichier manquant : cela crée du faux canon.
+
+### 🎲 Le MJ esquive les choix
+
+Si le MJ décrit l'ambiance sans jamais trancher, rappelez-lui la règle du skill :
+
+> `(( Le MJ doit conclure la scène et proposer une avancée. Ne me laisse pas tourner en rond. ))`
+
+Le protocole privilégie les **scènes qui tranchent** : une décision, une conséquence, un indice, un déplacement. Pas de « il ne se passe rien ».
+
+### 🔒 Le LLM révèle les secrets
+
+Les fichiers `SPOILER/` sont réservés au MJ. Si le modèle les cite :
+
+> `(( Ne cite jamais le contenu de SPOILER/. Tu peux t'en servir pour maîtriser, mais le joueur ne doit voir que ce que le Sujet 07 perçoit. ))`
+
+Si le problème persiste, changez de session ou de modèle : un modèle qui a déjà mélangé les couches aura du mal à revenir en arrière.
+
+### 🪶 Version minimale
+
+Pour réduire au strict nécessaire :
+
+1. [`skill-demarrage/SKILL.md`](skill-demarrage/SKILL.md) — démarrage, protocole de messages et cadre sensible.
+2. [`LORE.md`](LORE.md) — monde, lieux, institutions, ton.
+3. [`skill-mj/SKILL.md`](skill-mj/SKILL.md) — narration et résolution des actions.
+4. [`SPOILER/SCENARIO.md`](SPOILER/SCENARIO.md) — arcs et conseils de maîtrise.
+5. [`SPOILER/poids-scenario.md`](SPOILER/poids-scenario.md) — pondérations secrètes des questions de canon.
+
+Le personnage joueur reste toujours le Sujet 07, décrit dans [`worldbuilding/personnages/sujet-07.md`](worldbuilding/personnages/sujet-07.md).
+
+---
+
+<div align="center">
+
+![Contenu](https://img.shields.io/badge/-CONTENU-6e7781?style=for-the-badge)
+
+</div>
+
+## 📦 Contenu du dossier
+
+| Fichier | Rôle |
+|---|---|
+| [`SPOILER/`](SPOILER/README.md) | ⚠️ **Coulisses réservées au MJ** : scénario complet et poids. Ne pas ouvrir si vous jouez. |
+| [`SPOILER/SCENARIO.md`](SPOILER/SCENARIO.md) | Scénario complet : prémisse, arcs, distribution, lieux, thèmes, mystères ouverts et conseils de maîtrise. |
+| [`SPOILER/poids-scenario.md`](SPOILER/poids-scenario.md) | Pondérations des questions de canon : candidats, déclencheurs et arcs de réponse. |
+| [`LORE.md`](LORE.md) | Définitions du monde en 2058, extension proposée 2058–2068 et raccord avec Earth-2569. |
+| [`transcription-rp.md`](transcription-rp.md) | Transcription complète et nettoyée de la partie : 766 tours, du réveil du Sujet 07 au coucher du 21 novembre 2058. |
+| [`instructions-mj.md`](instructions-mj.md) | Consignes verbatim données au MJ : narration, conventions, corrections, aléatoire. |
+| [`skill-mj/SKILL.md`](skill-mj/SKILL.md) | Skill opérationnel pour reprendre la campagne ou masteriser dans le même style. |
+| [`skill-demarrage/SKILL.md`](skill-demarrage/SKILL.md) | Skill de démarrage : jouer le Sujet 07 depuis le début, protocole de messages (`(( ))`, `( )`, `(VOILE)`) et cadre sensible. |
+| [`skill-sujet-07/SKILL.md`](skill-sujet-07/SKILL.md) | Dossier détaillé sur le Sujet 07 : identité, capacités, limites, relations, chronologie, lacunes du canon et pistes non canon pour les combler. |
+| [`reprise/SKILL.md`](reprise/SKILL.md) | Skill de reprise : continuer la campagne en cours, avec les ajustements de conduite et de monde. |
+| [`reprise/etat-campagne.md`](reprise/etat-campagne.md) | État exact de la campagne au dernier tour joué : lieu, présents, objets, savoirs, fils ouverts. |
+| [`prompts-images.md`](prompts-images.md) | Demandes et prompts de génération d'images (Qwen 2.1, Wan 2.2), avec paramètres. |
+| [`worldbuilding/`](worldbuilding/README.md) | Base de connaissances : [personnages](worldbuilding/personnages/README.md), lieux, artefacts, concepts. |
+| [`assets/`](assets/README.md) | Images de la campagne, renommées et référencées dans la transcription. |
+
+---
+
+<div align="center">
+
+![Vos parties](https://img.shields.io/badge/-VOS%20PARTIES-e85d75?style=for-the-badge)
+
+</div>
+
+## 💌 Vos parties m'intéressent
+
+Vous avez joué avec ce protocole ? Vous avez une **transcription**, un **extrait**, un **compte rendu** ou une **partie complète** ? Cela m'aide énormément à améliorer les skills, les prompts, la résolution des actions et la tenue des arcs.
+
+Le plus simple : ouvrir une issue sur le dépôt et y déposer votre retour, un lien ou un extrait.
+
+→ [`Nehwon/sujet_07/issues`](https://github.com/Nehwon/sujet_07/issues)
+
+Même un retour court est utile : ce qui a bien marché, ce qui a dérapé, où le MJ a esquivé, où le rythme a cassé.
+
+---
+
+## 📝 Notes
 
 - Les tours sont numérotés et datés dans la transcription. Les interventions hors-jeu du joueur sont signalées.
 - Les prompts d'image sont en anglais, tels que fournis par le MJ.
 - Certaines images d'ambiance sont des vignettes de recherche web, pas des illustrations originales.
+- `SPOILER/` est une barrière de bonne foi, pas un chiffrement : un joueur déterminé peut encore lire les coulisses. Ne l'ouvrez pas si vous voulez garder les surprises.

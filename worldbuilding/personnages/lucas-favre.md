@@ -62,7 +62,7 @@ Garçon de 11 ans, cheveux assez foncés (t. 102), visage que le Sujet 07 ne con
 |---|---|---|
 | [Sophie](sophie-favre.md) | Mère | Séparation temporaire |
 | Grand-mère (non fichée) | Gardienne à une quarantaine de kilomètres | Présente |
-| [Sujet 07](sujet-07.md) | Inconnu, a rendu l'appel possible | Indifférent |
+| [Sujet 07](sujet-07.md) | Aucun lien direct ; a rendu l'appel possible | Indifférent |
 
 ## Rôle dans l'histoire
 
@@ -74,7 +74,6 @@ Il permet aussi au Sujet 07 d'agir pour quelqu'un d'autre sans intérêt straté
 
 - Pourquoi est-il chez sa grand-mère depuis trois semaines ?
 - Sa mère pourra-t-elle revenir, et quand ?
-- Le prénom « Lucas » apparaît aussi au dos d'une photographie (« Notre petit Lucas — 8 ans — Noël 2049 », t. 12). S'agit-il du même Lucas, d'un homonyme, ou d'une coïncidence narrative ? **Non tranché.**
 - La crise des infrastructures pourrait couper durablement les communications avec lui.
 
 ## Chronologie
@@ -95,6 +94,7 @@ Il permet aussi au Sujet 07 d'agir pour quelqu'un d'autre sans intérêt straté
 
 - Prénom, âge, apparence et situation : t. 102, 115.
 - Vit chez sa grand-mère, à une quarantaine de kilomètres (t. 103).
-- Ne pas confondre avec le « Lucas » de la photographie (t. 12) : l'inscription indique 8 ans à Noël 2049, ce qui ne correspond pas à l'âge de 11 ans en 2058. Hypothèse d'homonymie ou d'erreur de continuité.
+- Lucas est uniquement le fils de Sophie. Aucun lien avec le Sujet 07.
+- Le Lucas de la photographie de Noël 2049 (t. 12) est **Lucas, le petit frère d'Élise Moreau**, mort d'une leucémie en novembre 2051. Les deux Lucas sont deux personnes distinctes : le prénom est une simple homonymie.
 - Poids de compétences : estimation du MJ, échelle enfant.
 - Nom de famille **Favre**, celui de sa mère ; attribué en cours de campagne.

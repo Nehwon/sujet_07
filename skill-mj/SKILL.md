@@ -199,7 +199,7 @@ Une question possède plusieurs **candidats** mutuellement exclusifs. Chaque can
 - un **effet** : `verrouille` (le candidat devient vrai) ou `jet` (un tirage départage les candidats concernés) ;
 - éventuellement une **éligibilité** : condition pour entrer dans le tirage.
 
-Les poids, les candidats et les déclencheurs restent dans les coulisses (`SPOILER/`). Le joueur ne les voit pas ; ne jamais les citer, les résumer ou révéler leur contenu.
+Les poids, les candidats et les déclencheurs restent dans les coulisses (`SPOILER/`). Le joueur ne les voit pas. Si le fichier [`../SPOILER/poids-scenario.md`](../SPOILER/poids-scenario.md) est présent, le charger pour les questions qui y figurent ; ne jamais le citer, le résumer ou révéler son contenu.
 
 ### Types de déclencheur
 

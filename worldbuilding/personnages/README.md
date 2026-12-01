@@ -33,4 +33,5 @@ Index des fiches de personnages. Les protagonistes ont une fiche complète ; le 
 - Le canon établi cite le tour de la transcription : `(t. 122)`.
 - Les hypothèses sont explicitement marquées.
 - Les **poids de compétences** suivent l'échelle 0.00–1.00 et la probabilité pondérée de [`skill-mj/SKILL.md`](../../skill-mj/SKILL.md#résolution-des-actions-incertaines).
+- Le **Lucas de la photographie de Noël 2049** (t. 12) est le petit frère d'Élise Moreau, mort d'une leucémie en novembre 2051. Il ne doit pas être confondu avec **Lucas Favre**, fils de Sophie.
 - Modèle : [`../_templates/personnage.md`](../_templates/personnage.md).

@@ -77,7 +77,6 @@ Son histoire personnelle introduit aussi une conséquence concrète de la crise 
 - Pourquoi Lucas est-il chez sa grand-mère depuis trois semaines : crise, évacuation, situation familiale ?
 - Sophie sait-elle quelque chose sur le centre ou sur les anomalies ?
 - Reverra-t-elle son fils, et dans quelles conditions ?
-- Le prénom « Lucas » réapparaît dans une inscription au dos d'une photographie (t. 12) ; le lien entre les deux n'est pas établi.
 
 ## Chronologie
 
@@ -98,6 +97,7 @@ Son histoire personnelle introduit aussi une conséquence concrète de la crise 
 
 - Prénom, âge approximatif, fonction et situation familiale : t. 101–103.
 - Lucas a 11 ans : t. 102. Il est chez sa grand-mère, à une quarantaine de kilomètres (t. 103).
+- Lucas est uniquement le fils de Sophie ; aucun lien avec le Sujet 07. Le Lucas de la photographie de Noël 2049 est le petit frère d'Élise Moreau, mort d'une leucémie en novembre 2051 : homonymie, pas de lien de filiation.
 - Ne pas la confondre avec la serveuse anonyme du restaurant La Table des Ateliers (t. 281+).
 - Poids de compétences : estimation du MJ.
 - Nom de famille **Favre** attribué en cours de campagne ; la transcription ne le donne pas.

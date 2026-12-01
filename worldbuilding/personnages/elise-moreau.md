@@ -22,6 +22,7 @@ affiliation: Consortium — établissement de recherche
 | Occupation | Médecin neurologue, chercheuse |
 | Affiliation | Consortium |
 | Statut | Active |
+| Famille | Une sœur ; un petit frère, Lucas, mort d'une leucémie en novembre 2051 |
 
 Formation en physiologie et médecine expérimentale. Elle travaille dans l'établissement depuis six ans ; auparavant, elle exerçait à l'hôpital universitaire de Lyon.
 
@@ -35,7 +36,16 @@ Femme d'environ quarante ans, cheveux bruns attachés, blouse blanche, tablette 
 - **Protectrice sans être maternelle.** Elle veille sur le Sujet 07, mais s'adresse à lui comme à une personne capable de comprendre.
 - **Rigoureuse.** Distingue les hypothèses des faits ; refuse de conclure trop vite.
 - **Lucide et inquiète.** Elle sait que la situation extérieure est plus grave que les bulletins officiels et que la direction ne dit pas tout.
-- **Vie personnelle discrète.** Célibataire depuis deux ans, sans enfants. Elle a un chat gris nommé Newton, gardé par sa sœur. Elle aime les vieux romans policiers et la randonnée ; elle cuisine mal.
+- **Vie personnelle discrète.** Célibataire depuis deux ans, sans enfants. Elle a un chat gris nommé Newton, gardé par sa sœur. Elle aime les vieux romans policiers et la randonnée ; elle cuisine mal. Elle a perdu son petit frère Lucas en 2051 et en parle peu.
+
+## Famille
+
+- **Lucas — son petit frère.** La photographie plastifiée montrée au Sujet 07 (t. 11-13) porte au dos : « Notre petit Lucas — 8 ans — Noël 2049 ». C'est le petit frère d'Élise. Il est mort d'une leucémie en novembre 2051, à une dizaine d'années.
+- **Une sœur.** C'est elle qui garde Newton, le chat d'Élise ; c'est le seul relais familial mentionné.
+- **Les deux adultes derrière Lucas** sont les parents d'Élise et de Lucas.
+- **Un homonyme à ne pas confondre.** Lucas Favre, fils de Sophie, est une autre personne : aucun lien avec Élise, avec la photo ou avec le Sujet 07.
+
+Élise conserve la photo et l'utilise comme support de **reconnaissance émotionnelle** : elle observe la réaction du Sujet 07 à une scène de famille, un anniversaire, une fête — pas sa capacité à se souvenir. La transcription ne dit pas si elle révèle au Sujet 07 que Lucas est son frère.
 
 ## Capacités
 
@@ -69,6 +79,7 @@ Femme d'environ quarante ans, cheveux bruns attachés, blouse blanche, tablette 
 | [Adrien Vasseur](adrien-vasseur.md) | Supérieur hiérarchique | Coopération, tension sur la transparence |
 | [Étienne Marchal](etienne-marchal.md) | Collègue | Confiance professionnelle |
 | [Marc Delmas](marc-delmas.md) | Collègue | Relation fonctionnelle |
+| Lucas (frère, non fiché) | Petit frère, mort d'une leucémie en novembre 2051 | Deuil ancien, rarement évoqué |
 
 ## Rôle dans l'histoire
 
@@ -82,6 +93,8 @@ Elle porte une partie du secret institutionnel : elle n'ignore pas que la situat
 - Jusqu'où elle est prête à aller contre l'institution pour protéger le Sujet 07.
 - Ce qu'elle a compris des résultats génomiques en attente.
 - Sa réaction future si elle découvre que le Sujet 07 lui a caché certaines actions.
+- Ce qu'elle attend exactement du test émotionnel avec la photo de son frère : une réaction à une scène familiale, un anniversaire, une fête — pas une réponse mémorielle.
+- Si elle finira par dire au Sujet 07 que le Lucas de la photo est le sien.
 
 ## Chronologie
 
@@ -105,6 +118,7 @@ Elle porte une partie du secret institutionnel : elle n'ignore pas que la situat
 - Âge, parcours et vie personnelle : t. 130-135.
 - Gravité de la situation extérieure reconnue : t. 132.
 - Chat Newton, sœur, romans policiers, randonnée, cuisine : t. 135.
+- **Lucas de la photo (t. 11-13) = petit frère d'Élise, mort d'une leucémie en novembre 2051.** Les deux adultes derrière lui sont les parents d'Élise et de Lucas. Précision de canon fixée hors transcription ; ne pas le confondre avec Lucas Favre, fils de Sophie.
 
 ## Mise à jour — tours 375 à 766
 
