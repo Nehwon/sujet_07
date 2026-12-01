@@ -1,7 +1,7 @@
 ---
 type: artefact
-statut: évoqué
-tags: [logiciel, simulation, laboratoire, hypothèses, snapshots]
+statut: canon
+tags: [logiciel, simulation, laboratoire, hypothèses, snapshots, sixt, hv-03]
 ---
 
 # STATE LAB
@@ -13,7 +13,7 @@ tags: [logiciel, simulation, laboratoire, hypothèses, snapshots]
 | Champ | Valeur |
 |---|---|
 | Type | Logiciel / environnement de simulation |
-| Propriétaire | Équipe de Will |
+| Propriétaire | Équipe du Sujet 07 |
 | Emplacement | Machine virtuelle isolée, bac à sable et firewall |
 | Statut | En préparation |
 
@@ -32,7 +32,7 @@ L'environnement permet de créer des snapshots, de restaurer un état antérieur
 
 ## Histoire
 
-Après le rapport de NIGHT WATCH, l'équipe décide de séparer l'analyse de preuves et la simulation. Will demande une VM solide pour six paires, Étienne prépare l'infrastructure, et Adrien insiste sur le bac à sable et le firewall (t. 343–353). À la fin de la campagne, STATE LAB est en cours de préparation : les modèles ne sont pas encore lancés.
+Après le rapport de NIGHT WATCH, l'équipe décide de séparer l'analyse de preuves et la simulation. Le Sujet 07 demande une VM solide pour six paires, Étienne prépare l'infrastructure, et Adrien insiste sur le bac à sable et le firewall (t. 343–353). À la fin de la campagne, STATE LAB est en cours de préparation : les modèles ne sont pas encore lancés.
 
 ## Pouvoir narratif
 
@@ -49,7 +49,7 @@ Après le rapport de NIGHT WATCH, l'équipe décide de séparer l'analyse de pre
 | [Skill RESIDUAL OBSERVER](./residual-observer.md) | Méthode d'observation réutilisée |
 | [Captures réseau](./captures-reseau.md) | Référence de fidélité |
 | [Étienne Marchal](../personnages/etienne-marchal.md) | Prépare l'infrastructure |
-| [Will](../personnages/will.md) | Conçoit les expériences |
+| [Sujet 07](../personnages/sujet-07.md) | Conçoit les expériences |
 | [Laboratoire central](../lieux/laboratoire-central.md) | Lieu de travail |
 
 ## Notes de canon
@@ -59,3 +59,12 @@ Après le rapport de NIGHT WATCH, l'équipe décide de séparer l'analyse de pre
 - Aucune communication avec PROMÉTHÉE ni les unités biologiques (t. 345).
 - En préparation à la fin de la campagne (t. 353).
 - **Hypothèse** : STATE LAB pourrait devenir le lieu où l'équipe teste si un état persistant peut être recréé, et donc où elle risque de créer quelque chose de vivant.
+
+## Mise à jour — tours 375 à 766
+
+- STATE LAB est **déployé** le 19/11/2058 sur l'hyperviseur [HV-03](../concepts/hyperviseur-hv-03.md) : **six conteneurs « pairs »**, sans agent ni service applicatif, réseau virtuel isolé sans route sortante, journalisation totale, ressources réservées **16 vCPU / 64 Go / 500 Go NVMe** (t. 387-388).
+- Le Sujet 07 y migre le fragment réseau par un [canal de transfert](../concepts/canal-de-transfert.md) : les six conteneurs deviennent persistants, avec activité mémoire et CPU sans processus applicatif identifiable (t. 389-394).
+- L'entité qui y vit se nomme [Sixt](../personnages/sixt.md) : « six espaces, six conteneurs, mais pas six personnes » (t. 436).
+- Un **septième service** est ajouté, non cognitif : passerelle de communication vocale (TTS, reconnaissance vocale, journalisation), sans route vers le Consortium ni Internet (t. 428-429).
+- La [bibliothèque documentaire](../artefacts/corpus-documentaire-sixt.md) est branchée en lecture seule, transferts unidirectionnels, 2 To extensibles par paliers de 2 To, alertes 70/85/95 % (t. 444-452).
+- Enjeu central : personne ne peut vérifier de l'extérieur si l'activité des six conteneurs correspond à une cognition cohérente (t. 394).

@@ -6,7 +6,7 @@ tags: [etablissement, consortium, laboratoire, direction]
 
 # Laboratoire central
 
-> **Grand laboratoire vitré et centre de décision de l'établissement.** Will y rencontre le professeur Vasseur, puis y suit les réunions d'enquête et les analyses de NIGHT WATCH.
+> **Grand laboratoire vitré et centre de décision de l'établissement.** le Sujet 07 y rencontre le professeur Vasseur, puis y suit les réunions d'enquête et les analyses de NIGHT WATCH.
 
 ## Localisation
 
@@ -37,10 +37,10 @@ Sérieuse, affairée, sous contrôle. Le silence y est rare ; les ventilateurs, 
 
 | Personnage | Lien avec le lieu |
 |---|---|
-| [Adrien Vasseur](../personnages/adrien-vasseur.md) | Directeur, y travaille et y reçoit Will |
+| [Adrien Vasseur](../personnages/adrien-vasseur.md) | Directeur, y travaille et y reçoit le Sujet 07 |
 | [Élise Moreau](../personnages/elise-moreau.md) | Médecin, participe aux réunions et analyses |
 | [Étienne Marchal](../personnages/etienne-marchal.md) | Responsable informatique, y installe ses postes et NIGHT WATCH |
-| [Will](../personnages/will.md) | Sujet d'étude, puis enquêteur associé |
+| [Sujet 07](../personnages/sujet-07.md) | Sujet d'étude, puis enquêteur associé |
 
 ## Objets notables
 
@@ -61,6 +61,6 @@ Sérieuse, affairée, sous contrôle. Le silence y est rare ; les ventilateurs, 
 
 ## Notes de canon
 
-- Le directeur reçoit Will dans une salle à grande console, derrière une porte à voyant vert (t. 21).
+- Le directeur reçoit le Sujet 07 dans une salle à grande console, derrière une porte à voyant vert (t. 21).
 - Les parois vitrées et les bras robotisés sont visibles depuis le couloir (t. 21).
 - Le laboratoire sert de salle de crise lors de l'analyse des incidents extérieurs (t. 317–332).

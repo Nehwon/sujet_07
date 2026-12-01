@@ -40,7 +40,7 @@ Anxiogène, diffuse, difficile à vérifier. L'information est fragmentaire, con
 | [Adrien Vasseur](../personnages/adrien-vasseur.md) | Accès à des informations classifiées |
 | [Élise Moreau](../personnages/elise-moreau.md) | Suit les signalements médicaux |
 | [Étienne Marchal](../personnages/etienne-marchal.md) | Analyse les traces réseau |
-| [Will](../personnages/will.md) | Perçoit certaines anomalies directement |
+| [Sujet 07](../personnages/sujet-07.md) | Perçoit certaines anomalies directement |
 
 ## Objets notables
 

@@ -9,7 +9,9 @@ affiliation: Consortium — sécurité
 
 # Marc Delmas
 
-> **Agent de sécurité du bâtiment B.** Discret et fiable, il détient les preuves matérielles : badges, caméras, registres, accès aux archives.
+> **Directeur administratif et scientifique du complexe.** Sportif, direct, il reçoit le Sujet 07 pour son premier entretien professionnel et ouvre une vérification confidentielle sur un site expérimental extérieur.
+
+> **Rétcon de continuité.** La première caractérisation (t. 171) en faisait un agent de sécurité du bâtiment B, détenteur des preuves matérielles. À partir du t. 466-469, le MJ en fait le directeur du complexe, en charge de la direction administrative et scientifique. Les deux versions sont inconciliables ; la plus récente et la plus explicite est retenue comme canon, l'ancienne est conservée ici comme trace.
 
 ## Identité
 
@@ -18,8 +20,8 @@ affiliation: Consortium — sécurité
 | Nom complet | Marc Delmas |
 | Âge | Non établi |
 | Genre | Masculin |
-| Occupation | Agent de sécurité, responsable de la surveillance du bâtiment B |
-| Affiliation | Consortium |
+| Occupation | Directeur du complexe — direction administrative et scientifique (t. 469) |
+| Affiliation | Consortium — direction |
 | Statut | Actif |
 
 ## Apparence
@@ -61,7 +63,7 @@ Agent de sécurité en tenue professionnelle, registre sous le bras. Présence s
 
 | Personnage | Nature du lien | État |
 |---|---|---|
-| [Will](will.md) | Sujet sous surveillance, puis auxiliaire d'enquête | Cordial |
+| [Sujet 07](sujet-07.md) | Sujet sous surveillance, puis auxiliaire d'enquête | Cordial |
 | [Adrien Vasseur](adrien-vasseur.md) | Supérieur | Relation professionnelle |
 | [Étienne Marchal](etienne-marchal.md) | Collègue sur les preuves techniques | Coopération |
 | [Élise Moreau](elise-moreau.md) | Collègue | Relation fonctionnelle |
@@ -97,3 +99,13 @@ Il est aussi un rappel que l'enquête se déroule dans une institution réelle, 
 - Gestion des badges et des caméras : t. 194+.
 - Accompagnement aux archives : t. 250+.
 - Âge et parcours : non établis.
+
+## Mise à jour — tours 375 à 766
+
+- **Direction.** Dirige le complexe, en assure la direction administrative et scientifique (t. 469).
+- **Apparence.** La cinquantaine, tenue de sport, coupe-vent aux couleurs du Consortium ; court et s'étire dans les jardins (t. 466).
+- **Première rencontre.** Abordu Sujet 07 après son parkour : « Tu es donc arrivé ici sans savoir ce que tu savais faire auparavant ? » (t. 470) ; « Il a une sacrée coordination, ton jeune patient. » (t. 472).
+- **Entretien du 20/11.** Reçoit le Sujet 07, Adrien et Étienne ; sépare la valeur technique du cadre contractuel ; lance une étude RH et un conseil juridique indépendant sur la propriété intellectuelle, l'exploitation, la rémunération et le temps de travail (t. 571-573).
+- **Position.** « Rien ne sera engagé avant que tu aies pu examiner les termes et donner ton accord. » (t. 573) ; refuse qu'il travaille officiellement avant règlement des points juridiques (t. 572).
+- **Message confidentiel.** Accuse réception de la demande sur le site expérimental et préfère en discuter directement (t. 741-742).
+- **Zone d'ombre.** Le groupe envisage qu'il soit informé ou qu'il protège quelqu'un ; rien n'est établi (t. 742-743).

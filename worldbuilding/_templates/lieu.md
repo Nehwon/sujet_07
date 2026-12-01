@@ -19,7 +19,7 @@ tags: []
 
 ## Description
 
-Architecture, dimensions, lumière, matériaux, odeurs, sons. Ce que Will perçoit en entrant.
+Architecture, dimensions, lumière, matériaux, odeurs, sons. Ce que le Sujet 07 perçoit en entrant.
 
 ## Fonction
 

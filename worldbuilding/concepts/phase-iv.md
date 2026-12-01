@@ -35,7 +35,7 @@ tags: [programme, phase-iv, promethee, restriction]
 
 - La phase IV est le cœur technique et politique du programme : c'est là que se trouvent les preuves, les autorisations et les verrous.
 - Toute divulgation de la phase IV exposerait directement le Consortium.
-- Will, BIO-HOST-07 et la transition CONTINUITY/07 appartiennent tous à cette phase.
+- Le Sujet 07, BIO-HOST-07 et la transition CONTINUITY/07 appartiennent tous à cette phase.
 
 ## Acteurs liés
 
@@ -57,3 +57,9 @@ tags: [programme, phase-iv, promethee, restriction]
 
 - Écrire `PHASE-IV` pour la phase, `phase4/continuity` pour la branche Git.
 - Références : t. 110, 126, 162, 164, 226, 257–258.
+
+## Mise à jour — tours 571 à 766
+
+- La spécification **PROMÉTHÉE v4.7** décrit une **phase d'intégration** distincte, avec un protocole de consolidation en annexe clinique (t. 735).
+- Le dossier 07 porte la mention « PROMÉTHÉE — PHASE D'INTÉGRATION » et non « PHASE-IV » (t. 735). **Le lien entre PHASE-IV et la phase d'intégration n'est pas établi.**
+- Ne pas fusionner les deux notions dans les fiches ni dans le lore tant que le corpus ne tranche pas.

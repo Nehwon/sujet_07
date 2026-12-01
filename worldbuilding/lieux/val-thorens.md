@@ -13,7 +13,7 @@ tags: [montagne, randonnee, projet, val-thorens]
 | Champ | Valeur |
 |---|---|
 | Type | Station et sentiers de montagne |
-| Ensemble | Alpes françaises, à proximité relative de l'établissement |
+| Ensemble | Alpes françaises (Savoie), à environ 2 h 30 de route de l'établissement |
 | Accès | Route, à organiser |
 | Niveau de sécurité | Aucun — milieu naturel |
 
@@ -25,7 +25,7 @@ Une station de haute montagne, des sentiers balisés, des paysages de crêtes et
 
 ## Fonction
 
-Destination de sortie, récompense relationnelle, test des capacités physiques de Will hors institution. Le projet de randonnée crée un rendez-vous et un enjeu léger.
+Destination de sortie, récompense relationnelle, test des capacités physiques du Sujet 07 hors institution. Le projet de randonnée crée un rendez-vous et un enjeu léger.
 
 ## Ambiance
 
@@ -36,7 +36,7 @@ Grand air, silence, neige, effort. Une échappée imaginaire qui contraste avec 
 | Personnage | Lien avec le lieu |
 |---|---|
 | [Élise Moreau](../personnages/elise-moreau.md) | Connaît la montagne, propose des itinéraires |
-| [Will](../personnages/will.md) | Curieux de découvrir l'extérieur et de marcher |
+| [Sujet 07](../personnages/sujet-07.md) | Curieux de découvrir l'extérieur et de marcher |
 | [Adrien Vasseur](../personnages/adrien-vasseur.md) | Envisage l'organisation |
 | [Étienne Marchal](../personnages/etienne-marchal.md) | Plaisante sur ses articulations |
 
@@ -55,6 +55,7 @@ Grand air, silence, neige, effort. Une échappée imaginaire qui contraste avec 
 
 ## Notes de canon
 
+- L'établissement du Consortium est à Saint-Laurent-de-Mure (Rhône), à l'est de Lyon ; Val Thorens est une destination de randonnée, pas son site.
 - Élise cite la Montagnette : 3,3 km aller-retour, 110 m de dénivelé (t. 305).
 - Avant mai, l'enneigement limite la randonnée pédestre ; les raquettes sont une option (t. 303).
 - Le projet reste une promesse, non une scène jouée (t. 305–307).

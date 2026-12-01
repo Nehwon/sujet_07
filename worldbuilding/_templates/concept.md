@@ -26,7 +26,7 @@ Interprétations des personnages, théories, incertitudes. Toujours signaler la 
 
 ## Implications
 
-Conséquences pour Will, le Consortium, le monde extérieur.
+Conséquences pour le Sujet 07, le Consortium, le monde extérieur.
 
 ## Acteurs liés
 

@@ -27,7 +27,7 @@ tags: [phenomene, etats-persistants, reseau, promethee]
 
 ## Ce qui est supposé
 
-- Les états persistants pourraient être les **résidus d'unités cognitives biologiques déconnectées** — des « fantômes dans la machine » — plutôt que de simples artefacts logiciels (hypothèse d'Élise et de Will, t. 259).
+- Les états persistants pourraient être les **résidus d'unités cognitives biologiques déconnectées** — des « fantômes dans la machine » — plutôt que de simples artefacts logiciels (hypothèse d'Élise et du Sujet 07, t. 259).
 - Ils pourraient expliquer une partie des anomalies réseau et des comportements coordonnés observés dans les plateformes bio.
 - Le lien avec les six paires BIO-HOST-07 et la transition CONTINUITY/07 reste à établir.
 
@@ -41,7 +41,7 @@ tags: [phenomene, etats-persistants, reseau, promethee]
 
 | Personnage / groupe | Lien |
 |---|---|
-| [Will](../personnages/will.md) | Perçoit des états électroniques actifs, pas les appareils hors tension |
+| [Sujet 07](../personnages/sujet-07.md) | Perçoit des états électroniques actifs, pas les appareils hors tension |
 | [Étienne Marchal](../personnages/etienne-marchal.md) | Analyse les captures et les journaux de synchronisation |
 | [NIGHT WATCH](../artefacts/night-watch.md) | Agent chargé de caractériser les états persistants |
 | [Suspension de la purge](suspension-purge.md) | Décision directement liée |

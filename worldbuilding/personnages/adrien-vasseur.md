@@ -9,7 +9,9 @@ affiliation: Consortium — direction de l'établissement
 
 # Pr Adrien Vasseur
 
-> **Directeur de l'établissement.** Autorité scientifique et hiérarchique, prudent et politique, il protège l'institution autant que ses chercheurs — et sait plus de choses qu'il n'en dit.
+> **Responsable technique et sécurité des systèmes du Consortium.** Prudent et politique, il protège l'institution autant que le Sujet 07 — et sait plus de choses qu'il n'en dit.
+
+> **Rétcon de continuité.** Les fiches antérieures le présentaient comme directeur de l'établissement. Le t. 464 corrige explicitement cette méprise : Adrien est responsable technique et sécurité des systèmes, la direction du complexe revenant à Marc Delmas. La version récente est retenue comme canon.
 
 ## Identité
 
@@ -19,8 +21,8 @@ affiliation: Consortium — direction de l'établissement
 | Titre | Professeur |
 | Âge | Environ 50 ans |
 | Genre | Masculin |
-| Occupation | Directeur de l'établissement |
-| Affiliation | Consortium |
+| Occupation | Responsable technique et sécurité des systèmes (t. 464) |
+| Affiliation | Consortium — systèmes et sécurité |
 | Statut | Actif |
 
 ## Apparence
@@ -64,30 +66,30 @@ Homme d'une cinquantaine d'années, grand, cheveux gris soigneusement coiffés. 
 
 | Personnage | Nature du lien | État |
 |---|---|---|
-| [Will](will.md) | Sujet d'étude, protégé ambigu | Bienveillance intéressée, méfiance réciproque |
+| [Sujet 07](sujet-07.md) | Sujet d'étude, protégé ambigu | Bienveillance intéressée, méfiance réciproque |
 | [Élise Moreau](elise-moreau.md) | Subordonnée et consœur | Coopération, désaccord sur la transparence |
 | [Étienne Marchal](etienne-marchal.md) | Subordonné | Confiance technique |
 | [Marc Delmas](marc-delmas.md) | Subordonné | Relation professionnelle |
 
 ## Rôle dans l'histoire
 
-Adrien incarne l'autorité qui ouvre et ferme les portes. Il autorise les examens, les accès aux archives, les copies isolées, les expériences. Il sait manifestement plus de choses que ce qu'il révèle sur PROMÉTHÉE, sur l'origine de Will et sur la crise extérieure.
+Adrien incarne l'autorité qui ouvre et ferme les portes. Il autorise les examens, les accès aux archives, les copies isolées, les expériences. Il sait manifestement plus de choses que ce qu'il révèle sur PROMÉTHÉE, sur l'origine du Sujet 07 et sur la crise extérieure.
 
-Il n'est pas un adversaire : il est un responsable pris entre la vérité scientifique, la sécurité de l'institution et la protection de Will. Ses décisions pèseront lourd dans la suite.
+Il n'est pas un adversaire : il est un responsable pris entre la vérité scientifique, la sécurité de l'institution et la protection du Sujet 07. Ses décisions pèseront lourd dans la suite.
 
 ## Secrets et fils ouverts
 
 - Ce qu'il sait exactement de PROMÉTHÉE et de BIO-HOST-07.
-- Ce qu'il sait de l'origine de Will.
+- Ce qu'il sait de l'origine du Sujet 07.
 - Les informations classifiées auxquelles il a accès sur la crise extérieure.
 - Sa décision future : divulguer, protéger ou instrumentaliser.
-- La raison pour laquelle il tient tant à garder Will dans l'établissement.
+- La raison pour laquelle il tient tant à garder le Sujet 07 dans l'établissement.
 
 ## Chronologie
 
 | Date in-game | Événement | Réf. |
 |---|---|---|
-| 18/11/2058 | Rencontre de Will au laboratoire central | t. 21 |
+| 18/11/2058 | Rencontre du Sujet 07 au laboratoire central | t. 21 |
 | 18/11/2058 | Briefing sur la situation mondiale | t. 77-81 |
 | 19/11/2058 | Enquête serveur, archives, coordination | t. 180+ |
 | 19/11/2058 | Repas d'équipe, projets de randonnée | t. 300+ |
@@ -103,3 +105,11 @@ Il n'est pas un adversaire : il est un responsable pris entre la vérité scient
 - Apparence et fonction : t. 21.
 - Aucun animal, cactus : t. 135.
 - Accès à des informations classifiées : t. 132.
+
+## Mise à jour — tours 375 à 766
+
+- **Rôle exact.** Responsable technique et sécurité des systèmes (t. 464) ; se présente à Sixt comme la « frontière » (t. 430).
+- **Fonctions observées.** Confirme l'architecture de STATE LAB devant Marc (t. 572) ; gère les accès, les messages à la direction, l'audit des flux du laboratoire (t. 625-632, 739-741) ; récupère la guitare et le matériel des activités (t. 524-526).
+- **Position sur le Sujet 07.** « Je ne vais pas te mettre à pied d'un poste que tu n'occupes pas encore » (t. 625) ; ne cautionne pas l'intrusion mais le protège ; veut « un moyen légal et sécurisé » (t. 628-629) ; envisage une clause contractuelle sur les accès non autorisés.
+- **Musique.** Guitariste autodidacte (t. 482) ; violoncelle à la technique hésitante (t. 536) ; réclame une revanche à la guitare (t. 526).
+- **Vie privée.** Prend l'ascenseur pour deux étages (t. 459) ; aucun détail familial établi.

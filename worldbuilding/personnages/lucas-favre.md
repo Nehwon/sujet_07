@@ -24,7 +24,7 @@ affiliation: Famille de Sophie
 
 ## Apparence
 
-Garçon de 11 ans, cheveux assez foncés (t. 102), visage que Will ne connaît pas. Il apparaît à l'écran lors de l'appel vidéo, auprès de sa grand-mère (t. 115).
+Garçon de 11 ans, cheveux assez foncés (t. 102), visage que le Sujet 07 ne connaît pas. Il apparaît à l'écran lors de l'appel vidéo, auprès de sa grand-mère (t. 115).
 
 ## Psychologie
 
@@ -62,13 +62,13 @@ Garçon de 11 ans, cheveux assez foncés (t. 102), visage que Will ne connaît p
 |---|---|---|
 | [Sophie](sophie-favre.md) | Mère | Séparation temporaire |
 | Grand-mère (non fichée) | Gardienne à une quarantaine de kilomètres | Présente |
-| [Will](will.md) | Inconnu, a rendu l'appel possible | Indifférent |
+| [Sujet 07](sujet-07.md) | Inconnu, a rendu l'appel possible | Indifférent |
 
 ## Rôle dans l'histoire
 
 Lucas est un enjeu humain hors du centre. Il donne un visage concret aux conséquences de la crise et à la situation de Sophie.
 
-Il permet aussi à Will d'agir pour quelqu'un d'autre sans intérêt stratégique, et à Adrien de montrer qu'il peut utiliser les moyens du Consortium pour un geste personnel.
+Il permet aussi au Sujet 07 d'agir pour quelqu'un d'autre sans intérêt stratégique, et à Adrien de montrer qu'il peut utiliser les moyens du Consortium pour un geste personnel.
 
 ## Secrets et fils ouverts
 

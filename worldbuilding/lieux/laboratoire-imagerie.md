@@ -6,7 +6,7 @@ tags: [etablissement, consortium, imagerie, medecine]
 
 # Laboratoire d'imagerie
 
-> **Salle d'examen cérébral équipée d'un anneau d'imagerie et de bras articulés.** Will y subit les scans qui révèlent une organisation neuronale inhabituelle.
+> **Salle d'examen cérébral équipée d'un anneau d'imagerie et de bras articulés.** le Sujet 07 y subit les scans qui révèlent une organisation neuronale inhabituelle.
 
 ## Localisation
 
@@ -23,11 +23,11 @@ Une salle vaste, presque vide, dominée par un anneau large ouvert sur les côt�
 
 La lumière est bleutée, froide, réfléchie par les surfaces métalliques. Les machines émettent un bourdonnement grave et régulier, entrecoupé de clics. L'air sent le plastique, l'électronique et le gel de contact.
 
-Une technicienne vérifie les paramètres sur une console. Le patient s'allonge, l'anneau tourne, les images apparaissent en coupe sur les écrans. Will perçoit l'activité des appareils comme une présence dense, structurée, presque lisible.
+Une technicienne vérifie les paramètres sur une console. Le patient s'allonge, l'anneau tourne, les images apparaissent en coupe sur les écrans. Le Sujet 07 perçoit l'activité des appareils comme une présence dense, structurée, presque lisible.
 
 ## Fonction
 
-Imagerie morphologique et fonctionnelle, examens neurologiques, comparaison avec des modèles de référence. C'est ici que l'équipe constate que le cerveau de Will ne se comporte pas comme un cerveau ordinaire.
+Imagerie morphologique et fonctionnelle, examens neurologiques, comparaison avec des modèles de référence. C'est ici que l'équipe constate que le cerveau du Sujet 07 ne se comporte pas comme un cerveau ordinaire.
 
 ## Ambiance
 
@@ -37,7 +37,7 @@ Technique, silencieuse, impressionnante. Le patient est seul dans la machine ; l
 
 | Personnage | Lien avec le lieu |
 |---|---|
-| [Will](../personnages/will.md) | Patient examiné |
+| [Sujet 07](../personnages/sujet-07.md) | Patient examiné |
 | [Élise Moreau](../personnages/elise-moreau.md) | Médecin, supervise les examens |
 | [Adrien Vasseur](../personnages/adrien-vasseur.md) | Directeur, consulte les résultats |
 

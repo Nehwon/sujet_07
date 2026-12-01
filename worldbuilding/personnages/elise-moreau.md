@@ -9,7 +9,7 @@ affiliation: Consortium — établissement de recherche
 
 # Dr Élise Moreau
 
-> **Médecin référente de Will.** Neurologue franche et protectrice, elle accompagne le Sujet 07 sans le materniser et devient la conscience morale du groupe.
+> **Médecin référente du Sujet 07.** Neurologue franche et protectrice, elle accompagne le Sujet 07 sans le materniser et devient la conscience morale du groupe.
 
 ## Identité
 
@@ -32,7 +32,7 @@ Femme d'environ quarante ans, cheveux bruns attachés, blouse blanche, tablette 
 ## Psychologie
 
 - **Franche.** Dit ce qu'elle sait, reconnaît ses incertitudes, ne pratique pas le mensonge confortable.
-- **Protectrice sans être maternelle.** Elle veille sur Will, mais s'adresse à lui comme à une personne capable de comprendre.
+- **Protectrice sans être maternelle.** Elle veille sur le Sujet 07, mais s'adresse à lui comme à une personne capable de comprendre.
 - **Rigoureuse.** Distingue les hypothèses des faits ; refuse de conclure trop vite.
 - **Lucide et inquiète.** Elle sait que la situation extérieure est plus grave que les bulletins officiels et que la direction ne dit pas tout.
 - **Vie personnelle discrète.** Célibataire depuis deux ans, sans enfants. Elle a un chat gris nommé Newton, gardé par sa sœur. Elle aime les vieux romans policiers et la randonnée ; elle cuisine mal.
@@ -65,29 +65,29 @@ Femme d'environ quarante ans, cheveux bruns attachés, blouse blanche, tablette 
 
 | Personnage | Nature du lien | État |
 |---|---|---|
-| [Will](will.md) | Patiente, puis personne de confiance | Attachement réciproque, honnêteté exigeante |
+| [Sujet 07](sujet-07.md) | Patiente, puis personne de confiance | Attachement réciproque, honnêteté exigeante |
 | [Adrien Vasseur](adrien-vasseur.md) | Supérieur hiérarchique | Coopération, tension sur la transparence |
 | [Étienne Marchal](etienne-marchal.md) | Collègue | Confiance professionnelle |
 | [Marc Delmas](marc-delmas.md) | Collègue | Relation fonctionnelle |
 
 ## Rôle dans l'histoire
 
-Élise est la première adulte à traiter Will comme un sujet et non comme un objet. Elle organise les examens, l'accompagne dans l'établissement, le défend devant Adrien et devient progressivement son point d'ancrage affectif et moral.
+Élise est la première adulte à traiter le Sujet 07 comme un sujet et non comme un objet. Elle organise les examens, l'accompagne dans l'établissement, le défend devant Adrien et devient progressivement son point d'ancrage affectif et moral.
 
-Elle porte une partie du secret institutionnel : elle n'ignore pas que la situation extérieure est grave, ni qu'Adrien dispose d'informations classifiées. Elle choisit de ne pas tout dire à Will, tout en refusant de lui mentir.
+Elle porte une partie du secret institutionnel : elle n'ignore pas que la situation extérieure est grave, ni qu'Adrien dispose d'informations classifiées. Elle choisit de ne pas tout dire au Sujet 07, tout en refusant de lui mentir.
 
 ## Secrets et fils ouverts
 
-- Ce qu'elle ignore encore de PROMÉTHÉE et de l'origine exacte de Will.
-- Jusqu'où elle est prête à aller contre l'institution pour protéger Will.
+- Ce qu'elle ignore encore de PROMÉTHÉE et de l'origine exacte du Sujet 07.
+- Jusqu'où elle est prête à aller contre l'institution pour protéger le Sujet 07.
 - Ce qu'elle a compris des résultats génomiques en attente.
-- Sa réaction future si elle découvre que Will lui a caché certaines actions.
+- Sa réaction future si elle découvre que le Sujet 07 lui a caché certaines actions.
 
 ## Chronologie
 
 | Date in-game | Événement | Réf. |
 |---|---|---|
-| 18/11/2058 | Première rencontre avec Will, évaluation cognitive | t. 9 |
+| 18/11/2058 | Première rencontre avec le Sujet 07, évaluation cognitive | t. 9 |
 | 18/11/2058 | Examens, imagerie, présentation d'Adrien | t. 10-30 |
 | 18/11/2058 | Confidence sur la gravité de la situation extérieure | t. 132 |
 | 19/11/2058 | Enquête, archives, repas en ville | t. 200-300 |
@@ -105,3 +105,12 @@ Elle porte une partie du secret institutionnel : elle n'ignore pas que la situat
 - Âge, parcours et vie personnelle : t. 130-135.
 - Gravité de la situation extérieure reconnue : t. 132.
 - Chat Newton, sœur, romans policiers, randonnée, cuisine : t. 135.
+
+## Mise à jour — tours 375 à 766
+
+- **Rôle.** Médecin du Consortium, référente du Sujet 07 et praticienne d'Élise elle-même (t. 587, 627). Elle arbitre les sorties, les traitements et les rythmes du Sujet 07.
+- **Grossesse.** Malaise avec arythmie pendant une consultation (t. 588) ; **β-hCG 1 860 UI/L** validé (t. 623, 633) ; grossesse confirmée ; terme et localisation à établir par échographie ; cause de l'arythmie inconnue ; traitements révisés (t. 635, 691-696, 720).
+- **État final.** Fatigue persistante, pas de nouveau malaise, paramètres plus stables ; elle n'est pas « sortie d'affaire » (t. 720).
+- **Psychologie.** Refuse la logique de dette : « tu es une personne, pas une dette à rembourser » (t. 628) ; exige que le Sujet 07 ne suspende pas seul les règles (t. 628) ; refuse qu'il redevienne « objet d'enquête » (t. 743).
+- **Goûts.** Piano dans l'enfance (t. 482), chant, Ceylan au quotidien (t. 456) ; veut apprendre la chanson celtique et rejoindre la chorale (t. 717-718, 762).
+- **Vie privée.** Chat Newton, resté chez elle (t. 402-404). Identité du père de l'enfant : non établie.

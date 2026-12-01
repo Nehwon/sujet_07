@@ -9,7 +9,7 @@ affiliation: La Table des Ateliers
 
 # Laurent Paccard
 
-> **Chef du restaurant La Table des Ateliers.** Curieux et humble, il reconnaît que Will a presque retrouvé sa recette de soupe et propose de lui donner la fiche technique exacte.
+> **Chef du restaurant La Table des Ateliers.** Curieux et humble, il reconnaît que le Sujet 07 a presque retrouvé sa recette de soupe et propose de lui donner la fiche technique exacte.
 
 ## Identité
 
@@ -29,7 +29,7 @@ Homme d'une cinquantaine d'années, veste de cuisine blanche, manches retroussé
 ## Psychologie
 
 - **Curieux.** Il vient volontiers voir le client qui s'intéresse à sa soupe (t. 100, 288).
-- **Humble.** Il reconnaît sans difficulté que Will a retrouvé une bonne partie de sa méthode (t. 289).
+- **Humble.** Il reconnaît sans difficulté que le Sujet 07 a retrouvé une bonne partie de sa méthode (t. 289).
 - **Passionné.** Il aime parler de sa cuisine et propose de donner sa recette exacte (t. 100, 289).
 - **Chaleureux.** Il rit franchement, s'assoit à la table et met les convives à l'aise (t. 289).
 
@@ -61,7 +61,7 @@ Homme d'une cinquantaine d'années, veste de cuisine blanche, manches retroussé
 
 | Personnage | Nature du lien | État |
 |---|---|---|
-| [Will](will.md) | Client doué, presque un apprenti | Curiosité amusée |
+| [Sujet 07](sujet-07.md) | Client doué, presque un apprenti | Curiosité amusée |
 | [Élise Moreau](elise-moreau.md) | Cliente, a demandé le chef | Cordial |
 | [Adrien Vasseur](adrien-vasseur.md) | Client | Cordial |
 | [Étienne Marchal](etienne-marchal.md) | Client, taquineries | Amusé |
@@ -69,14 +69,14 @@ Homme d'une cinquantaine d'années, veste de cuisine blanche, manches retroussé
 
 ## Rôle dans l'histoire
 
-Laurent offre une scène de normalité et de plaisir. Il permet à Will de montrer une capacité d'analyse sensorielle hors norme dans un cadre non menaçant, et donne au groupe un moment de repas, de projets et de liens.
+Laurent offre une scène de normalité et de plaisir. Il permet au Sujet 07 de montrer une capacité d'analyse sensorielle hors norme dans un cadre non menaçant, et donne au groupe un moment de repas, de projets et de liens.
 
 Il rappelle aussi que le monde extérieur continue : un restaurant, une brigade, des clients, une soupe réussie.
 
 ## Secrets et fils ouverts
 
-- Donnera-t-il réellement sa fiche technique à Will ?
-- A-t-il remarqué quelque chose d'étrange chez Will ?
+- Donnera-t-il réellement sa fiche technique au Sujet 07 ?
+- A-t-il remarqué quelque chose d'étrange chez le Sujet 07 ?
 - Le restaurant est-il affecté par la crise (approvisionnement, connexions) ?
 
 ## Chronologie

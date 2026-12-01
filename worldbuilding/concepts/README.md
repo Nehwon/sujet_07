@@ -23,8 +23,8 @@ Index des programmes, théories, organisations et événements. Les 17 fiches so
 |---|---|---|---|
 | États persistants | Processus survivant à la déconnexion | Hypothèse ouverte | [etats-persistants.md](etats-persistants.md) |
 | Processus orphelins | États sans instance d'origine | Confirmé, nature incertaine | [processus-orphelins.md](processus-orphelins.md) |
-| Perception directe | Capacité de Will à percevoir les systèmes actifs | Observé | [perception-directe.md](perception-directe.md) |
-| Action par intention | Capacité de Will à agir sans commande classique | Observé | [action-par-intention.md](action-par-intention.md) |
+| Perception directe | Capacité du Sujet 07 à percevoir les systèmes actifs | Observé | [perception-directe.md](perception-directe.md) |
+| Action par intention | Capacité du Sujet 07 à agir sans commande classique | Observé | [action-par-intention.md](action-par-intention.md) |
 | Bruit réseau porteur de messages | Trames répétitives, datagramme caché | Hypothèse forte | [bruit-reseau.md](bruit-reseau.md) |
 
 ## Organisations et entités
@@ -33,7 +33,7 @@ Index des programmes, théories, organisations et événements. Les 17 fiches so
 |---|---|---|---|
 | Consortium | Organisation de recherche | Confirmé | [consortium.md](consortium.md) |
 | Institut européen de bio-ingénierie | Rattachement institutionnel | Confirmé | [institut-europeen-bioingenierie.md](institut-europeen-bioingenierie.md) |
-| Association hébergeuse | Infrastructure de calcul contactée par Will | En attente | [association-hebergeuse.md](association-hebergeuse.md) |
+| Association hébergeuse | Infrastructure de calcul contactée par le Sujet 07 | En attente | [association-hebergeuse.md](association-hebergeuse.md) |
 | E. Kallistratos | Identité d'opérateur | Non identifiée | [e-kallistratos.md](e-kallistratos.md) |
 
 ## Événements
@@ -48,3 +48,17 @@ Index des programmes, théories, organisations et événements. Les 17 fiches so
 
 - Toujours séparer « ce qui est établi » de « ce que les personnages supposent ».
 - Un concept peut avoir plusieurs noms dans la campagne : noter les variantes.
+
+## Ajouts des tours 375 à 766
+
+| Concept | Nature | Statut | Fiche |
+|---|---|---|---|
+| Dossier 07 | Référence d'intégration PROMÉTHÉE | Confirmé, incomplet | [dossier-07.md](dossier-07.md) |
+| Site expérimental | Site distinct du Consortium, promoteur inconnu | Mention documentaire | [site-experimental.md](site-experimental.md) |
+| Cadre juridique de la recherche | Code de la santé publique, L.1121-x | Confirmé | [cadre-juridique-recherche.md](cadre-juridique-recherche.md) |
+| Consolidation nocturne | Hypothèse d'intégration des savoirs pendant le sommeil | Hypothèse du Sujet 07 | [consolidation-nocturne.md](consolidation-nocturne.md) |
+| Compartimentation | Traitement simultané de plusieurs flux | Observé, non expliqué | [compartimentation.md](compartimentation.md) |
+| Hyperviseur HV-03 | Infrastructure hébergeant STATE LAB | Confirmé | [hyperviseur-hv-03.md](hyperviseur-hv-03.md) |
+| Canal de transfert | Passage cognitif unilatéral construit par le Sujet 07 | Confirmé | [canal-de-transfert.md](canal-de-transfert.md) |
+| Conscience distribuée | Débat théorique soulevé par Sixt | Débat ouvert | [conscience-distribuee.md](conscience-distribuee.md) |
+| Mémoire procédurale | Cadre d'interprétation des savoir-faire du Sujet 07 | Confirmé comme cadre | [memoire-procedurale.md](memoire-procedurale.md) |

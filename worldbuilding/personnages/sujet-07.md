@@ -1,33 +1,49 @@
 ---
 type: personnage
-statut: actif
-alias: [Sujet 07, Will]
+statut: canon
+alias: [Sujet 07]
 tags: [protagoniste, sujet, amnesie, promethee, bio-host]
 age: environ 12 ans (apparence 10-12)
 affiliation: aucune (sujet d'étude du Consortium)
 ---
 
-# Will — Sujet 07
+# Sujet 07 — personnage joueur
 
-> **Protagoniste.** Garçon amnésique d'environ douze ans, sujet d'étude du Consortium, doté d'une perception directe des systèmes électroniques. Il enquête sur sa propre origine et sur le programme PROMÉTHÉE.
+> **Fiche du personnage joueur.** Le personnage joueur est le **Sujet 07**, enfant amnésique d'environ douze ans. Son **sexe** est choisi par le joueur à l'ouverture, **avant la première scène**. Son **prénom** est choisi avec Élise dans les premières répliques. Aucun jet, aucun tirage et aucun hasard ne décide de l'identité.
+>
+> **Protagoniste.** Enfant amnésique d'environ douze ans, sujet d'étude du Consortium, doté d'une perception directe des systèmes électroniques. Il enquête sur sa propre origine et sur le programme PROMÉTHÉE.
 
 ## Identité
 
 | Champ | Valeur |
 |---|---|
-| Nom | Will (nom provisoire) |
+| Nom | Choisi par le joueur avec Élise ; prénom provisoire, pas son identité civile |
 | Désignation | Sujet 07 |
 | Âge | Environ 12 ans ; apparence 10 à 12 ans |
-| Genre | Masculin |
+| Genre | Choisi par le joueur à l'ouverture |
 | Occupation | Aucune ; sujet d'observation et de tests |
 | Affiliation | Consortium (sous tutelle médicale) |
 | Statut | Vivant, libre de ses mouvements dans l'établissement |
 
-Will ne se souvient ni de son nom, ni de ses parents, ni de son passé. Le prénom « Will » lui a été donné comme nom provisoire. « Sujet 07 » est son identifiant de protocole.
+## Ce qui est fixé
+
+- Amnésie autobiographique ; mémoire sémantique et procédurale intactes.
+- Perception directe des systèmes électroniques actifs ; action par l'intention.
+- Apprentissage accéléré, mémoire motrice étendue, oreille absolue.
+- Corps d'enfant prépubère, en bonne santé apparente, sans implant visible.
+- Bracelet médical « SUJET 07 — ÉVEILLÉ » au poignet droit.
+- Statut de sujet d'étude du Consortium ; dossier 07 et programme PROMÉTHÉE.
+
+## Ce qui est ouvert
+
+- Le prénom et le genre : choix du joueur, pas un canon, pas un jet.
+- Le passé, les parents, l'origine biologique.
+- La nature exacte de l'intégration et du lien avec PROMÉTHÉE.
+- L'avenir du personnage.
 
 ## Apparence
 
-Garçon prépubère de proportions humaines normales. Silhouette mince et athlétique, musculature étonnamment dessinée pour son âge, sans hypertrophie de culturiste. Visage juvénile, sérieux, regard attentif.
+Enfant prépubère de proportions humaines normales. Silhouette mince et athlétique, musculature étonnamment dessinée pour son âge, sans hypertrophie de culturiste. Visage juvénile, sérieux, regard attentif.
 
 - Cheveux brun foncé, courts, légèrement en bataille (référence visuelle validée).
 - Peau claire, pas de cicatrice chirurgicale ni de tatouage.
@@ -101,7 +117,7 @@ Référence visuelle : [`../assets/will-reference.png`](../../assets/will-refere
 
 ## Rôle dans l'histoire
 
-Will est le point de vue du joueur et le centre du mystère. Il relie trois fils :
+Le Sujet 07 est le point de vue du joueur et le centre du mystère. Il relie trois fils :
 
 1. **Son identité** : d'où vient-il, pourquoi est-il amnésique, qu'est-ce que le Sujet 07 ?
 2. **PROMÉTHÉE** : le programme de continuité cognitive, ses BIO-HOST, ses états persistants.
@@ -144,4 +160,20 @@ Son arc va du cobaye qui subit des examens à l'enquêteur qui décide de ce qu'
 - Examen corporel détaillé : t. 122.
 - La perception d'un appareil hors tension échoue : t. 360-361.
 - Le bracelet est le seul dispositif artificiel identifié : t. 122.
-- Les capacités de Will ne sont pas magiques : elles ont des limites et peuvent échouer.
+- Les capacités du Sujet 07 ne sont pas magiques : elles ont des limites et peuvent échouer.
+
+## Mise à jour — tours 375 à 766
+
+- **Perception et action.** Connexion au réseau sans interface ni commande (t. 377) ; optimisation d'une infrastructure « au niveau atomique » (t. 388) ; construction puis démontage d'un [canal de transfert](../concepts/canal-de-transfert.md) (t. 389-395) ; commande mentale d'une imprimante (t. 569) ; création d'un point d'accès Wi-Fi et d'un relais satellite en zone blanche (t. 705-709) ; projection de partitions directement dans sa tablette (t. 758).
+- **Coût.** Perte de connaissance après la migration de Sixt (t. 391), fatigue psychique intense, sommeil de plus de vingt heures (t. 398), perte temporaire puis fragmentaire de la perception du réseau (t. 399).
+- **Mémoire procédurale étendue.** Arts martiaux non nommables (t. 406-412), parkour (t. 466), cuisine (t. 413), musique (t. 483-541), médecine (t. 600, 639-690). Oreille absolue (t. 491-495). Il joue à la première audition des morceaux qu'il ne connaît pas (t. 510-512).
+- **Musique.** Préfère le violon (t. 542) ; joue Paganini, Bach, Bartók, puis quatre versions de *La Lettre à Élise* (t. 653-661, 714). Chante et improvise en gaélique, français, arabe et japonais (t. 749-757).
+- **Médecine.** Assimile une formation théorique en quelques heures, mais constate que comprendre n'est pas exécuter (t. 591, 600). Examens : 96 %, 98 %, 86 %, 92 %, puis 97 % en 1 h 48 (t. 642-685).
+- **Compartmentation.** Décrit sa capacité à traiter plusieurs flux simultanément ; comparée sans conclusion aux structures atypiques de ses examens neurologiques (t. 618, 708). Voir [compartimentation](../concepts/compartimentation.md).
+- **Statut.** Déclare avoir « 10 ou 11 ans » (t. 738). Aucun contrat signé ; dossier 07 et PROMÉTHÉE ouverts ; piste des parents non résolue.
+- **Traits nouveaux.** Refuse la dette et la pitié (t. 583, 628) ; s'excuse après ses colères (t. 636) ; protège Élise jusqu'à l'intrusion (t. 621-627) ; apprend à demander l'autorisation (t. 744-747).
+
+## Références
+
+- Dossier détaillé : [`../../skill-sujet-07/SKILL.md`](../../skill-sujet-07/SKILL.md).
+- Démarrage : [`../../skill-demarrage/SKILL.md`](../../skill-demarrage/SKILL.md).

@@ -6,7 +6,7 @@ tags: [etablissement, consortium, medecine, prologue]
 
 # Chambre de réveil
 
-> **Chambre médicale individuelle où Will reprend connaissance, sans souvenir ni nom.** Petite pièce blanche et fermée du bloc médical du Consortium, conçue pour l'observation et l'évaluation d'un sujet.
+> **Chambre médicale individuelle où le Sujet 07 reprend connaissance, sans souvenir ni nom.** Petite pièce blanche et fermée du bloc médical du Consortium, conçue pour l'observation et l'évaluation d'un sujet.
 
 ## Localisation
 
@@ -23,7 +23,7 @@ Quatre murs blancs, un sol lisse, aucune fenêtre. La lumière est diffuse, pres
 
 Sur la gauche, une petite tablette métallique porte un gobelet transparent rempli d'eau. Face au lit, un écran noir encastré dans la paroi s'allume par un léger déclic. La porte n'a pas de poignée ; un voyant passe du rouge au vert, un mécanisme se déverrouille avec un claquement sec.
 
-L'air sent le désinfectant, le plastique et une note légèrement métallique. Le seul bruit de fond est le ronronnement régulier de la ventilation. Pour Will, la pièce est d'abord une odeur, puis un plafond blanc, puis un corps qu'il ne reconnaît pas tout à fait.
+L'air sent le désinfectant, le plastique et une note légèrement métallique. Le seul bruit de fond est le ronronnement régulier de la ventilation. Pour le Sujet 07, la pièce est d'abord une odeur, puis un plafond blanc, puis un corps qu'il ne reconnaît pas tout à fait.
 
 ## Fonction
 
@@ -37,14 +37,14 @@ Clinique, silencieuse, légèrement oppressante. L'absence de fenêtre et de poi
 
 | Personnage | Lien avec le lieu |
 |---|---|
-| [Will](../personnages/will.md) | Sujet observé, se réveille ici sans mémoire |
+| [Sujet 07](../personnages/sujet-07.md) | Sujet observé, se réveille ici sans mémoire |
 | [Élise Moreau](../personnages/elise-moreau.md) | Médecin référente, entre dans la chambre après les premières évaluations |
 
 ## Objets notables
 
 | Artefact | Emplacement |
 |---|---|
-| Bracelet médical blanc à module noir | Poignet droit de Will |
+| Bracelet médical blanc à module noir | Poignet droit du Sujet 07 |
 | Gobelet d'eau | Tablette métallique |
 | Écran mural d'évaluation | Mur face au lit |
 | Lit tubulaire | Centre de la pièce |
@@ -53,13 +53,13 @@ Clinique, silencieuse, légèrement oppressante. L'absence de fenêtre et de poi
 
 | Date in-game | Événement | Réf. |
 |---|---|---|
-| 18/11/2058 | Réveil de Will, amnésie complète, premières questions de la voix | t. 3–8 |
+| 18/11/2058 | Réveil du Sujet 07, amnésie complète, premières questions de la voix | t. 3–8 |
 | 18/11/2058 | Entrée du docteur Élise Moreau | t. 9 |
 | 18/11/2058 | Premiers examens et sortie vers le bloc médical | t. 9–20 |
 
 ## Notes de canon
 
-- Will ne se souvient ni de son nom, ni de son âge, ni de ses parents ; il conserve le langage, les connaissances générales et le raisonnement (t. 3–8).
+- Le Sujet 07 ne se souvient ni de son nom, ni de son âge, ni de ses parents ; il conserve le langage, les connaissances générales et le raisonnement (t. 3–8).
 - Il remarque une marque circulaire de piqûre au poignet droit et un bracelet blanc presque transparent à module noir (t. 8).
 - La pièce n'a aucune fenêtre et la porte ne s'ouvre que par commande extérieure (t. 3, t. 9).
 - L'odeur de désinfectant, de plastique et de métal est le premier souvenir sensoriel de la campagne (t. 3).

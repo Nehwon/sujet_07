@@ -6,7 +6,7 @@ tags: [document, json, prométhée, transition, continuity]
 
 # Manifeste continuity_manifest.json
 
-> **Acte de naissance administratif de Will.** Le manifeste décrit la transition CONTINUITY/07 : une source perdue, un réceptacle BIO-HOST-07, et une mémoire autobiographique volontairement exclue.
+> **Acte de naissance administratif du Sujet 07.** Le manifeste décrit la transition CONTINUITY/07 : une source perdue, un réceptacle BIO-HOST-07, et une mémoire autobiographique volontairement exclue.
 
 ## Identification
 
@@ -39,11 +39,11 @@ Le manifeste autorise et décrit le transfert d'une organisation cognitive vers 
 
 ## Histoire
 
-Le fichier est découvert dans le paquet `PROMETHEE_CONTINUITY` lors de l'analyse des archives numériques (t. 164). Il est déchiffré et lu par l'équipe. Il relie directement Will à BIO-HOST-07 et explique son amnésie autobiographique : elle n'est pas un accident, elle est spécifiée.
+Le fichier est découvert dans le paquet `PROMETHEE_CONTINUITY` lors de l'analyse des archives numériques (t. 164). Il est déchiffré et lu par l'équipe. Il relie directement le Sujet 07 à BIO-HOST-07 et explique son amnésie autobiographique : elle n'est pas un accident, elle est spécifiée.
 
 ## Pouvoir narratif
 
-- **Identité** : Will apprend qu'il est la destination d'une transition, pas un enfant ordinaire.
+- **Identité** : le Sujet 07 apprend qu'il est la destination d'une transition, pas un enfant ordinaire.
 - **Irréversibilité** : `NOT_RETAINED` et l'absence de rollback donnent au passé une valeur tragique.
 - **Responsabilité** : l'opérateur E. Kallistratos devient un nom à retrouver.
 - **Doute** : le manifeste décrit une procédure, pas son succès complet ; la source est `LOST`, pas « morte ».
@@ -52,7 +52,7 @@ Le fichier est découvert dans le paquet `PROMETHEE_CONTINUITY` lors de l'analys
 
 | Élément | Lien |
 |---|---|
-| [Will](../personnages/will.md) | Destination `BIO-HOST-07` |
+| [Sujet 07](../personnages/sujet-07.md) | Destination `BIO-HOST-07` |
 | [Dossier BIO-HOST-07](./dossier-bio-host-07.md) | Dossier biologique correspondant |
 | [PRM-AUTH-01](./prm-auth-01.md) | Référence d'authentification `continuity-auth` |
 | [PRM-COM](./prm-com.md) | Dépôt de la phase IV |

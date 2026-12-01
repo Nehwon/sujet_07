@@ -32,21 +32,21 @@ tags: [protocole, continuite, transfert, promethee]
 
 ## Ce qui est supposé
 
-- L'absence de mémoire autobiographique chez Will n'est donc pas un accident : elle est **prévue par le protocole** (t. 162–164).
-- CONTINUITY pourrait être appliqué à d'autres sujets que Will, mais aucun autre transfert nominatif n'a encore été identifié.
+- L'absence de mémoire autobiographique chez le Sujet 07 n'est donc pas un accident : elle est **prévue par le protocole** (t. 162–164).
+- CONTINUITY pourrait être appliqué à d'autres sujets que le Sujet 07, mais aucun autre transfert nominatif n'a encore été identifié.
 - Le protocole suppose qu'une organisation cognitive peut survivre à un changement complet de substrat ; cette hypothèse n'est pas validée scientifiquement aux yeux des personnages.
 
 ## Implications
 
-- Will est un cas d'application réussi — ou du moins déclaré tel — de CONTINUITY.
+- Le Sujet 07 est un cas d'application réussi — ou du moins déclaré tel — de CONTINUITY.
 - La question de son identité ne se réduit pas à « qui était-il avant » : le protocole a explicitement exclu de restaurer cette identité.
-- Si le protocole est rejouable, il peut créer d'autres continuités, ou écraser celle de Will.
+- Si le protocole est rejouable, il peut créer d'autres continuités, ou écraser celle du Sujet 07.
 
 ## Acteurs liés
 
 | Personnage / groupe | Lien |
 |---|---|
-| [Will](../personnages/will.md) | Instance transférée par CONTINUITY/07 |
+| [Sujet 07](../personnages/sujet-07.md) | Instance transférée par CONTINUITY/07 |
 | [E. Kallistratos](e-kallistratos.md) | Opérateur de la transition |
 | [Étienne Marchal](../personnages/etienne-marchal.md) | A déchiffré et analysé le payload |
 | [PROMÉTHÉE](promethee.md) | Programme porteur du protocole |

@@ -58,14 +58,14 @@ Inconnue. Les seuls indices sont des choix techniques : création d'une branche 
 
 | Personnage | Nature du lien | État |
 |---|---|---|
-| [Will](will.md) | A opéré la transition qui l'a installé dans BIO-HOST-07 | Inconnu de Will |
+| [Sujet 07](sujet-07.md) | A opéré la transition qui l'a installé dans BIO-HOST-07 | Inconnu du Sujet 07 |
 | [Étienne Marchal](etienne-marchal.md) | A retrouvé ses traces | Enquête |
 | [Adrien Vasseur](adrien-vasseur.md) | N'a pas encore expliqué son lien | Méfiance |
 | [PROMÉTHÉE](../concepts/promethee.md) | Programme porteur | Opérateur |
 
 ## Rôle dans l'histoire
 
-Kallistratos est le seul lien nominatif entre la transition et un être humain. Il incarne la question centrale : qui a créé Will, et pourquoi ?
+Kallistratos est le seul lien nominatif entre la transition et un être humain. Il incarne la question centrale : qui a créé le Sujet 07, et pourquoi ?
 
 Il peut être une personne, un compte de service, un pseudonyme ou une identité automatisée. Chaque hypothèse change le sens de l'enquête.
 

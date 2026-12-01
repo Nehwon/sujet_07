@@ -6,7 +6,7 @@ tags: [evenement, transition, continuity, will]
 
 # Transition CONTINUITY/07
 
-> **Le transfert du 14 novembre 2058 à 03:17 UTC** qui a fait passer une continuité cognitive de BIO-NET-03, déclarée perdue, vers BIO-HOST-07, active. C'est l'événement au cœur de l'origine de Will.
+> **Le transfert du 14 novembre 2058 à 03:17 UTC** qui a fait passer une continuité cognitive de BIO-NET-03, déclarée perdue, vers BIO-HOST-07, active. C'est l'événement au cœur de l'origine du Sujet 07.
 
 ## Définition
 
@@ -31,13 +31,13 @@ tags: [evenement, transition, continuity, will]
 
 ## Ce qui est supposé
 
-- Will est le sujet de cette transition, ou du moins son occupant actuel (hypothèse très forte, non dite explicitement par les documents).
+- Le Sujet 07 est le sujet de cette transition, ou du moins son occupant actuel (hypothèse très forte, non dite explicitement par les documents).
 - BIO-NET-03 pourrait être un substrat antérieur, un réseau, ou une unité détruite.
 - La transition pourrait avoir été déclenchée par une urgence, pas par un protocole planifié.
 
 ## Implications
 
-- L'identité antérieure de Will a été délibérément abandonnée : personne ne peut lui rendre son passé par simple restauration.
+- L'identité antérieure du Sujet 07 a été délibérément abandonnée : personne ne peut lui rendre son passé par simple restauration.
 - La transition est le point de convergence de PROMÉTHÉE, CONTINUITY, BIO-HOST et E. Kallistratos.
 - Elle s'est produite 15 secondes après la dernière authentification de Kallistratos.
 
@@ -45,7 +45,7 @@ tags: [evenement, transition, continuity, will]
 
 | Personnage / groupe | Lien |
 |---|---|
-| [Will](../personnages/will.md) | Destination de la transition |
+| [Sujet 07](../personnages/sujet-07.md) | Destination de la transition |
 | [E. Kallistratos](e-kallistratos.md) | Opérateur |
 | [CONTINUITY](continuity.md) | Protocole appliqué |
 | [BIO-HOST](bio-host.md) | Substrat d'accueil |

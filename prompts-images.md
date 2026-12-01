@@ -3,23 +3,25 @@
 > Demandes extraites de la transcription, avec les prompts fournis par le MJ. Les images correspondantes sont dans `assets/`.
 >
 > Les prompts sont reproduits tels quels. Quand aucun prompt n'a été fourni (génération directe par ChatGPT), c'est signalé.
+>
+> **Apparence.** Les prompts ci-dessous décrivent le Sujet 07, un garçon. Pour une nouvelle partie, adapter le prénom et l'apparence au sexe et au prénom choisis par le joueur.
 
 ---
 
-## 1. Will — image de référence (Qwen 2.1 / ComfyUI)
+## 1. Le Sujet 07 — image de référence (Qwen 2.1 / ComfyUI)
 
 **Demande — tour 176, 26/11/2026 15:45**
 
-> (hors jeu : pourrais-tu créer un prompt en anglais pour générer le personnage principal (sujet 07 ou Will) dans QWEN 2.1 sous ComfyUI ?
+> (hors jeu : pourrais-tu créer un prompt en anglais pour générer le personnage principal (sujet 07 ou le Sujet 07) dans QWEN 2.1 sous ComfyUI ?
 
 **Intention du MJ**
 
-Représenter Will comme un garçon de 10 à 12 ans dont l'apparence physique contraste avec ses capacités cognitives et physiques inhabituelles. Il doit rester visiblement humain, préadolescent, sans apparence de cyborg ni de super-héros. Éléments établis dans l'histoire : musculature étonnamment développée mais naturelle, proportions humaines normales, absence de cicatrices ou d'implants visibles, bracelet d'identification médical au poignet droit.
+Représenter le Sujet 07 comme un garçon de 10 à 12 ans dont l'apparence physique contraste avec ses capacités cognitives et physiques inhabituelles. Il doit rester visiblement humain, préadolescent, sans apparence de cyborg ni de super-héros. Éléments établis dans l'histoire : musculature étonnamment développée mais naturelle, proportions humaines normales, absence de cicatrices ou d'implants visibles, bracelet d'identification médical au poignet droit.
 
 ### Positive prompt
 
 ```text
-A realistic hand-drawn illustration for a mature science-fiction graphic novel, depicting a young human boy known as Subject 07, provisionally named Will.
+A realistic hand-drawn illustration for a mature science-fiction graphic novel, depicting a young human boy known as Subject 07.
 
 Character appearance:
 
@@ -60,14 +62,14 @@ adult man, teenager, mature facial features, exaggerated muscular body, bodybuil
 
 ### Précautions données par le MJ
 
-- Le terme *preadolescent* est important : il évite que le modèle transforme Will en adolescent de 16 ans.
+- Le terme *preadolescent* est important : il évite que le modèle transforme le Sujet 07 en adolescent de 16 ans.
 - *Lean, well-conditioned body* et *natural musculature* devraient limiter les musculatures disproportionnées.
 - Les cheveux, les yeux et l'origine ethnique sont volontairement indéterminés : ils n'avaient pas encore été établis dans l'histoire.
 - Le bracelet est un détail d'identification important, mais il ne doit pas devenir l'élément dominant de l'image.
 
 ### Référence validée en jeu
 
-Image produite puis validée comme référence canonique de Will (tour 176). Traits retenus :
+Image produite puis validée comme référence canonique du Sujet 07 (tour 176). Traits retenus :
 
 - Âge apparent : environ 10–12 ans.
 - Cheveux : brun foncé, courts, légèrement en bataille.
@@ -81,11 +83,11 @@ Image produite puis validée comme référence canonique de Will (tour 176). Tra
 
 ---
 
-## 2. Will — animation I2V (Wan 2.2 / ComfyUI)
+## 2. Le Sujet 07 — animation I2V (Wan 2.2 / ComfyUI)
 
 **Demande — tour 178, 26/11/2026 15:57**
 
-> Peux-tu me proposer un prompt I2V pour animer Will pendant sa session de mouvement d'art martiaux (en me donnant les paramètres ? ) pour Wan 2.2 sous comfyUI ?
+> Peux-tu me proposer un prompt I2V pour animer le Sujet 07 pendant sa session de mouvement d'art martiaux (en me donnant les paramètres ? ) pour Wan 2.2 sous comfyUI ?
 
 **Intention :** séquence de 5 secondes, taï-chi lent puis kung-fu rapide, caméra fixe, plan pied, cohérence du personnage et du bracelet.
 
@@ -142,7 +144,7 @@ photorealistic, 3D render, anime, manga, cartoon, superhero movements, exaggerat
 
 ### Conseils du MJ
 
-- Utiliser l'illustration de Will comme image d'entrée (format portrait 2:3) ; ajouter de l'espace plutôt que rogner la tête ou les pieds.
+- Utiliser l'illustration du Sujet 07 comme image d'entrée (format portrait 2:3) ; ajouter de l'espace plutôt que rogner la tête ou les pieds.
 - Caméra fixe, amplitude modérée, gestes bien distincts, accélération progressive, posture finale stable.
 - Commencer à 81 frames ; 121 frames pour une séquence plus développée.
 - Vérifier le bracelet au poignet droit : les mains et poignets sont les zones les plus sujettes aux déformations.
@@ -152,19 +154,19 @@ photorealistic, 3D render, anime, manga, cartoon, superhero movements, exaggerat
 
 ---
 
-## 3. Will — essayage vintage en boutique
+## 3. Le Sujet 07 — essayage vintage en boutique
 
 **Demande — tour 276, 26/11/2026 22:09**
 
 > Pourrais-tu générer une image du résultat ?
 
-**Contexte :** Will essaie une tenue composée d'un pantalon à pinces en laine, d'une chemise à col Mao, d'un gilet à boutons en laine, d'un manteau, et de chaussures noires et blanches type 1920.
+**Contexte :** le Sujet 07 essaie une tenue composée d'un pantalon à pinces en laine, d'une chemise à col Mao, d'un gilet à boutons en laine, d'un manteau, et de chaussures noires et blanches type 1920.
 
 **Réponse :** ChatGPT a généré l'image directement, sans fournir de prompt exploitable.
 
 **Fichier :** `assets/will-essayage-vintage.jpg`
 
-**Note :** si tu veux régénérer cette scène, réutilise le prompt de référence de Will et ajoute la description de la tenue ci-dessus, plus le décor (boutique élégante, miroir, vendeuse, Élise et les autres en arrière-plan).
+**Note :** si tu veux régénérer cette scène, réutilise le prompt de référence du Sujet 07 et ajoute la description de la tenue ci-dessus, plus le décor (boutique élégante, miroir, vendeuse, Élise et les autres en arrière-plan).
 
 ---
 
@@ -188,7 +190,7 @@ Ces images proviennent des recherches web intégrées par ChatGPT. Elles illustr
 
 ## 5. Modèle réutilisable
 
-Pour toute nouvelle illustration de Will :
+Pour toute nouvelle illustration du Sujet 07 :
 
 1. Partir de `assets/will-reference.png` en image de référence (img2img ou I2V).
 2. Conserver le style : encrage fin, lavis aquarelle/gouache, couleurs désaturées, fond ivoire.

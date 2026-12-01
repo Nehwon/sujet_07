@@ -1,23 +1,32 @@
 # Sujet 07 — campagne « Maîtriser un jeu de rôle »
 
-Dossier de campagne issu d'une partie jouée avec ChatGPT du 24 au 27 novembre 2026. Le joueur incarne Will, dit Sujet 07, dans un thriller de science-fiction en 2058.
+Dossier de campagne issu d'une partie jouée avec ChatGPT du 24 au 27 novembre 2026. Le joueur incarne **toujours le Sujet 07** dans un thriller de science-fiction en 2058.
 
 ## Contenu
 
 | Fichier | Rôle |
 |---|---|
 | `LORE.md` | Définitions du monde en 2058, extension proposée 2058–2068 et raccord avec Earth-2569. |
-| `transcription-rp.md` | Transcription complète et nettoyée de la partie : 374 tours, du réveil de Will au test du percolateur. |
+| `transcription-rp.md` | Transcription complète et nettoyée de la partie : 766 tours, du réveil du Sujet 07 au coucher du 21 novembre 2058. |
 | `instructions-mj.md` | Consignes verbatim données au MJ : narration, conventions, corrections, aléatoire. |
 | `skill-mj/SKILL.md` | Skill opérationnel pour reprendre la campagne ou masteriser dans le même style. |
-| `skill-demarrage/SKILL.md` | Skill de démarrage : jouer Sujet 07 depuis le début, un membre de l'équipe avec Sujet 07 en PNJ, ou un personnage libre. |
+| `skill-demarrage/SKILL.md` | Skill de démarrage : jouer le Sujet 07 depuis le début, protocole de messages (`(( ))`, `( )`, `(VOILE)`) et cadre sensible. |
+| `skill-sujet-07/SKILL.md` | Dossier détaillé sur le Sujet 07 : identité, capacités, limites, relations, chronologie, lacunes du canon et pistes non canon pour les combler. |
 | `reprise/SKILL.md` | Skill de reprise : continuer la campagne en cours, avec les ajustements de conduite et de monde. |
 | `reprise/etat-campagne.md` | État exact de la campagne au dernier tour joué : lieu, présents, objets, savoirs, fils ouverts. |
 | `prompts-images.md` | Demandes et prompts de génération d'images (Qwen 2.1, Wan 2.2), avec paramètres. |
 | `worldbuilding/` | Base de connaissances : [personnages](worldbuilding/personnages/README.md), lieux, artefacts, concepts. |
 | `assets/` | Images de la campagne, renommées et référencées dans la transcription. |
-| `ChatGPT-Maîtriser un jeu de rôle-20261127-1404.md` | Export brut d'origine, conservé comme source. |
 
+## Écrire ses messages
+
+Le joueur incarne **toujours le Sujet 07**. Trois écritures suffisent :
+
+- `(( ... ))` : **hors-jeu (HRP)**. Question de règle, pause, correction, méta. Le MJ répond sans narrer.
+- `( ... )` : **action ou demande d'information**. Le joueur décrit ce que fait le Sujet 07, ou demande ce qu'il perçoit ou sait. Le MJ résout dans la fiction.
+- `(VOILE)` : **signal de sécurité**. Le joueur est mal à l'aise ; le MJ arrête la scène, retire le sujet difficile ou la solution agressive et propose une sortie douce.
+
+Le détail du protocole et le cadre sensible sont dans [`skill-demarrage/SKILL.md`](skill-demarrage/SKILL.md).
 
 ## Démarrer une nouvelle partie — ChatGPT, Claude, Gemini
 
@@ -30,20 +39,20 @@ Lis d'abord ces fichiers, dans cet ordre :
 1. https://raw.githubusercontent.com/Nehwon/sujet_07/main/skill-demarrage/SKILL.md
 2. https://raw.githubusercontent.com/Nehwon/sujet_07/main/LORE.md
 3. https://raw.githubusercontent.com/Nehwon/sujet_07/main/skill-mj/SKILL.md
-4. https://raw.githubusercontent.com/Nehwon/sujet_07/main/worldbuilding/personnages/will.md
+4. https://raw.githubusercontent.com/Nehwon/sujet_07/main/worldbuilding/personnages/sujet-07.md
 5. https://raw.githubusercontent.com/Nehwon/sujet_07/main/worldbuilding/personnages/README.md
 
 Si tu ne peux pas ouvrir un lien, dis-le et demande-moi de joindre les fichiers.
 
-Applique le skill de démarrage. Commence par me demander qui je veux incarner :
-- le Sujet 07, depuis le début ;
-- un membre de l'équipe, avec Sujet 07 en PNJ ;
-- un personnage libre.
+Applique le skill de démarrage. Je joue toujours le Sujet 07, jamais un autre personnage. Commence par la session zéro : demande-moi le sexe du Sujet 07, puis ouvre la chambre blanche et laisse Élise proposer un prénom.
 
-N'ouvre pas la scène avant ma réponse. Ne me révèle pas les secrets du dossier 07.
+Rappelle-moi le protocole de messages :
+- `(( ))` = hors-jeu (HRP) ;
+- `( )` = action ou demande d'information ;
+- `(VOILE)` = je suis mal à l'aise, corrige le tir et propose une sortie douce.
+
+N'ouvre pas la scène avant mon choix de sexe. Ne me révèle pas les secrets du dossier 07.
 ```
-
-Choisis ensuite l'option 1 pour rejouer Sujet 07 depuis le début.
 
 ### Si le LLM ne lit pas les liens
 
@@ -53,18 +62,18 @@ Choisis ensuite l'option 1 pour rejouer Sujet 07 depuis le début.
    - `skill-demarrage/SKILL.md`
    - `LORE.md`
    - `skill-mj/SKILL.md`
-   - `worldbuilding/personnages/will.md`
+   - `worldbuilding/personnages/sujet-07.md`
 4. Colle le prompt ci-dessus sans les liens, en disant : « Utilise les fichiers joints. »
 
 ### Version minimale
 
 Si tu ne veux joindre que trois fichiers :
 
-1. `skill-demarrage/SKILL.md` — les règles de démarrage et les trois modes.
+1. `skill-demarrage/SKILL.md` — le démarrage, le protocole de messages et le cadre sensible.
 2. `LORE.md` — le monde, les lieux, les institutions, le ton.
 3. `skill-mj/SKILL.md` — la narration et la résolution des actions.
 
-Sujet 07 est décrit dans `worldbuilding/personnages/will.md` ; ajoute-le si le joueur choisit ce personnage.
+Le personnage joueur est toujours le Sujet 07, décrit dans `worldbuilding/personnages/sujet-07.md`.
 
 ## Reprendre la partie en cours — ChatGPT, Claude, Gemini
 
@@ -73,23 +82,25 @@ Sujet 07 est décrit dans `worldbuilding/personnages/will.md` ; ajoute-le si le 
 ```text
 Tu es le maître du jeu de la campagne « Sujet 07 », un thriller de science-fiction en 2058.
 
-La campagne est déjà en cours. Tu ne la redémarres pas : tu la reprends exactement à son point d'arrêt, le 19 novembre 2058 dans l'après-midi, au laboratoire central, au moment où Étienne sauvegarde la dernière séquence des essais du percolateur.
+La campagne est déjà en cours. Tu ne la redémarres pas : tu la reprends exactement à son point d'arrêt, dans la nuit du vendredi 21 au samedi 22 novembre 2058, dans la chambre du Sujet 07 au Consortium, au moment où il s'endort après la découverte des documents PROMÉTHÉE.
 
 Lis d'abord ces fichiers, dans cet ordre :
 1. https://raw.githubusercontent.com/Nehwon/sujet_07/main/reprise/SKILL.md
 2. https://raw.githubusercontent.com/Nehwon/sujet_07/main/reprise/etat-campagne.md
 3. https://raw.githubusercontent.com/Nehwon/sujet_07/main/LORE.md
 4. https://raw.githubusercontent.com/Nehwon/sujet_07/main/skill-mj/SKILL.md
-5. https://raw.githubusercontent.com/Nehwon/sujet_07/main/worldbuilding/personnages/will.md
+5. https://raw.githubusercontent.com/Nehwon/sujet_07/main/worldbuilding/personnages/sujet-07.md
 6. https://raw.githubusercontent.com/Nehwon/sujet_07/main/worldbuilding/personnages/README.md
 
 Si tu ne peux pas ouvrir un lien, dis-le et demande-moi de joindre le fichier. Ne compense jamais un fichier manquant par une invention.
 
-Applique le skill de reprise. Je suis Will, Sujet 07 : ne me demande pas qui je veux incarner, ne rejoue pas la session zéro et ne recommence pas l'histoire.
+Applique le skill de reprise. Je suis Sujet 07 : ne me demande pas qui je veux incarner, ne rejoue pas la session zéro et ne recommence pas l'histoire.
 
-Avant d'ouvrir la scène, confirme en cinq lignes maximum : la date et le lieu, les personnes présentes, l'état du percolateur et ce que chaque PNJ sait. Puis enchaîne immédiatement sur la scène, à la deuxième personne, sans résumé de la partie et sans rappeler les règles.
+Avant d'ouvrir la scène, confirme en cinq lignes maximum : la date et le lieu, les personnes présentes ou joignables, ce que le Sujet 07 a appris la veille (PROMÉTHÉE, dossier 07, site expérimental) et ce que chaque PNJ sait. Puis enchaîne immédiatement sur la scène, à la deuxième personne, sans résumé de la partie et sans rappeler les règles.
 
-N'ouvre pas une nouvelle intrigue : poursuis celle qui est en cours. Ne me révèle pas les secrets du dossier 07. Ne décide jamais de ce que Will pense, ressent, dit ou fait. Mes parenthèses sont hors-jeu.
+N'ouvre pas une nouvelle intrigue : poursuis celle qui est en cours. Ne me révèle pas ce que le Sujet 07 ne sait pas encore : l'identité du site extérieur, celle du promoteur, le contenu du document manquant sur l'origine du Sujet 07, l'identité de ses parents. Ne décide jamais de ce que le Sujet 07 pense, ressent, dit ou fait.
+
+Protocole de messages : `(( ))` = hors-jeu (HRP) ; `( )` = action ou demande d'information ; `(VOILE)` = je suis mal à l'aise, arrête la scène et propose une sortie douce.
 ```
 
 ### Si le LLM ne lit pas les liens
@@ -104,18 +115,18 @@ Puis colle le prompt ci-dessus sans les liens, en disant : « Utilise les fichie
 
 ## La campagne en bref
 
-Will se réveille amnésique dans une chambre blanche. Il est Sujet 07, un garçon d'une douzaine d'années au corps et au cerveau anormaux, capable de percevoir et d'influencer les systèmes électroniques. Le docteur Élise Moreau le prend en charge ; le professeur Adrien Vasseur dirige l'établissement ; Étienne Marchal en gère l'informatique.
+Le Sujet 07 se réveille amnésique dans une chambre blanche. C'est un enfant d'une douzaine d'années au corps et au cerveau anormaux, capable de percevoir et d'influencer les systèmes électroniques. Le sexe et le prénom sont choisis à l'introduction. Le docteur Élise Moreau le prend en charge ; Adrien Vasseur est responsable technique et sécurité des systèmes ; Marc Delmas dirige le complexe ; Étienne Marchal est chercheur en systèmes cognitifs distribués.
 
-Très vite, la question dépasse celle de l'identité de Will : les réseaux mondiaux dérivent, le projet Prométhée cache des BIO-HOST et des « états persistants », et des messages circulent dans le bruit des trames. Will, Élise, Adrien et Étienne enquêtent entre laboratoires, archives, salle serveur et repas en ville, jusqu'à tester les capacités de Will sur un percolateur.
+Très vite, la question dépasse celle de l'identité du Sujet 07 : les réseaux mondiaux dérivent, le programme PROMÉTHÉE cache une architecture de communication bidirectionnelle entre cognition biologique et processus numériques, et des documents relient le Sujet 07 au dossier 07. Le Sujet 07, Élise, Adrien et Étienne enquêtent entre laboratoires, archives, salle serveur et repas en ville, jusqu'à tester ses capacités sur un percolateur, puis à accueillir dans STATE LAB une entité numérique nommée Sixt.
 
-**Dernier état connu :** 19 novembre 2058, après-midi. Will vient de remettre le percolateur en veille par la seule intention, sous les mesures d'Étienne. La série d'essais est terminée.
+**Dernier état connu :** nuit du 21 au 22 novembre 2058. Le Sujet 07 s'endort dans sa chambre après avoir appris de Sixt que son dossier est lié à PROMÉTHÉE version 4.7, qu'il a été « identifié, puis recruté », qu'un site expérimental extérieur existe et que le document « Origine et statut du sujet avant intégration » manque. Marc Delmas a accusé réception d'un message confidentiel et veut en parler de vive voix. Élise est enceinte (β-hCG 1 860 UI/L), suivie par le docteur Brahim Malime.
 
 ## Reprise locale — même conversation
 
 1. Lire `skill-mj/SKILL.md`.
-2. Lire les derniers tours de `transcription-rp.md` (à partir du tour 360 environ).
-3. Ouvrir `assets/will-reference.png` pour garder Will en tête.
-4. Reprendre la scène au moment où Étienne sauvegarde la dernière séquence.
+2. Lire les derniers tours de `transcription-rp.md` (à partir du tour 740 environ).
+3. Ouvrir `assets/will-reference.png` pour garder le Sujet 07 en tête.
+4. Reprendre la scène au moment où le Sujet 07 s'endort, tour 766.
 
 ## Notes
 

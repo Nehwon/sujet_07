@@ -6,7 +6,7 @@ tags: [programme, bio-host, biologie, promethee]
 
 # BIO-HOST
 
-> **Réceptacles biologiques** conçus pour accueillir une continuité cognitive. La série va au moins de BIO-HOST-01 à BIO-HOST-12 ; Will est BIO-HOST-07.
+> **Réceptacles biologiques** conçus pour accueillir une continuité cognitive. La série va au moins de BIO-HOST-01 à BIO-HOST-12 ; le Sujet 07 est BIO-HOST-07.
 
 ## Définition
 
@@ -35,15 +35,15 @@ tags: [programme, bio-host, biologie, promethee]
 
 ## Implications
 
-- Will n'est pas un cas isolé : il appartient à une série, avec des précédents et des échecs.
+- Le Sujet 07 n'est pas un cas isolé : il appartient à une série, avec des précédents et des échecs.
 - La comparaison de son génome avec celui de BIO-HOST-07 est une piste directe pour savoir ce qu'il est.
-- L'existence de six paires synchronisées signifie que Will n'est peut-être pas seul à porter une continuité.
+- L'existence de six paires synchronisées signifie que le Sujet 07 n'est peut-être pas seul à porter une continuité.
 
 ## Acteurs liés
 
 | Personnage / groupe | Lien |
 |---|---|
-| [Will](../personnages/will.md) | BIO-HOST-07 |
+| [Sujet 07](../personnages/sujet-07.md) | BIO-HOST-07 |
 | [Élise Moreau](../personnages/elise-moreau.md) | Suit les analyses biologiques et la comparaison génomique |
 | [Étienne Marchal](../personnages/etienne-marchal.md) | A retrouvé les journaux de synchronisation |
 | [Dossier BIO-HOST-07](../artefacts/dossier-bio-host-07.md) | Source documentaire principale |
@@ -53,7 +53,7 @@ tags: [programme, bio-host, biologie, promethee]
 
 - Où sont les autres sujets de la série ?
 - Que signifie exactement « paire » dans les journaux de synchronisation ?
-- Le génome de Will est-il humain, modifié, ou synthétique ?
+- Le génome du Sujet 07 est-il humain, modifié, ou synthétique ?
 - Pourquoi l'origine de BIO-HOST-07 est-elle verrouillée ?
 
 ## Notes de canon
@@ -61,3 +61,10 @@ tags: [programme, bio-host, biologie, promethee]
 - « BIO-HOST » désigne le réceptacle biologique, pas la continuité qui l'occupe.
 - Le dossier 07 est un classeur papier ; sa version numérique est incomplète.
 - Références : t. 164, 226, 258.
+
+## Mise à jour — tours 571 à 766
+
+- La documentation retrouvée par Sixt présente le sujet 07 comme **recruté** pour l'intégration, et non conçu pour elle (t. 736). Cela ne dit rien de l'origine biologique du Sujet 07 : le document « Origine et statut du sujet avant intégration » est référencé mais absent (t. 738).
+- La rubrique **« Autorisation familiale »** du dossier 07 est **vide dans la copie disponible** ; on ignore s'il en était ainsi dans l'original (t. 738).
+- Le dossier 07 renvoie à un **site expérimental extérieur** au Consortium (t. 735-739). Voir [Site expérimental](site-experimental.md) et [Dossier 07](dossier-07.md).
+- Questions ouvertes : qui a fourni le réceptacle, à quelle date, et avec quel consentement.

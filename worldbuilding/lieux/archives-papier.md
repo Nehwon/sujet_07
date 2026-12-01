@@ -6,7 +6,7 @@ tags: [etablissement, consortium, archives, documents]
 
 # Archives papier
 
-> **Sous-sol poussiéreux rempli de rayonnages, d'armoires et de dossiers anciens.** Will et Élise y exhument les traces documentaires de PROMÉTHÉE.
+> **Sous-sol poussiéreux rempli de rayonnages, d'armoires et de dossiers anciens.** le Sujet 07 et Élise y exhument les traces documentaires de PROMÉTHÉE.
 
 ## Localisation
 
@@ -31,14 +31,14 @@ Conservation des dossiers papier, consultation sur place, numérisation. C'est l
 
 ## Ambiance
 
-Poussiéreuse, silencieuse, un peu labyrinthique. Le lieu impose la lenteur : il faut chercher, demander, feuilleter, recopier. Cette lenteur contraste avec la vitesse de Will.
+Poussiéreuse, silencieuse, un peu labyrinthique. Le lieu impose la lenteur : il faut chercher, demander, feuilleter, recopier. Cette lenteur contraste avec la vitesse du Sujet 07.
 
 ## Personnages associés
 
 | Personnage | Lien avec le lieu |
 |---|---|
-| [Will](../personnages/will.md) | Consulte les dossiers, scanne, mémorise |
-| [Élise Moreau](../personnages/elise-moreau.md) | Accompagne Will, l'aide à identifier les fonds |
+| [Sujet 07](../personnages/sujet-07.md) | Consulte les dossiers, scanne, mémorise |
+| [Élise Moreau](../personnages/elise-moreau.md) | Accompagne le Sujet 07, l'aide à identifier les fonds |
 | Archiviste | Gère les accès et les restrictions |
 
 ## Objets notables

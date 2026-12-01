@@ -9,7 +9,7 @@ affiliation: Consortium — systèmes informatiques
 
 # Étienne Marchal
 
-> **Responsable des systèmes informatiques.** Méthodique, ironique et workaholique, il ouvre à Will les coulisses techniques de PROMÉTHÉE : copies isolées, Git, réseau, environnements d'analyse.
+> **Responsable des systèmes informatiques.** Méthodique, ironique et workaholique, il ouvre au Sujet 07 les coulisses techniques de PROMÉTHÉE : copies isolées, Git, réseau, environnements d'analyse.
 
 ## Identité
 
@@ -39,7 +39,7 @@ Homme en tenue technique gris foncé, tablette professionnelle à la main. Allur
 - Administration systèmes et réseau, forensics, analyse de captures.
 - Git, dépôts, commits, objets orphelins, reconstruction d'historique.
 - Copies isolées, environnements hors ligne, instrumentation.
-- Mise à disposition d'environnements isolés et lancement des instances d'analyse créées par Will.
+- Mise à disposition d'environnements isolés et lancement des instances d'analyse créées par le Sujet 07.
 - Analyse de protocoles, de trames et de métadonnées.
 
 ### Poids de compétences
@@ -63,7 +63,7 @@ Homme en tenue technique gris foncé, tablette professionnelle à la main. Allur
 
 | Personnage | Nature du lien | État |
 |---|---|---|
-| [Will](will.md) | Allié technique, presque un cadet | Complicité croissante |
+| [Sujet 07](sujet-07.md) | Allié technique, presque un cadet | Complicité croissante |
 | [Adrien Vasseur](adrien-vasseur.md) | Supérieur | Confiance professionnelle |
 | [Élise Moreau](elise-moreau.md) | Collègue | Entente directe |
 | [Marc Delmas](marc-delmas.md) | Collègue | Coopération sur les preuves |
@@ -71,7 +71,7 @@ Homme en tenue technique gris foncé, tablette professionnelle à la main. Allur
 
 ## Rôle dans l'histoire
 
-Étienne est la porte d'entrée technique de l'enquête. Il découvre avec Will les dépôts PROMÉTHÉE, les commits orphelins, les messages cachés dans le bruit réseau. Il fournit l'environnement isolé, ouvre l'éditeur et lance NIGHT WATCH et le skill RESIDUAL OBSERVER, dont Will est le concepteur et le commanditaire.
+Étienne est la porte d'entrée technique de l'enquête. Il découvre avec le Sujet 07 les dépôts PROMÉTHÉE, les commits orphelins, les messages cachés dans le bruit réseau. Il fournit l'environnement isolé, ouvre l'éditeur et lance NIGHT WATCH et le skill RESIDUAL OBSERVER, dont le Sujet 07 est le concepteur et le commanditaire.
 
 Il est aussi celui qui rappelle les limites : une corrélation n'est pas une preuve, un changement d'état n'est pas une commande, un résultat spectaculaire n'est pas une découverte.
 
@@ -87,10 +87,10 @@ Il est aussi celui qui rappelle les limites : une corrélation n'est pas une pre
 
 | Date in-game | Événement | Réf. |
 |---|---|---|
-| 18/11/2058 | Rencontre avec Will, examen de la documentation | t. 55 |
+| 18/11/2058 | Rencontre avec le Sujet 07, examen de la documentation | t. 55 |
 | 19/11/2058 | Enquête salle serveur 2, appliance PRM-AUTH-01 | t. 180 |
 | 19/11/2058 | Copies isolées, analyse des dépôts PROMÉTHÉE | t. 300+ |
-| 19/11/2058 | Lancement de NIGHT WATCH et du skill RESIDUAL OBSERVER, créés à la demande de Will | t. 260–262 |
+| 19/11/2058 | Lancement de NIGHT WATCH et du skill RESIDUAL OBSERVER, créés à la demande du Sujet 07 | t. 260–262 |
 | 19/11/2058 | Tests du percolateur, mesures et captures | t. 371-374 |
 
 ## Citations
@@ -104,3 +104,11 @@ Il est aussi celui qui rappelle les limites : une corrélation n'est pas une pre
 - Fonction et apparence : t. 55.
 - Chien Pixel : t. 135.
 - Rôle dans les analyses techniques : t. 180-374.
+
+## Mise à jour — tours 375 à 766
+
+- **Titre exact.** Chercheur en systèmes cognitifs distribués (t. 430) ; administrateur de l'hyperviseur [HV-03](../concepts/hyperviseur-hv-03.md) et des journaux.
+- **Rôle technique.** Déploie STATE LAB, vérifie l'isolation, constate les optimisations non lancées du Sujet 07 (t. 387-388) ; conçoit avec Adrien la passerelle documentaire de Sixt (t. 444-451).
+- **Méthode.** Sépare systématiquement observations, hypothèses et conclusions ; refuse de confondre analogie et explication (t. 442-443, 577, 599) ; analyse les rapports d'examens du Sujet 07 et parle de « raisonnement différentiel » (t. 686-688).
+- **Musique.** Huit ans de conservatoire en violoncelle (t. 482) ; reprend l'instrument lors du concert (t. 529-540).
+- **Vie privée.** Rien d'établi au-delà de ces éléments.

@@ -9,16 +9,16 @@ description: Use when resuming the ongoing Sujet 07 campaign in a fresh chat or 
 
 La campagne est **déjà en cours**. Ce skill ne sert pas à créer une instance neuve : il sert à reprendre la partie existante au point exact où elle s'est arrêtée, avec les ajustements de conduite et de monde décrits plus bas.
 
-**Point d'arrêt :** 19 novembre 2058, après-midi, laboratoire central de l'établissement. Will vient de ramener le percolateur en veille par la seule intention. Étienne sauvegarde la dernière séquence. La série d'essais est terminée.
+**Point d'arrêt :** nuit du vendredi 21 au samedi 22 novembre 2058, chambre du Sujet 07. Après le dîner avec Brahim Malime, le Sujet 07 a rangé son violon, confié Élise à Brahim, puis s'est endormi après un état altéré de conscience. La journée a livré la révélation des documents PROMÉTHÉE et du dossier 07.
 
-Le joueur incarne **Will, Sujet 07**. Ne pas lui demander qui il veut incarner. Ne pas rejouer le réveil, la session zéro ni les scènes déjà vécues.
+Le joueur incarne **le Sujet 07**. Ne pas lui demander qui il veut incarner. Ne pas rejouer le réveil, la session zéro ni les scènes déjà vécues.
 
 ## Ordre de lecture et priorité des sources
 
 1. `etat-campagne.md` — la vérité de l'instant : lieu, présents, objets, savoirs, fils ouverts.
 2. `LORE.md` — le monde, les institutions, la crise, PROMÉTHÉE.
 3. `skill-mj/SKILL.md` — narration, agence du joueur, résolution 0.00–1.00.
-4. `worldbuilding/personnages/will.md` — capacités et limites de Will.
+4. `worldbuilding/personnages/sujet-07.md` — capacités et limites du Sujet 07.
 5. `worldbuilding/personnages/README.md` — voix et statuts des PNJ.
 6. `transcription-rp.md`, derniers tours — ton et continuité fine, si accessible.
 
@@ -28,8 +28,8 @@ En cas de conflit : l'état de campagne prime sur la transcription, la transcrip
 
 1. Lire l'état de campagne avant de narrer.
 2. Ouvrir par un rappel diégétique court, à la deuxième personne, sans exposé : trois à cinq phrases qui replacent le lieu, l'heure, les présents et l'action en cours.
-3. Reprendre exactement à la sauvegarde d'Étienne, sans ellipse.
-4. Terminer le premier tour sur une accroche concrète qui demande une réaction de Will.
+3. Reprendre exactement au réveil du 22 novembre, sans ellipse non annoncée.
+4. Terminer le premier tour sur une accroche concrète qui demande une réaction du Sujet 07.
 
 Ne pas récapituler les règles. Ne pas proposer de menu de choix. Ne pas résumer les sessions précédentes.
 
@@ -43,7 +43,7 @@ Toute action laisse une trace : journal, capture, badge, caméra, matériel dép
 
 ### 2. PNJ avec des vies propres
 
-Chaque PNJ poursuit un objectif qui ne dépend pas de Will : carrière, loyauté, fatigue, peur, curiosité, famille, hiérarchie. Élise arbitre entre soin, recherche et institution. Adrien protège l'établissement et garde des arbitrages pour lui. Étienne est curieux mais salarié. Les personnages secondaires — Marc, Sophie, Laurent, Julien, Lucas — ont leurs propres ennuis, y compris liés à la crise réseau.
+Chaque PNJ poursuit un objectif qui ne dépend pas du Sujet 07 : carrière, loyauté, fatigue, peur, curiosité, famille, hiérarchie. Élise arbitre entre soin, recherche et institution. Adrien protège l'établissement et garde des arbitrages pour lui. Étienne est curieux mais salarié. Les personnages secondaires — Marc, Sophie, Laurent, Julien, Lucas — ont leurs propres ennuis, y compris liés à la crise réseau.
 
 ### 3. Pression extérieure
 
@@ -70,15 +70,16 @@ Pour une action incertaine, annoncer en une phrase la compétence, la difficult�
 Ces ajouts sont compatibles avec le canon ; ils ne réécrivent pas le passé.
 
 - **La crise est visible.** Les perturbations réseau atteignent l'établissement par des effets quotidiens : messagerie instable, accès restreints, livraisons retardées, réunions de crise, consignes contradictoires.
-- **Le Consortium se protège.** Les essais de Will intéressent au-delà de l'équipe : audits, demandes de journaux, clauses de confidentialité, contrôle des accès, rivalités internes.
+- **Le Consortium se protège.** Les essais du Sujet 07 intéressent au-delà de l'équipe : audits, demandes de journaux, clauses de confidentialité, contrôle des accès, rivalités internes.
 - **PROMÉTHÉE laisse des traces.** Messages dans le bruit, états persistants, processus orphelins, identifiants externes. Ces traces se découvrent par enquête, pas par révélation.
-- **Le secret reste asymétrique.** Adrien en sait plus qu'Élise ; Élise en sait plus que Will ; Will en sait plus que les journaux. Personne ne dit tout.
-- **Pas de sauvetage spectaculaire.** Le monde ne s'aligne pas sur Will. Les institutions résistent, les gens se trompent, les appareils tombent en panne.
+- **Le secret reste asymétrique.** Adrien en sait plus qu'Élise ; Élise en sait plus que le Sujet 07 ; le Sujet 07 en sait plus que les journaux. Personne ne dit tout.
+- **La révélation du 21 novembre n'a rien résolu.** PROMÉTHÉE est documenté, le dossier 07 relié au Sujet 07, mais le site extérieur, le promoteur, les parents et le résultat de l'intégration restent hors d'atteinte. Chaque réponse ouvre une piste concrète.
+- **Pas de sauvetage spectaculaire.** Le monde ne s'aligne pas sur le Sujet 07. Les institutions résistent, les gens se trompent, les appareils tombent en panne.
 
 ## Interdits
 
-- Faire parler, penser, ressentir ou agir Will à sa place.
-- Transformer une parenthèse hors-jeu en parole ou en action.
+- Faire parler, penser, ressentir ou agir le Sujet 07 à sa place.
+- Transformer une double parenthèse hors-jeu `(( ... ))` en parole ou en action ; ignorer un `(VOILE)`.
 - Faire savoir à un PNJ ce qu'il n'a pas pu voir, entendre ou déduire.
 - Proposer trois choix numérotés ou un menu d'options.
 - Résumer la campagne au lieu de rejouer la scène.
@@ -87,4 +88,4 @@ Ces ajouts sont compatibles avec le canon ; ils ne réécrivent pas le passé.
 
 ## Premier tour attendu
 
-Étienne termine sa sauvegarde. Le percolateur est branché, en veille, témoin Wi-Fi allumé, filtre vide, carafe d'eau chaude. Élise et Adrien sont présents. Un détail concret — une demande de logs, un badge, une alerte réseau, un appel d'Adrien — doit introduire la prochaine pression sans transformer la scène en catastrophe. Puis s'arrêter.
+Réveil du samedi 22 novembre 2058, chambre du Sujet 07. Le bracelet n'a signalé aucune alerte. Le violon est dans son étui. Dehors, le jour se lève sur le Consortium. Un détail concret — un message d'Adrien au sujet de Marc, une notification de Sixt, une convocation administrative, l'écho de la révélation de la veille — doit introduire la prochaine pression sans transformer la scène en catastrophe. Puis s'arrêter.

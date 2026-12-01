@@ -29,7 +29,7 @@ Un badge de sécurité standard de l'établissement, porté à la ceinture ou à
 
 ## Histoire
 
-À la cafétéria, Will observe Julien Morel, responsable de l'administration des systèmes du consortium, retirer son badge et le poser près de son plateau. Will demande à Adrien son téléphone, configure une lecture NFC et approche l'appareil du badge. Le badge n'est pas cloné et aucun accès n'est tenté : la démonstration vise à montrer qu'une simple lecture peut révéler des informations (t. 198–199).
+À la cafétéria, le Sujet 07 observe Julien Morel, responsable de l'administration des systèmes du consortium, retirer son badge et le poser près de son plateau. Le Sujet 07 demande à Adrien son téléphone, configure une lecture NFC et approche l'appareil du badge. Le badge n'est pas cloné et aucun accès n'est tenté : la démonstration vise à montrer qu'une simple lecture peut révéler des informations (t. 198–199).
 
 Julien reprend ensuite son badge, sans se douter de l'expérience.
 
@@ -46,7 +46,7 @@ Julien reprend ensuite son badge, sans se douter de l'expérience.
 |---|---|
 | [Julien Morel](../personnages/README.md) | Propriétaire, administration des systèmes |
 | [Cafétéria](../lieux/cafeteria.md) | Lieu de l'observation |
-| [Will](../personnages/will.md) | Observe et lit le badge |
+| [Sujet 07](../personnages/sujet-07.md) | Observe et lit le badge |
 | [Adrien Vasseur](../personnages/adrien-vasseur.md) | Prête son téléphone |
 | [Captures réseau](./captures-reseau.md) | Les journaux de badges comptent parmi les preuves d'accès |
 

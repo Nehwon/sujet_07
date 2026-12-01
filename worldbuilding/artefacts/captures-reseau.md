@@ -34,7 +34,7 @@ Elles servent de base à la détection des anomalies, à la reconstruction de la
 
 ## Histoire
 
-Étienne Marchal fournit des copies de travail à l'équipe (t. 82). Will et Étienne filtrent le bruit, conservent les horodatages et les identifiants de flux, puis repèrent les séquences répétitives (t. 82–92). Plus tard, le datagramme grec est identifié comme un message structuré, et non comme une anomalie de transport (t. 160–170).
+Étienne Marchal fournit des copies de travail à l'équipe (t. 82). Le Sujet 07 et Étienne filtrent le bruit, conservent les horodatages et les identifiants de flux, puis repèrent les séquences répétitives (t. 82–92). Plus tard, le datagramme grec est identifié comme un message structuré, et non comme une anomalie de transport (t. 160–170).
 
 Les captures originales restent intactes sur les systèmes sources ; les analyses travaillent sur des copies.
 
@@ -50,7 +50,7 @@ Les captures originales restent intactes sur les systèmes sources ; les analyse
 | Élément | Lien |
 |---|---|
 | [Étienne Marchal](../personnages/etienne-marchal.md) | Fournit et analyse les captures |
-| [Will](../personnages/will.md) | Perçoit certains échanges directement |
+| [Sujet 07](../personnages/sujet-07.md) | Perçoit certains échanges directement |
 | [NIGHT WATCH](./night-watch.md) | Outil d'analyse principal |
 | [PRM-COM](./prm-com.md) | Fournit le protocole de décodage |
 | [PRM-AUTH-01](./prm-auth-01.md) | Source de heartbeats et de sessions |

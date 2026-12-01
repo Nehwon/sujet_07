@@ -6,7 +6,7 @@ tags: [etablissement, consortium, cafeteria, social]
 
 # Cafétéria
 
-> **Cantine commune de l'établissement, lieu des repas et des observations discrètes.** Will y rencontre Julien Morel et y teste, sans le vouloir, sa perception des objets connectés.
+> **Cantine commune de l'établissement, lieu des repas et des observations discrètes.** le Sujet 07 y rencontre Julien Morel et y teste, sans le vouloir, sa perception des objets connectés.
 
 ## Localisation
 
@@ -23,7 +23,7 @@ Une grande salle lumineuse, tables rectangulaires, chaises empilables, plateaux.
 
 Les odeurs se mélangent : plat chaud, pain, café, produit de nettoyage. Les plats sont corrects mais standardisés. Un présentoir réfrigéré propose des sandwichs emballés et des boissons.
 
-C'est un lieu d'observation idéal : on y voit qui mange avec qui, qui porte son badge, qui consulte son téléphone. Will y repère Julien Morel et son badge posé sur la table.
+C'est un lieu d'observation idéal : on y voit qui mange avec qui, qui porte son badge, qui consulte son téléphone. Le Sujet 07 y repère Julien Morel et son badge posé sur la table.
 
 ## Fonction
 
@@ -37,8 +37,8 @@ Ordinaire, bruyante, presque rassurante. C'est l'un des rares endroits où les p
 
 | Personnage | Lien avec le lieu |
 |---|---|
-| [Will](../personnages/will.md) | Y mange, y observe, y teste le badge de Julien |
-| [Élise Moreau](../personnages/elise-moreau.md) | Y accompagne Will |
+| [Sujet 07](../personnages/sujet-07.md) | Y mange, y observe, y teste le badge de Julien |
+| [Élise Moreau](../personnages/elise-moreau.md) | Y accompagne le Sujet 07 |
 | [Julien Morel](../personnages/julien-morel.md) | Administrateur des systèmes, badge scanné à la cafétéria |
 | [Sophie Favre](../personnages/sophie-favre.md) | Serveuse de la salle de restauration |
 
@@ -59,5 +59,5 @@ Ordinaire, bruyante, presque rassurante. C'est l'un des rares endroits où les p
 
 ## Notes de canon
 
-- Julien Morel retire son badge et le pose sur la table ; Will le scanne avec le téléphone d'Adrien (t. 194–203).
-- La cafétéria est le lieu où Will commence à percevoir les échanges des objets connectés (t. 234–248).
+- Julien Morel retire son badge et le pose sur la table ; le Sujet 07 le scanne avec le téléphone d'Adrien (t. 194–203).
+- La cafétéria est le lieu où le Sujet 07 commence à percevoir les échanges des objets connectés (t. 234–248).

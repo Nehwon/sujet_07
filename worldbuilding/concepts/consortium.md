@@ -6,7 +6,7 @@ tags: [organisation, consortium, institution]
 
 # Consortium
 
-> **Organisation de recherche internationale** dont dépend l'établissement où Will est pris en charge. Ses ramifications dépassent largement un seul bâtiment.
+> **Organisation de recherche internationale** dont dépend l'établissement où le Sujet 07 est pris en charge. Ses ramifications dépassent largement un seul bâtiment.
 
 ## Définition
 
@@ -34,8 +34,8 @@ tags: [organisation, consortium, institution]
 ## Implications
 
 - Les décisions d'Adrien ne sont pas seulement locales : elles engagent une institution plus large.
-- Protéger Will revient à protéger une preuve contre son propre employeur.
-- La loyauté des personnages est prise en tension entre le consortium et Will.
+- Protéger le Sujet 07 revient à protéger une preuve contre son propre employeur.
+- La loyauté des personnages est prise en tension entre le consortium et le Sujet 07.
 
 ## Acteurs liés
 

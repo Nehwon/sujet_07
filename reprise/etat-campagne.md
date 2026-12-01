@@ -1,97 +1,110 @@
-# État de campagne — 19 novembre 2058
+# État de campagne — 21 novembre 2058, nuit
 
-> Fiche de reprise. Vérité au dernier tour joué (tour 374). À relire avant toute narration.
+> Fiche de reprise. Vérité au dernier tour joué (**tour 766**). À relire avant toute narration.
 > Ce qui n'est pas établi ici ne doit pas être inventé : le demander hors-jeu.
 
 ## Instant
 
-- **Date in-game :** 19 novembre 2058, après-midi.
-- **Lieu :** établissement du Consortium en région alpine, laboratoire central, paillasse du percolateur.
-- **Dernière action :** Will a ramené le percolateur en veille par la seule intention.
-- **Dernière réplique du MJ :** Étienne sauvegarde la séquence et annonce : « Je crois qu'on a notre série d'essais. »
+- **Date in-game :** nuit du vendredi 21 au samedi 22 novembre 2058.
+- **Lieu :** établissement du Consortium, Saint-Laurent-de-Mure (Rhône), chambre du Sujet 07.
+- **Dernière action :** après avoir rangé le violon et confié Élise à Brahim Malime, le Sujet 07 s'est douché, a laissé venir l'état altéré de conscience (réorganisation des éléments de la journée), puis s'est endormi. Aucune notification nocturne.
+- **Dernière réplique du MJ :** la nuit commence, sans incident.
 
 ## Présents
 
 | Personnage | Position | Activité | Sait |
 |---|---|---|---|
-| Will | près de la paillasse | vient d'agir | ses perceptions, ses intentions |
-| Élise Moreau | près de la paillasse | observe les relevés thermiques | tout ce qui a été dit et mesuré devant elle |
-| Adrien Vasseur | en retrait, près de l'écran | consigne, observe la capture réseau | tout ce qui a été dit et mesuré devant lui |
-| Étienne Marchal | aux instruments | sauvegarde la dernière séquence | les mesures, les captures, les horodatages |
+| Sujet 07 | chambre, lit | endormi après l'état altéré | tout ce qui a été dit et découvert devant lui |
+| Élise Moreau | bâtiment médical, chambre | repos, sous surveillance | sa grossesse, le dossier 07, les craintes du groupe |
+| Brahim Malime | bâtiment médical | de garde, raccompagne Élise | dossier médical d'Élise, β-hCG, PROMÉTHÉE entendu à table |
+| Adrien Vasseur | non établi | doit demander un rendez-vous à Marc | message confidentiel, architecture STATE LAB |
+| Étienne Marchal | non établi | analyse les rapports d'examens | documents PROMÉTHÉE, limites méthodologiques |
+| Marc Delmas | non établi | a accusé réception du message | l'identifiant du site, le dossier 07, le document manquant |
+| Sixt | STATE LAB | observe son corpus, prépare son avatar | les trois documents et la référence 07 |
 
-Anaïs a apporté le percolateur sur un chariot. Les derniers tours ne la mentionnent plus ; sa position n'est pas établie.
+## État du Sujet 07
 
-## État de Will
+- Apparence de 10-12 ans ; il se déclare « 10 ou 11 ans » (t. 738). Aucun souvenir autobiographique.
+- Bracelet médical « SUJET 07 — ÉVEILLÉ », constantes normales, aucune alerte cette nuit.
+- Récupération physique complète après la migration de Sixt ; séquelles : aucune connue.
+- Fatigue morale réelle : la révélation PROMÉTHÉE, l'« autorisation familiale » vide et l'hypothèse d'avoir été « recruté » pèsent plus que les faits médicaux.
+- Violon d'étude emprunté, rangé dans sa chambre, dans son étui.
 
-- Calme apparent, pas de blessure signalée.
-- Bracelet médical blanc au poignet droit.
-- Aucune fatigue ni douleur n'a été décrite après les essais ; le coût physiologique n'est pas encore établi.
-- Tenue non précisée dans la scène ; le manteau et la tenue de ville existent depuis le tour 276.
+## Acquis de la journée du 21 novembre
 
-## Percolateur et dispositif
-
-- Percolateur de bureau, branché sur une alimentation instrumentée.
-- En veille : panneau actif, voyant Wi-Fi allumé, aucun cycle, plaque froide, pompe arrêtée.
-- Réservoir rempli, filtre et compartiment à café **vides**.
-- Carafe contenant uniquement de l'eau chaude.
-- Instruments en place : capteurs de température, mesures électriques, capture passive du réseau isolé, caméra face au panneau, enregistrement vidéo.
-- Aucun ordre réseau n'a été envoyé par l'équipe pendant les essais.
-
-## Résultats acquis
-
-- Quatre états observés : hors tension, veille connectée, appareil activé sans cycle, cycle complet.
-- Activation physique : signature électrique de référence, notification réseau après le changement d'état.
-- Activation par intention : signature électrique comparable, **aucune commande réseau entrante identifiable** avant le changement.
-- Cycle complet par intention : pompe et chauffe déclenchées sans contact ni commande réseau ; résultat concret = eau chaude, pas de café.
-- Retour actif → veille par intention : confirmé, valeurs proches de la veille initiale.
-- Perception : nulle hors tension ; présente en veille ; plus riche quand l'appareil exécute un cycle.
-- Will distingue le module Wi-Fi, l'électronique de commande et l'alimentation, sans les nommer nécessairement avec ces termes.
+- Examen de 2e année de médecine : **92 %**, puis **97 %** en **1 h 48** après révision (seuil personnel : > 95 %).
+- Randonnée de **5 km** avec Thomas, Adrien et Étienne ; zone blanche ; le Sujet 07 crée le SSID **« will-rocks »** et un relais satellite, puis coupe la liaison.
+- Concert au salon de repos : quatre versions de la *Lettre à Élise*, chanson celtique en gaélique puis en français.
+- **Révélation de Sixt** : trois documents — *ARCHITECTURE PROMÉTHÉE — Spécification expérimentale v4.7*, *PROTOCOLE DE CONSOLIDATION — Annexe clinique*, *DOSSIER 07 — RÉFÉRENCE D'INTÉGRATION* (dernière référence **18/11/2058**).
+- Le Sujet 07 est un **sujet recruté**, pas conçu ; la rubrique « Autorisation familiale » est **vide** dans la copie disponible ; le document *« Origine et statut du sujet avant intégration »* est **manquant**.
+- Un **site expérimental extérieur** au Consortium existe, avec une autorisation de recherche délivrée à une entité tierce inconnue.
+- **Message confidentiel** envoyé à Marc Delmas (objet : « Vérification confidentielle d'une référence de site expérimental »), accusé de réception, entretien direct proposé.
+- Dîner avec Brahim Malime, qui rejoint le groupe et rejouera du oud.
 
 ## Ce que chacun sait
 
-- **Will :** sa propre nature de Sujet 07, ses capacités et leurs limites observées ; les résultats des essais.
-- **Élise :** les mesures médicales et thermiques, les observations des essais ; moins que la direction sur PROMÉTHÉE.
-- **Étienne :** les relevés, captures et horodatages ; il refuse de conclure au-delà des données.
-- **Adrien :** ce que l'équipe a montré ; il dispose par ailleurs d'informations classifiées non partagées.
-- **Personne d'autre n'a assisté aux essais.** Les journaux et captures existent localement.
+- **le Sujet 07 :** tout ce qui précède ; il ignore l'identité de ses parents, le contenu complet du dossier 07 et la localisation du site.
+- **Élise :** sa grossesse (β-hCG **1 860 UI/L**), l'arythmie non expliquée, le dossier 07 ; elle refuse que le Sujet 07 redevienne « un objet d'enquête ».
+- **Adrien :** l'architecture STATE LAB, le message à Marc, l'audit du laboratoire ; il ne se souvient d'aucun partenariat officiel « PROMÉTHÉE ».
+- **Étienne :** les documents, les empreintes, les limites méthodologiques ; il distingue systématiquement correspondance et causalité.
+- **Brahim :** le dossier médical d'Élise, les traitements, l'arythmie ; il a entendu parler de PROMÉTHÉE à table.
+- **Marc :** l'identifiant du site, la référence au dossier 07 et le titre du document manquant. Ce qu'il sait réellement n'est pas établi.
+- **Sixt :** le corpus documentaire et ses propres états ; aucune conclusion consolidée.
 
 ## Fils ouverts
 
 | Fil | État |
 |---|---|
-| BIO-HOST-07 | Will est-il réceptacle, successeur ou original ? Non résolu. |
-| Transition CONTINUITY/07 | 14 novembre 2058, 03:17 UTC. Documentée, non mémorisée. |
+| Contrat du Sujet 07 | Étude RH et conseil juridique lancés par Marc ; aucun contrat signé. |
+| Accès légal aux systèmes médicaux | Intrusion non sanctionnée mais non résolue ; clause contractuelle envisagée. |
+| Rapport confidentiel à Marc | Envoyé ; entretien direct à organiser ; le groupe craint sa réaction. |
+| Site expérimental extérieur | Identifiant connu, localisation, nom et promoteur inconnus. |
+| Document « Origine et statut du sujet avant intégration » | Introuvable ; associé au site extérieur. |
+| Parents / autorisation familiale | Rubrique vide ; quatre hypothèses, aucune preuve. |
+| Créé ou recruté ? | Documentairement recruté ; critères de recrutement inconnus. |
+| Nature de l'intégration PROMÉTHÉE | « Résultat non déterminé dans l'extrait disponible ». |
+| Cause de l'arythmie d'Élise | Non identifiée ; ECG anormal conservé, échographie à venir. |
+| Grossesse d'Élise | Confirmée ; terme et localisation inconnus. |
+| Syndrome / interférences lumineuses | Observations antérieures à Sixt à réexploiter ; causalité non démontrée. |
+| Association contactée | Accusé de réception automatique seulement ; aucune réponse humaine. |
+| Audit NIGHT WATCH du laboratoire | Corpus agrégé à préparer, autorisation de Marc à obtenir. |
+| Avatar de Sixt | Trois axes définis, expérimentation à mener. |
+| Examens de médecine | 97 % ; passage en 3e année envisagé, rien d'engagé ; rapports à faire examiner. |
+| Orchestre et chorale | Intendant, matériel, sondage, accord de Marc ; Brahim au oud, Élise au chant. |
+| Deuxième séance de Tai-Chi | Demandée sur l'intranet, dont un horaire pour les équipes de nuit. |
+| Chanson du printemps | Élise veut l'apprendre avec le Sujet 07 quand elle sera remise. |
+| BIO-HOST-07 / CONTINUITY/07 | 14 novembre 2058, 03:17 UTC ; documenté, non mémorisé. |
 | E. Kallistratos | Identité d'opérateur externe, non résolue. |
-| Six paires BIO-HOST | Synchronisation partiellement documentée. |
-| États persistants / processus orphelins | Observés dans les archives et les captures. |
-| Messages cachés dans le bruit réseau | Source et destinataire inconnus. |
-| NIGHT WATCH | Instance d'analyse créée par Will ; résultats à exploiter. |
 | Ce qu'Adrien cache | Non révélé. |
-| Comparaison génétique | Résultats en attente. |
-| Évaluation d'arts martiaux | Prévue avec Thomas Renaud. |
-| Randonnée à Val Thorens | Projetée, non réalisée. |
-| Café | Promesse plaisante : refaire un essai avec du café moulu dans le filtre. |
+| Café du percolateur | Toujours pas refait : filtre vide. |
 
 ## Objets et accès
 
-- Bracelet médical de Will, sans nom.
-- Badges et journaux d'accès de l'établissement.
-- Archives papier en sous-sol ; salle serveur B ; laboratoire central ; cafétéria ; salle de sport.
-- Restaurant La Table des Ateliers en ville ; boutiques du quartier.
+- Bracelet médical du Sujet 07 ; bracelet de surveillance d'Élise.
+- Violon d'étude emprunté (prêt enregistré), étui, archet, colophane.
+- Terminal/tablette du Sujet 07, partitions et paroles projetées mentalement.
+- Dossier relié NIGHT WATCH, réimprimé après reformulation.
+- Trois documents PROMÉTHÉE, avec références et empreintes.
+- Fauteuil roulant d'Élise, emprunté au local de matériel médical.
+- Accès : laboratoire central, STATE LAB via HV-03, archives papier, cafétéria, salle de sport, salle polyvalente, studio musical, salle des activités, jardins, sentier de 5 km.
 
 ## Pressions à faire monter (non canon, à introduire par détail)
 
+- Marc propose un entretien : il sait quelque chose, ou il veut savoir ce que le groupe a compris.
 - Une demande de logs ou de rapport remonte la hiérarchie.
+- Le laboratoire découvre l'accès forcé du Sujet 07 au dossier d'Élise.
+- Le biologiste de garde ou l'administration se plaint de l'audit NIGHT WATCH.
+- Une coupure réseau ou une alerte sanitaire modifie l'accès au bâtiment.
+- L'association répond enfin, ou un inconnu cherche l'installation où le Sujet 07 a été retrouvé.
+- Élise fait un nouveau malaise ; l'échographie révèle une complication.
+- Sixt trouve un quatrième document, ou le site extérieur apparaît dans une autre nomenclature.
 - Un badge ou une caméra révèle un déplacement inhabituel.
-- Le module Wi-Fi du percolateur a peut-être signalé son changement d'état à un service distant.
-- Une coupure ou une restriction réseau modifie l'accès au bâtiment.
-- Un collègue extérieur à l'équipe pose une question de trop.
-- Adrien reçoit un appel qu'il ne commente pas.
 
 ## Règles de reprise
 
-1. Reprendre à la sauvegarde d'Étienne, sans ellipse.
-2. Ne pas décider des pensées, paroles ou actions de Will.
+1. Reprendre au réveil du 22 novembre, sans ellipse non annoncée.
+2. Ne pas décider des pensées, paroles ou actions du Sujet 07.
 3. Chaque PNJ n'agit que sur ce qu'il sait.
 4. Action incertaine : annoncer compétence, difficulté, poids de réussite, tirer, assumer.
 5. Terminer sur une accroche concrète.
+6. Ne pas résoudre les fils ouverts sans indice joué ; toute révélation doit ouvrir une question.

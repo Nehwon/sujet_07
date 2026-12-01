@@ -36,14 +36,14 @@ tags: [personne, operateur, kallistratos, promethee]
 ## Implications
 
 - Kallistratos est le seul lien nominatif connu entre la transition et un être humain.
-- Retrouver cette identité est une piste directe pour comprendre qui a créé Will.
+- Retrouver cette identité est une piste directe pour comprendre qui a créé le Sujet 07.
 - L'absence de résolution de l'origine suggère une falsification ou une architecture d'accès délibérément opaque.
 
 ## Acteurs liés
 
 | Personnage / groupe | Lien |
 |---|---|
-| [Will](../personnages/will.md) | Produit de la transition opérée par Kallistratos |
+| [Sujet 07](../personnages/sujet-07.md) | Produit de la transition opérée par Kallistratos |
 | [Étienne Marchal](../personnages/etienne-marchal.md) | A extrait les journaux d'authentification |
 | [PRM-COM](../artefacts/prm-com.md) | Dépôt du commit orphelin |
 | [Transition CONTINUITY/07](transition-continuity-07.md) | Événement opéré |

@@ -46,7 +46,7 @@ tags: [concept, substrat, biologie, continuite, promethee]
 
 ## Implications
 
-- Will n'est pas seulement un esprit : il est une continuité cognitive installée dans un substrat biologique, BIO-HOST-07.
+- Le Sujet 07 n'est pas seulement un esprit : il est une continuité cognitive installée dans un substrat biologique, BIO-HOST-07.
 - La survie du substrat ne suffit pas à garantir celle de la personne ; la survie de l'organisation cognitive ne garantit pas l'identité.
 - Détruire un substrat, c'est détruire un support possible de continuité — pas nécessairement la continuité elle-même.
 - Créer un nouveau substrat, c'est créer un corps possible pour une conscience.
@@ -55,7 +55,7 @@ tags: [concept, substrat, biologie, continuite, promethee]
 
 | Personnage / groupe | Lien |
 |---|---|
-| [Will](../personnages/will.md) | Continuité hébergée dans BIO-HOST-07 |
+| [Sujet 07](../personnages/sujet-07.md) | Continuité hébergée dans BIO-HOST-07 |
 | [Élise Moreau](../personnages/elise-moreau.md) | Suit la dimension biologique et médicale |
 | [PROMÉTHÉE](promethee.md) | Programme qui théorise et fabrique les substrats |
 | [CONTINUITY](continuity.md) | Protocole de transfert entre substrats |

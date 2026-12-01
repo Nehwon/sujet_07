@@ -6,7 +6,7 @@ tags: [expérience, percolateur, perception, intention, preuve]
 
 # Percolateur instrumenté
 
-> **Le premier dispositif de test contrôlé des capacités de Will.** Un percolateur Wi-Fi, déplacé au laboratoire, qui exécute un cycle complet sur simple intention.
+> **Le premier dispositif de test contrôlé des capacités du Sujet 07.** Un percolateur Wi-Fi, déplacé au laboratoire, qui exécute un cycle complet sur simple intention.
 
 ## Identification
 
@@ -25,7 +25,7 @@ Le réservoir contient de l'eau, mais le filtre est vide : aucun café moulu, au
 
 ## Fonction
 
-Il sert de banc d'essai pour vérifier si Will peut percevoir un appareil actif, puis agir sur lui sans contact physique ni commande réseau classique.
+Il sert de banc d'essai pour vérifier si le Sujet 07 peut percevoir un appareil actif, puis agir sur lui sans contact physique ni commande réseau classique.
 
 Protocole d'essais :
 
@@ -34,27 +34,27 @@ Protocole d'essais :
 3. Activation par le bouton physique.
 4. Activation par intention seule.
 5. Cycle complet par intention.
-6. Appareil débranché : Will ne perçoit rien.
+6. Appareil débranché : le Sujet 07 ne perçoit rien.
 7. Retour en veille par intention.
 
 ## Histoire
 
-Will perçoit d'abord le percolateur comme un ensemble de signaux, avec le module Wi-Fi particulièrement identifiable. Il constate qu'un appareil hors tension ne lui apparaît pas (t. 353–360). Il active ensuite la machine par la seule intention, sans appui sur le panneau, et obtient un cycle complet (t. 361–365).
+Le Sujet 07 perçoit d'abord le percolateur comme un ensemble de signaux, avec le module Wi-Fi particulièrement identifiable. Il constate qu'un appareil hors tension ne lui apparaît pas (t. 353–360). Il active ensuite la machine par la seule intention, sans appui sur le panneau, et obtient un cycle complet (t. 361–365).
 
-Étienne compare les captures : aucune commande réseau entrante n'est identifiée avant le changement d'état ; une notification d'état est émise après. Le cycle produit de l'eau chaude, pas du café (t. 371–372). Will remet enfin l'appareil en veille par intention (t. 374).
+Étienne compare les captures : aucune commande réseau entrante n'est identifiée avant le changement d'état ; une notification d'état est émise après. Le cycle produit de l'eau chaude, pas du café (t. 371–372). Le Sujet 07 remet enfin l'appareil en veille par intention (t. 374).
 
 ## Pouvoir narratif
 
-- **Preuve** : pour la première fois, une capacité de Will est mesurée et reproduite sous contrôle.
+- **Preuve** : pour la première fois, une capacité du Sujet 07 est mesurée et reproduite sous contrôle.
 - **Limite** : sans alimentation, rien. La perception dépend d'un état électrique actif.
 - **Humour** : le résultat est de l'eau chaude, ce qui désamorce toute tentation de surinterprétation.
-- **Danger** : si Will peut agir sur un percolateur, il peut agir sur des portes, des serveurs, des systèmes médicaux.
+- **Danger** : si le Sujet 07 peut agir sur un percolateur, il peut agir sur des portes, des serveurs, des systèmes médicaux.
 
 ## Relations
 
 | Élément | Lien |
 |---|---|
-| [Will](../personnages/will.md) | Sujet du test |
+| [Sujet 07](../personnages/sujet-07.md) | Sujet du test |
 | [Étienne Marchal](../personnages/etienne-marchal.md) | Instrumente et mesure |
 | [Adrien Vasseur](../personnages/adrien-vasseur.md) | Encadre le protocole |
 | [Élise Moreau](../personnages/elise-moreau.md) | Observe et tempère |
@@ -69,3 +69,10 @@ Will perçoit d'abord le percolateur comme un ensemble de signaux, avec le modul
 - Aucune commande réseau entrante avant le changement d'état (t. 372).
 - Le filtre est vide ; le cycle produit de l'eau chaude (t. 371–372).
 - **Hypothèse** : l'action par intention ne passe pas par le réseau Wi-Fi, mais par un autre canal ou par une interaction directe avec le contrôleur.
+
+## Mise à jour — tours 375 à 766
+
+- État au 19/11/2058 : réservoir plein, **filtre vide**, carafe d'eau chaude seulement — aucun café produit (t. 375-377).
+- **Quatre séquences** d'essais sauvegardées (mesures électriques, températures, capture réseau), copiées pour travail et originaux verrouillés (t. 375).
+- Formulation retenue pour la direction scientifique : « transitions obtenues sans intervention physique ni commande réseau identifiée » (t. 375).
+- La promesse de « refaire du café avec du café dans le filtre » n'est **pas tenue** dans les tours 375-766.

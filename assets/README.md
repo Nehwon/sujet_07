@@ -11,8 +11,8 @@ Images référencées dans la transcription et les prompts. Les fichiers d'origi
 | `contexte-reseau-mondial.jpg` | 77 | Carte mondiale des perturbations réseau | `2ZqCCW9bFvXo…` |
 | `carte-sanitaire-mondiale.jpg` | 81 | Carte des signalements sanitaires | `uDPuECTk3RXZ…` |
 | `salle-de-sport.jpg` | 142 | Salle de sport du niveau inférieur | `EJ2OIeI2jUHD…` |
-| `will-reference.png` | 177 | Will — référence visuelle canonique (Qwen 2.1) | `qwen21_base_00001_.png` |
-| `will-essayage-vintage.jpg` | 276 | Will — tenue vintage en boutique | `Essayage vintage en boutique élégante.png` |
+| `will-reference.png` | 177 | Le Sujet 07 — référence visuelle canonique (Qwen 2.1) | `qwen21_base_00001_.png` |
+| `will-essayage-vintage.jpg` | 276 | Le Sujet 07 — tenue vintage en boutique | `Essayage vintage en boutique élégante.png` |
 
 ## Images manquantes
 

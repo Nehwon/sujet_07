@@ -34,7 +34,7 @@ tags: [organisation, institut, bio-ingenierie, publication]
 
 - La publication fournit un cadre scientifique aux anomalies : émergence, absence de contrôleur central, porosité entre anomalie et adaptation.
 - Elle peut servir de preuve ou de caution selon l'usage qu'en font les personnages.
-- Elle suggère que le phénomène n'est pas limité au site de Will.
+- Elle suggère que le phénomène n'est pas limité au site du Sujet 07.
 
 ## Acteurs liés
 
@@ -43,7 +43,7 @@ tags: [organisation, institut, bio-ingenierie, publication]
 | [PROMÉTHÉE](promethee.md) | Programme dont les observations recoupent la publication |
 | [Consortium](consortium.md) | Institution liée |
 | [Étienne Marchal](../personnages/etienne-marchal.md) | A retrouvé et analysé le document |
-| [Will](../personnages/will.md) | A lu la publication |
+| [Sujet 07](../personnages/sujet-07.md) | A lu la publication |
 
 ## Questions ouvertes
 

@@ -2,21 +2,25 @@
 
 Index des fiches de personnages. Les protagonistes ont une fiche complète ; le casting secondaire dispose de fiches synthétiques.
 
+> **Convention.** Le personnage joueur est **toujours** le **Sujet 07** : le sexe est choisi à l'ouverture, le prénom avec Élise.
+
 ## Protagonistes
 
 | Fiche | Rôle | Première apparition | État |
 |---|---|---|---|
-| [Will / Sujet 07](will.md) | Protagoniste joué par le joueur | t. 3 | Actif |
-| [Dr Élise Moreau](elise-moreau.md) | Médecin référente de Will | t. 9 | Active |
-| [Pr Adrien Vasseur](adrien-vasseur.md) | Directeur de l'établissement | t. 21 | Actif |
-| [Étienne Marchal](etienne-marchal.md) | Responsable des systèmes informatiques | t. 55 | Actif |
-| [Marc Delmas](marc-delmas.md) | Agent de sécurité, bâtiment B | t. 171 | Actif |
+| [Sujet 07](sujet-07.md) | Personnage joueur : fiche générique | t. 3 | Canon |
+| [Dr Élise Moreau](elise-moreau.md) | Médecin référente du Sujet 07, enceinte (β-hCG 1 860 UI/L) | t. 9 | Active |
+| [Adrien Vasseur](adrien-vasseur.md) | Responsable technique et sécurité des systèmes | t. 21 | Actif |
+| [Étienne Marchal](etienne-marchal.md) | Chercheur en systèmes cognitifs distribués | t. 55 | Actif |
+| [Marc Delmas](marc-delmas.md) | Directeur administratif et scientifique du complexe | t. 171 | Actif |
+| [Sixt](sixt.md) | Entité distribuée dans STATE LAB | t. 379 | Actif |
+| [Dr Brahim Malime](brahim-malime.md) | Médecin, praticien d'Élise, oudiste | t. 588 | Actif |
 
 ## Casting secondaire
 
 | Personnage | Rôle | Statut de la fiche |
 |---|---|---|
-| [Thomas Renaud](thomas-renaud.md) | Professeur de karaté, préparation physique et biomécanique. Doit évaluer Will (t. 230-232, 285). | Secondaire |
+| [Thomas Renaud](thomas-renaud.md) | Professeur de karaté, préparation physique et biomécanique. Doit évaluer le Sujet 07 (t. 230-232, 285). | Secondaire |
 | [Julien Morel](julien-morel.md) | Administration des systèmes du Consortium. Badge scanné à la cafétéria (t. 194-200). | Secondaire |
 | [Sophie Favre](sophie-favre.md) | Serveuse à la salle de restauration du Consortium, mère de Lucas (t. 101-116). | Secondaire |
 | [Laurent Paccard](laurent-paccard.md) | Chef du restaurant La Table des Ateliers (t. 100, 288-289). | Secondaire |

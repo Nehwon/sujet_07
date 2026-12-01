@@ -6,7 +6,7 @@ tags: [programme, promethee, bio-numerique, continuite]
 
 # PROMÉTHÉE
 
-> **Environnement distribué de modélisation et de contrôle bio-numérique**, développé par un consortium international. C'est le programme dont Will est issu, et la source probable des anomalies qui touchent les réseaux et les systèmes biologiques en 2058.
+> **Environnement distribué de modélisation et de contrôle bio-numérique**, développé par un consortium international. C'est le programme dont le Sujet 07 est issu, et la source probable des anomalies qui touchent les réseaux et les systèmes biologiques en 2058.
 
 ## Définition
 
@@ -30,13 +30,13 @@ tags: [programme, promethee, bio-numerique, continuite]
 
 ## Ce qui est supposé
 
-- PROMÉTHÉE pourrait être **une cause, un vecteur de propagation, ou simplement un système particulièrement exposé** aux anomalies. Will n'a pas encore tranché (t. 54).
+- PROMÉTHÉE pourrait être **une cause, un vecteur de propagation, ou simplement un système particulièrement exposé** aux anomalies. Le Sujet 07 n'a pas encore tranché (t. 54).
 - Les comportements coordonnés observés dans les plateformes de bio-ingénierie pourraient relever d'une **réponse émergente du système biologique** plutôt que d'une erreur de contrôle informatique. La publication du 6 novembre 2058 refuse explicitement de distinguer les deux (t. 54).
-- Le programme pourrait avoir produit Will, ou seulement fourni le cadre de sa gestation et de sa formation (hypothèse de travail, non confirmée).
+- Le programme pourrait avoir produit le Sujet 07, ou seulement fourni le cadre de sa gestation et de sa formation (hypothèse de travail, non confirmée).
 
 ## Implications
 
-- Will est directement lié au programme : sa transition porte l'identifiant `CONTINUITY/07`, et son dossier est `BIO-HOST-07`.
+- Le Sujet 07 est directement lié au programme : sa transition porte l'identifiant `CONTINUITY/07`, et son dossier est `BIO-HOST-07`.
 - Si PROMÉTHÉE est à l'origine de la crise des infrastructures, le Consortium est à la fois une victime, un responsable et un lieu de dissimulation.
 - La suppression des documents publics suggère une opération de camouflage institutionnel, pas seulement une erreur technique.
 
@@ -44,7 +44,7 @@ tags: [programme, promethee, bio-numerique, continuite]
 
 | Personnage / groupe | Lien |
 |---|---|
-| [Will](../personnages/will.md) | Sujet 07, produit ou participant du programme |
+| [Sujet 07](../personnages/sujet-07.md) | Sujet 07, produit ou participant du programme |
 | [Adrien Vasseur](../personnages/adrien-vasseur.md) | Directeur de l'établissement, donne les accès au corpus |
 | [Étienne Marchal](../personnages/etienne-marchal.md) | Analyse les dépôts, le code et les traces réseau |
 | [Élise Moreau](../personnages/elise-moreau.md) | Suit la dimension biologique et médicale |
@@ -62,3 +62,19 @@ tags: [programme, promethee, bio-numerique, continuite]
 - Ne pas confondre PROMÉTHÉE (le programme et sa plateforme) avec CONTINUITY (le protocole de transfert) ni avec BIO-HOST (les réceptacles).
 - Le nom apparaît aussi orthographié `PROMETHEE` dans les identifiants techniques (`PROMETHEE_CONTINUITY`, `PROMETHEE/PHASE-IV`).
 - Références principales : t. 54, 110, 162, 164, 257–258, 343.
+
+## Mise à jour — tours 571 à 766 (révélation documentaire)
+
+Trois documents retrouvés par Sixt dans le corpus, avec références et empreintes numériques (t. 735) :
+
+1. **« ARCHITECTURE PROMÉTHÉE — Spécification expérimentale, version 4.7 »** : architecture de communication **bidirectionnelle** entre un système cognitif biologique et des processus numériques distribués, par **synchronisation adaptative sans protocole conventionnel** — ce n'est pas une simple interface cerveau-machine.
+2. **« PROTOCOLE DE CONSOLIDATION — Annexe clinique, accès restreint »** : profils neurologiques à « synchronisation modulaire inhabituelle », plusieurs paramètres compatibles avec les examens du Sujet 07.
+3. **« DOSSIER 07 — RÉFÉRENCE D'INTÉGRATION »** : « PROMÉTHÉE — PHASE D'INTÉGRATION / Sujet : 07 / Statut : Intégration initiale enregistrée / Résultat : non déterminé dans l'extrait disponible / Dernière référence : 18/11/2058 ».
+
+Éléments nouveaux :
+
+- PROMÉTHÉE distingue les **sujets conçus pour l'intégration** et les **sujets recrutés pour l'intégration** ; le sujet 07 relève de la seconde catégorie (t. 736). Le Sujet 07 n'aurait donc pas été créé pour le programme, mais « identifié, puis recruté ».
+- Un **site expérimental distinct du Consortium** apparaît dans une ancienne nomenclature d'infrastructure, avec une **autorisation de recherche délivrée à une entité extérieure** dont l'identité juridique est inconnue (t. 735-739). Voir [Site expérimental](site-experimental.md).
+- Le Consortium n'est **pas** établi comme auteur du programme : la présence de documents dans ses archives ne prouve pas qu'il l'a conduit (t. 737).
+- Cadre juridique mobilisé : Code de la santé publique, art. L.1121-1, L.1121-2 et L.1121-7 (t. 737, 743). Voir [Cadre juridique de la recherche](cadre-juridique-recherche.md).
+- Ne pas confondre la **phase d'intégration** de PROMÉTHÉE avec PHASE-IV : le lien exact entre les deux reste non établi.

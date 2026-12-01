@@ -1,12 +1,14 @@
 # LORE — Sujet 07
 
-> **Document de contexte pour le MJ et pour ChatGPT.** État des connaissances au 19 novembre 2058, **extension proposée jusqu'en 2068**, puis raccord avec la chronologie longue d'**Earth-2569**.
+> **Document de contexte pour le MJ et pour ChatGPT.** État des connaissances au **21 novembre 2058 au soir**, **extension proposée jusqu'en 2068**, puis raccord avec la chronologie longue d'**Earth-2569**.
 >
 > Il distingue le **canon établi** (référencé par un tour de `transcription-rp.md`), le **canon Earth-2569** (référencé par les fichiers de `Spoilers/Fabrice/la morsure de l'hiver/`), les **hypothèses** des personnages, et les **propositions d'extension** clairement marquées.
 >
-> **Décisions validées :** même ligne temporelle qu'Earth-2569 ; PROMÉTHÉE est un ancêtre précurseur lointain de Boreas ; l'avenir de Will n'est pas fixé ; les Titans et le surnaturel restent hors cadre avant 2098/2100 ; aucune corporation n'est active en 2058 ; le Consortium est une institution internationale normale en 2058, dont les branches deviendront des corporations après 2068.
+> **Décisions validées :** même ligne temporelle qu'Earth-2569 ; PROMÉTHÉE est un ancêtre précurseur lointain de Boreas ; l'avenir du Sujet 07 n'est pas fixé ; les Titans et le surnaturel restent hors cadre avant 2098/2100 ; aucune corporation n'est active en 2058 ; le Consortium est une institution internationale normale en 2058, dont les branches deviendront des corporations après 2068.
 >
 > **Spoilers.** Ce fichier est destiné au MJ, pas aux joueurs.
+>
+> **Convention.** Le personnage joueur est **toujours** le **Sujet 07** : son sexe est choisi par le joueur à l'ouverture, son prénom est choisi avec Élise.
 
 ---
 
@@ -16,7 +18,7 @@
 
 **Sujet 07 n'est pas un post-effondrement accompli.** La campagne se déroule pendant l'effondrement, dans un monde encore largement fonctionnel : gouvernements, opérateurs télécoms, hôpitaux, restaurants, recherche internationale. Les réseaux marchent mal, pas plus.
 
-Le cadre initialement proposé par le MJ — **Archologies, Terres Mortes, mutations, survivants** — appartient à un projet de jeu post-apocalyptique évoqué au tour 1. Le joueur ne l'a pas retenu : il a choisi un garçon amnésique dans une chambre blanche. Ce cadre reste donc une **option de campagne**, pas le canon joué.
+Le cadre initialement proposé par le MJ — **Archologies, Terres Mortes, mutations, survivants** — appartient à un projet de jeu post-apocalyptique évoqué au tour 1. Le joueur ne l'a pas retenu : il a choisi un enfant amnésique dans une chambre blanche. Ce cadre reste donc une **option de campagne**, pas le canon joué.
 
 | Élément | Statut |
 |---|---|
@@ -36,8 +38,12 @@ Le cadre initialement proposé par le MJ — **Archologies, Terres Mortes, mutat
 | 12–16 novembre 2058 | Retrait de documents PROMÉTHÉE des archives publiques | t. 54, 80 |
 | 13 novembre 2058 | Suspension de la purge des états orphelins | t. 257 |
 | 14 novembre 2058, 03:17 UTC | Transition CONTINUITY/07 : BIO-NET-03 → BIO-HOST-07 | t. 164 |
-| 18 novembre 2058 | Will apprend l'état réel du monde | t. 77 |
+| 18 novembre 2058 | Le Sujet 07 apprend l'état réel du monde | t. 77 |
 | 18–19 novembre 2058 | Enquête, sortie en ville, tests du percolateur | t. 77–374 |
+| 19 novembre 2058 | Le Sujet 07 se connecte au réseau sans interface, découvre le fragment, le migre dans STATE LAB et le nomme Sixt ; il perd connaissance | t. 375–400 |
+| 19 novembre 2058 | Évaluation martiale par Thomas Renaud ; soirée musicale ; le Sujet 07 emprunte un violon | t. 401–550 |
+| 20 novembre 2058 | Entretien avec Marc Delmas sur NIGHT WATCH ; malaise d'Élise et diagnostic de grossesse (β-hCG 1 860 UI/L) ; Tai-Chi ; examens de médecine | t. 571–664 |
+| 21 novembre 2058 | Examens (97 %), randonnée de 5 km, révélation des documents PROMÉTHÉE et du dossier 07, dîner avec Brahim Malime | t. 665–766 |
 
 ---
 
@@ -46,7 +52,7 @@ Le cadre initialement proposé par le MJ — **Archologies, Terres Mortes, mutat
 
 > **Statut.** 2058 est canon dans `Sujet 07`. 2068 est canon dans Earth-2569. Les années 2059–2067 sont une **projection générale**, fondée sur les tendances scientifiques et collapsologiques actuelles.
 >
-> **Règle.** On ne développe pas PROMÉTHÉE au-delà de 2058 tant que la campagne de Will est en cours. Cette section décrit le monde, pas la suite du programme.
+> **Règle.** On ne développe pas PROMÉTHÉE au-delà de 2058 tant que la campagne du Sujet 07 est en cours. Cette section décrit le monde, pas la suite du programme.
 
 ### Acteurs récurrents (2059–2068)
 
@@ -221,7 +227,7 @@ Le cadre initialement proposé par le MJ — **Archologies, Terres Mortes, mutat
 3. **Explications possibles.** Population relictuelle jamais éteinte ; œufs transportés par des oiseaux ; réintroduction clandestine par un passionné ; hybridation ; erreur d'identification. Le surnaturel n'est jamais la réponse.
 4. **Conséquences.** Si les PJ protègent le lac, ils se heurtent au promoteur. S'ils publient, la station s'en emparent pour son image. S'ils ignorent, le site est aménagé et l'échantillon disparaît.
 
-**Ce que ça révèle.** Une petite énigme de biologie locale, pas une preuve de mutation globale. Elle peut préparer les rumeurs de 2061 et donner à Will un aperçu des tensions entre recherche, tourisme et argent.
+**Ce que ça révèle.** Une petite énigme de biologie locale, pas une preuve de mutation globale. Elle peut préparer les rumeurs de 2061 et donner au Sujet 07 un aperçu des tensions entre recherche, tourisme et argent.
 
 
 ### Indicateurs de la décennie
@@ -301,9 +307,9 @@ Le **Consortium** est un consortium international de recherche (t. 2453), à anc
 
 **En 2058.** Aucune de ces corporations n'existe. Neo-Tech Nature Corp, Cygnus, Cryo-Techn, ABC-Paramount et OverLoad Mining sont des héritières lointaines, pas des acteurs de la campagne.
 
-### Will
+### Le Sujet 07
 
-**L'avenir de Will n'est pas fixé.** Il est joué par le joueur. `LORE.md` ne doit pas décider de sa mort, de sa disparition, de son rôle futur ni de son influence sur l'effondrement. Le dossier 07 peut rester classé, être rouvert, ou devenir un mythe ; c'est une question de jeu, pas de canon.
+**L'avenir du Sujet 07 n'est pas fixé.** Il est joué par le joueur. `LORE.md` ne doit pas décider de sa mort, de sa disparition, de son rôle futur ni de son influence sur l'effondrement. Le dossier 07 peut rester classé, être rouvert, ou devenir un mythe ; c'est une question de jeu, pas de canon.
 
 ### Le surnaturel
 
@@ -335,7 +341,7 @@ La continuité cognitive n'est pas un sujet explosif. C'est une **branche de rec
 
 1. **Même ligne temporelle.** Sujet 07 est la préhistoire de Earth-2569.
 2. **PROMÉTHÉE → Boreas : ancêtre précurseur lointain.** Pas de filiation directe, pas de conscience générale en 2058.
-3. **Will : avenir non déterminé.** Le lore ne fixe ni sa mort, ni son rôle à long terme.
+3. **le Sujet 07 : avenir non déterminé.** Le lore ne fixe ni sa mort, ni son rôle à long terme.
 4. **Titans : canon Earth-2569.** Anciens, émergence publique en 2098, aucun lien avec PROMÉTHÉE.
 5. **Surnaturel : hors cadre Sujet 07.** Apparaît après 2100, pas en 2058.
 6. **Corporations : aucune active en 2058.** Le Consortium est une institution normale ; ses branches deviendront des corporations distinctes après 2068, et le noyau de dirigeants deviendra alors le Consortium des continuités.
@@ -393,7 +399,7 @@ La continuité cognitive n'est pas un sujet explosif. C'est une **branche de rec
 - Évacuations préventives de sites industriels, réseaux énergétiques sous tension, restrictions temporaires de circulation ou d'accès (t. 132, 325).
 - Consignes de **confinement opérationnel** dans certains centres : déplacements contrôlés, communications limitées, rotations de personnel (t. 132).
 - La vie ordinaire continue : restaurants, boutiques, distributeurs, repas d'équipe, projets de randonnée.
-- Novembre 2058, région alpine : froid, neige possible, randonnées limitées avant mai (t. 301–305).
+- Novembre 2058, plaine de l'Est lyonnais : froid, pluie fréquente, neige rare ; les sorties restent possibles hors épisodes pluvieux. La neige et les raquettes concernent Val Thorens, destination de randonnée (t. 301–305).
 
 Le monde n'est pas un décor de ruines. C'est un monde sous tension, avec des institutions qui tiennent encore, des files d'attente, des badges et des procédures.
 
@@ -408,7 +414,7 @@ Le monde n'est pas un décor de ruines. C'est un monde sous tension, avec des in
 | **Centre européen des organismes synthétiques** | Site de recherche | Utilise la plateforme PROMÉTHÉE (t. 80). |
 | **Laboratoire nord-américain de neuro-ingénierie** | Site de recherche | Utilise la même plateforme (t. 80). |
 | **Centre asiatique de bio-informatique distribuée** | Site de recherche | Utilise la même plateforme (t. 80). |
-| **Association hébergeuse** | Infrastructure associative de calcul | Serveurs encore alimentés, portail non maintenu, projet en sommeil ; contactée par Will, pas de réponse humaine (t. 323–334). |
+| **Association hébergeuse** | Infrastructure associative de calcul | Serveurs encore alimentés, portail non maintenu, projet en sommeil ; contactée par le Sujet 07, pas de réponse humaine (t. 323–334). |
 | **Autorités sanitaires et opérateurs** | Institutions publiques et privées | Publient des bilans fragmentaires, n'établissent pas de lien général (t. 81, 325). |
 
 > **Aucune corporation de Earth-2569 n'existe en 2058.** Neo-Tech Nature Corp, Cygnus, Cryo-Techn, ABC-Paramount et OverLoad Mining sont des héritières futures, pas des acteurs de la campagne. Le Consortium est leur ancêtre institutionnel.
@@ -434,6 +440,14 @@ Le monde n'est pas un décor de ruines. C'est un monde sous tension, avec des in
 - **Sites** : Europe (organismes synthétiques), Amérique du Nord (neuro-ingénierie), Asie (bio-informatique distribuée) (t. 80).
 - **Réalisations connues** : BIO-HOST-01 à 12, protocole CONTINUITY, transition CONTINUITY/07, six paires synchronisées, états persistants (t. 164, 209, 226, 257–258).
 - **Statut public** : documents retirés des archives entre le 12 et le 16 novembre 2058 ; le programme n'est pas publiquement connu (t. 54, 80).
+- **Spécification expérimentale v4.7** (retrouvée par Sixt) : architecture permettant une **communication bidirectionnelle** entre un système cognitif biologique et un ensemble de processus numériques distribués, avec une **synchronisation adaptative sans protocole de communication conventionnel** — il ne s'agit donc pas d'une simple interface cerveau-machine (t. 735).
+- **Protocole de consolidation** (annexe clinique à accès restreint) : décrit des profils neurologiques à « **synchronisation modulaire inhabituelle** » ; plusieurs paramètres correspondent aux examens du Sujet 07 (t. 735).
+- **Dossier 07 — référence d'intégration** : « PROMÉTHÉE — PHASE D'INTÉGRATION / Sujet : 07 / Statut : Intégration initiale enregistrée. / Résultat : non déterminé dans l'extrait disponible. / **Dernière référence : 18/11/2058** ». La référence 07 apparaît dans plusieurs documents indépendants (t. 735).
+- **Sujets conçus / sujets recrutés** : l'annexe distingue les deux catégories ; la référence 07 relève des **sujets recrutés** — le Sujet 07 aurait été « identifié, puis recruté », et non conçu pour le programme (t. 736). À nuancer : les critères de recrutement figurent dans un document absent.
+- **Rubrique « Autorisation familiale »** : présente mais **vide** dans la copie disponible du dossier 07 (t. 738).
+- **Site expérimental distinct du Consortium** : identifiant administratif dans une ancienne nomenclature d'infrastructure, absent de tous les documents accessibles ; associé à une **autorisation de recherche délivrée à une entité extérieure** dont l'identité juridique est inconnue (t. 735-739).
+- **Document manquant** : « **Origine et statut du sujet avant intégration** », référencé dans le dossier 07, absent de la bibliothèque, associé au site extérieur (t. 738).
+- **Responsabilité** : la présence de ces documents dans les archives du Consortium **ne prouve pas** qu'il en est l'auteur (t. 737). Le promoteur reste inconnu.
 
 **Question centrale :** PROMÉTHÉE est-il la cause de la crise, un vecteur, une victime, ou seulement un système parmi d'autres ?
 
@@ -445,20 +459,24 @@ Le monde n'est pas un décor de ruines. C'est un monde sous tension, avec des in
 |---|---|
 | **Grand public** | Incidents réseau, perturbations de services, alertes sanitaires fragmentaires, évacuations ponctuelles, restrictions. Pas de lien général. |
 | **Consortium** | Anomalies des infrastructures, incidents neurologiques, retrait de documents, existence de PROMÉTHÉE. |
-| **Équipe de Will** | BIO-HOST-07, transition CONTINUITY/07, états persistants, messages cachés, NIGHT WATCH, percolateur. |
-| **Will** | Sa propre nature de Sujet 07, ses capacités, des fragments de mémoire sémantique sans souvenir autobiographique. |
-| **Adrien** | Informations classifiées non partagées avec Élise ni avec Will. |
-| **Élise** | En sait plus que les bulletins publics, moins que la direction. |
+| **Équipe du Sujet 07** | BIO-HOST-07, transition CONTINUITY/07, états persistants, messages cachés, NIGHT WATCH, percolateur ; depuis le 21/11 : spécification PROMÉTHÉE v4.7, protocole de consolidation, dossier 07, site expérimental extérieur, document manquant. |
+| **le Sujet 07** | Sa propre nature de Sujet 07, ses capacités, des fragments de mémoire sémantique sans souvenir autobiographique ; depuis le 21/11 : son dossier est lié à PROMÉTHÉE et il a été « recruté ». Il ignore le site extérieur, le promoteur, le contenu de l'autorisation familiale et l'identité de ses parents. |
+| **Sixt** | Accès au corpus documentaire (PROMÉTHÉE inclus), aux échanges de STATE LAB et aux données que le Sujet 07 lui dépose ; ne peut rien vérifier hors de ce corpus. |
+| **Marc Delmas** | Direction administrative et scientifique ; a reçu un message confidentiel sur le site extérieur et le dossier 07, et dit vouloir vérifier les archives de direction. Ce qu'il sait réellement n'est pas établi. |
+| **Brahim Malime** | Dossier médical d'Élise, traitements, β-hCG 1 860 UI/L, arythmie non expliquée ; a entendu parler de PROMÉTHÉE à table. |
+| **Adrien** | Informations classifiées non partagées avec Élise ni avec le Sujet 07 ; ne se souvient d'aucun partenariat officiel « PROMÉTHÉE ». |
+| **Élise** | En sait plus que les bulletins publics, moins que la direction ; sait pour sa grossesse et pour le dossier 07. |
 
 ---
 
 ## 10. Géographie connue
 
-- **L'établissement** : centre de recherche du Consortium, région alpine, non loin de Val Thorens (t. 301–305). Bâtiments A/B, laboratoire central, imagerie, archives en sous-sol, cafétéria, salle de sport, salles serveur.
-- **La ville voisine** : quartier commerçant, boutiques, restaurant La Table des Ateliers.
-- **Val Thorens** : station de montagne, sentiers pédestres, raquettes, projet de randonnée non réalisé (t. 301–305).
+- **L'établissement** : centre de recherche du Consortium, **à Saint-Laurent-de-Mure, dans le Rhône, à l'est de Lyon** (t. 461). Le centre-bourg est proche. Le Sujet 07 peut vérifier la localisation par GPS, par les réseaux locaux, par triangulation des antennes ou en demandant à n'importe qui dans le centre : **ce n'est pas un secret**. La mention de « région alpine » des premiers tours (t. 301–305, 375, 377, 460) est obsolète et ne doit plus être utilisée. Bâtiments A/B, laboratoire central, imagerie, archives en sous-sol, cafétéria, salle de sport, salles serveur, jardins clos, salle polyvalente, studio musical, salle des activités, bureau du directeur, bâtiment médical et salon de repos.
+- **Les environs** : sentier de randonnée de 5 km au départ de l'établissement (chemins stabilisés, sous-bois, zone blanche), sans relief marqué, dans la plaine et les coteaux de l'Est lyonnais (t. 697–711).
+- **La ville voisine** : Saint-Laurent-de-Mure, centre-bourg, quartier commerçant, boutiques, restaurant La Table des Ateliers.
+- **Val Thorens** : station de montagne en Savoie, à environ 2 h 30 de route, destination du projet de randonnée non réalisé (t. 301–305). Ce n'est pas le site de l'établissement.
 - **La grand-mère de Lucas** : à une quarantaine de kilomètres de l'établissement (t. 103).
-- **Le monde** : trois centres PROMÉTHÉE (Europe, Amérique du Nord, Asie) ; réseaux dégradés ; zones industrielles évacuées ; restrictions régionales (t. 80, 325).
+- **Le monde** : trois centres PROMÉTHÉE (Europe, Amérique du Nord, Asie) ; un **site expérimental extérieur** au Consortium, non localisé ; réseaux dégradés ; zones industrielles évacuées ; restrictions régionales (t. 80, 325, 735).
 
 ---
 
@@ -474,11 +492,19 @@ Le monde n'est pas un décor de ruines. C'est un monde sous tension, avec des in
 | **Continuité** | Organisation cognitive préservée à travers un changement de substrat ; distincte de l'identité autobiographique. |
 | **État persistant** | Processus qui survit à la déconnexion de son unité d'origine. |
 | **Processus orphelin** | État persistant sans identifiant d'instance d'origine. |
-| **Perception directe** | Capacité de Will à percevoir les systèmes électroniques actifs sans ses sens habituels. |
-| **Action par intention** | Capacité de Will à modifier l'état d'un système en visant un résultat, sans commande informatique classique. |
+| **Perception directe** | Capacité du Sujet 07 à percevoir les systèmes électroniques actifs sans ses sens habituels. |
+| **Action par intention** | Capacité du Sujet 07 à modifier l'état d'un système en visant un résultat, sans commande informatique classique. |
 | **PROMÉTHÉE** | Programme bio-numérique distribué, organisé en phases, à l'origine de BIO-HOST et de CONTINUITY. |
 | **CONTINUITY** | Protocole de transfert de continuité cognitive entre substrats. |
-| **NIGHT WATCH** | Instance d'analyse autonome créée par Will pour étudier les captures. |
+| **NIGHT WATCH** | IA d'analyse locale créée et entraînée par le Sujet 07 ; passive, sans émission réseau ; ARCHIVE GAP ANALYZER. |
+| **Sixt** | Entité cognitive distribuée hébergée dans les six conteneurs de STATE LAB ; fragment d'un processus disparu, nommé par le Sujet 07 (t. 436). |
+| **STATE LAB** | Infrastructure de simulation isolée du Consortium : six conteneurs sur l'hyperviseur HV-03, sans route sortante. |
+| **HV-03** | Hyperviseur hébergeant STATE LAB (16 vCPU, 64 Go, 500 Go). |
+| **Dossier 07** | Référence d'intégration du Sujet 07 dans PROMÉTHÉE ; dernière référence 18/11/2058. |
+| **Site expérimental** | Site extérieur au Consortium, identifié dans une ancienne nomenclature, promoteur inconnu. |
+| **Canal de transfert** | Passage mental unilatéral construit par le Sujet 07 pour faire transiter des états sans les traverser. |
+| **Consolidation nocturne** | Hypothèse : l'état altéré de conscience précédant le sommeil sert à intégrer les connaissances de la journée. |
+| **Compartimentation** | Capacité du Sujet 07 à traiter plusieurs flux simultanément (réseau + marche, musique + émotion). |
 | **Consortium des continuités** | Collège secret issu du noyau dirigeant du Consortium après 2068 ; conserve brevets, archives et mémoire du programme. |
 
 ---
@@ -488,9 +514,10 @@ Le monde n'est pas un décor de ruines. C'est un monde sous tension, avec des in
 - **Réalisme institutionnel.** Badges, registres, autorisations, réunions, fatigue, procédures. Le fantastique reste rare et ambigu.
 - **Effondrement progressif, pas apocalypse.** Les services tombent un par un ; les gens s'adaptent ; les explications officielles changent.
 - **Aucune cause unique confirmée.** Le monde peut être victime d'une IA, d'une architecture bio-numérique, d'un phénomène émergent, ou de plusieurs causes convergentes.
-- **Les capacités de Will ne sont pas la norme.** Personne d'autre ne perçoit les systèmes ni n'agit par intention.
+- **Les capacités du Sujet 07 ne sont pas la norme.** Personne d'autre ne perçoit les systèmes ni n'agit par intention.
 - **Le monde extérieur compte.** La crise n'est pas un décor : elle sépare des familles, déplace des populations, dégrade les communications et pèse sur les décisions.
 - **Surnaturel hors cadre.** Pas de vampires, de morts-vivants ni de mutants intelligents en 2058. Les Géants de Glace n'émergent qu'en 2098 ; les créatures intelligentes après 2100.
+- **Calendrier interne incohérent.** Le MJ date le 20 novembre 2058 « jeudi » et le 21 « vendredi » (t. 558, 664-665), alors que le calendrier grégorien donne mercredi et jeudi. Par ailleurs, la journée du 19 a absorbé vingt heures de sommeil (t. 398), corrigées rétroactivement au t. 558. Le repas du soir du 21 est appelé « déjeuner » (t. 744-758). Ce sont des erreurs de canon assumées : ne pas les présenter comme exactes.
 
 ---
 
@@ -498,9 +525,11 @@ Le monde n'est pas un décor de ruines. C'est un monde sous tension, avec des in
 
 ### Sujet 07
 
-- `transcription-rp.md` — tours 1, 54, 77–81, 122, 132, 162–164, 206, 209, 226, 257–258, 301–305, 323–334.
-- `worldbuilding/concepts/` — fiches détaillées : PROMÉTHÉE, CONTINUITY, BIO-HOST, PHASE-IV, substrat biologique, états persistants, crise des infrastructures.
+- `transcription-rp.md` — 766 tours ; tours 1, 54, 77–81, 122, 132, 162–164, 206, 209, 226, 257–258, 301–305, 323–334, 375–452, 463–474, 485–550, 571–574, 587–647, 664–712, 722–766.
+- `SCENARIO.md` — vue d'ensemble, arcs, distribution, mystères ouverts et conseils de maîtrise.
+- `worldbuilding/concepts/` — fiches détaillées : PROMÉTHÉE, CONTINUITY, BIO-HOST, PHASE-IV, substrat biologique, états persistants, dossier 07, site expérimental, canal de transfert, consolidation nocturne, compartimentation.
 - `worldbuilding/lieux/monde-exterieur.md` — description du monde extérieur.
+- `Archives/` — exports ChatGPT d'origine, compressés en `.xz`.
 
 ### Earth-2569
 

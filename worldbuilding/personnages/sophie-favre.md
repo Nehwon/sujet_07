@@ -9,7 +9,7 @@ affiliation: Consortium — restauration du personnel
 
 # Sophie Favre
 
-> **Serveuse de la salle de restauration du Consortium.** Mère de Lucas, séparée de lui depuis trois semaines, elle devient la première preuve d'empathie de Will.
+> **Serveuse de la salle de restauration du Consortium.** Mère de Lucas, séparée de lui depuis trois semaines, elle devient la première preuve d'empathie du Sujet 07.
 
 ## Identité
 
@@ -24,14 +24,14 @@ affiliation: Consortium — restauration du personnel
 
 ## Apparence
 
-Femme d'une trentaine d'années, cheveux foncés. Elle porte un plateau, débarrasse les tables et travaille avec des gestes un peu lents. Will remarque son regard triste avant même de lui parler (t. 101).
+Femme d'une trentaine d'années, cheveux foncés. Elle porte un plateau, débarrasse les tables et travaille avec des gestes un peu lents. Le Sujet 07 remarque son regard triste avant même de lui parler (t. 101).
 
 ## Psychologie
 
 - **Discrète.** Elle ne parle pas spontanément de sa situation familiale : « Ce n'est pas quelque chose dont je parle habituellement au travail » (t. 102).
 - **Fatiguée.** Son visage est peu expressif, ses gestes lents ; l'inquiétude transparaît malgré elle (t. 101).
 - **Maîtrisée.** Sa voix reste posée quand elle évoque Lucas, mais elle baisse les yeux (t. 102).
-- **Reconnaissante.** Le geste de Will la touche ; elle retrouve un peu d'énergie après la promesse d'un appel (t. 103–104).
+- **Reconnaissante.** Le geste du Sujet 07 la touche ; elle retrouve un peu d'énergie après la promesse d'un appel (t. 103–104).
 
 ## Capacités
 
@@ -61,14 +61,14 @@ Femme d'une trentaine d'années, cheveux foncés. Elle porte un plateau, débarr
 | Personnage | Nature du lien | État |
 |---|---|---|
 | [Lucas](lucas-favre.md) | Fils, 11 ans, chez sa grand-mère | Inquiétude, séparation |
-| [Will](will.md) | L'a remarquée et a proposé de l'aider | Reconnaissance |
+| [Sujet 07](sujet-07.md) | L'a remarquée et a proposé de l'aider | Reconnaissance |
 | [Adrien Vasseur](adrien-vasseur.md) | A autorisé l'appel vidéo | Confiance prudente |
 | [Étienne Marchal](etienne-marchal.md) | A rétabli la liaison | Gratitude |
 | [Élise Moreau](elise-moreau.md) | Collègue bienveillante | Cordial |
 
 ## Rôle dans l'histoire
 
-Sophie est le premier miroir émotionnel de Will : il remarque sa tristesse, devine qu'elle a un fils absent, et demande qu'on l'aide. Elle permet de mesurer son empathie naissante et de sortir un instant de l'enquête technique.
+Sophie est le premier miroir émotionnel du Sujet 07 : il remarque sa tristesse, devine qu'elle a un fils absent, et demande qu'on l'aide. Elle permet de mesurer son empathie naissante et de sortir un instant de l'enquête technique.
 
 Son histoire personnelle introduit aussi une conséquence concrète de la crise : les liaisons sont instables, les familles séparées, les relais régionaux saturés.
 
@@ -83,7 +83,7 @@ Son histoire personnelle introduit aussi une conséquence concrète de la crise 
 
 | Date in-game | Événement | Réf. |
 |---|---|---|
-| 18/11/2058 | Will remarque sa tristesse au dîner | t. 101 |
+| 18/11/2058 | Le Sujet 07 remarque sa tristesse au dîner | t. 101 |
 | 18/11/2058 | Elle se présente et parle de Lucas | t. 102–103 |
 | 18/11/2058 | Appel vidéo avec Lucas | t. 114–115 |
 | 18/11/2058 | Elle reprend son service, un peu apaisée | t. 116 |
@@ -92,7 +92,7 @@ Son histoire personnelle introduit aussi une conséquence concrète de la crise 
 
 > « Il s'appelle Lucas. Je ne l'ai pas vu depuis presque trois semaines. » (t. 102)
 
-> « Merci, Will. C'est gentil de ta part. » (t. 103)
+> « Merci, Sujet 07. C'est gentil de ta part. » (t. 103)
 
 ## Notes de canon
 
@@ -101,3 +101,11 @@ Son histoire personnelle introduit aussi une conséquence concrète de la crise 
 - Ne pas la confondre avec la serveuse anonyme du restaurant La Table des Ateliers (t. 281+).
 - Poids de compétences : estimation du MJ.
 - Nom de famille **Favre** attribué en cours de campagne ; la transcription ne le donne pas.
+
+## Mise à jour — tours 375 à 766
+
+- **Rôle.** Employée de la cafétéria, derrière le comptoir, tutoie le Sujet 07 et le connaît déjà (t. 454).
+- **Caractère.** Chaleureuse, familière, attentionnée ; fournit la menthe fraîche « de ce matin » (t. 454) ; commente les scores du Sujet 07 avec une franchise amusée (t. 650).
+- **Présence.** Sert les repas, assiste aux concerts improvisés et s'immobilise pendant Paganini et Bach (t. 649-653, 748-749).
+- **Invitation.** Citée comme invitée possible à la randonnée (t. 462) ; rien n'établit qu'elle soit venue.
+- **Famille.** Mère de Lucas Favre (t. 101-116) — lien non repris dans les tours 375-766.

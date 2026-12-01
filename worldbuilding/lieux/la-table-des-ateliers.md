@@ -23,7 +23,7 @@ Une devanture chaleureuse, une enseigne en lettres métalliques au-dessus de la 
 
 L'air sent le beurre, le vin, le pain chaud et les épices. Le bruit est feutré : couverts, conversations, une musique discrète. Les plats sont généreux, la carte courte. Laurent, le chef, vient saluer les tables.
 
-L'équipe s'installe, commande, parle d'autre chose que de PROMÉTHÉE. Will goûte, analyse, plaisante. Élise raconte des souvenirs ; Adrien et Étienne se taquinent. La soirée dérive vers les voyages et les randonnées.
+L'équipe s'installe, commande, parle d'autre chose que de PROMÉTHÉE. Le Sujet 07 goûte, analyse, plaisante. Élise raconte des souvenirs ; Adrien et Étienne se taquinent. La soirée dérive vers les voyages et les randonnées.
 
 ## Fonction
 
@@ -37,7 +37,7 @@ Chaleureuse, vivante, presque familiale. Le contraste avec les serveurs et les l
 
 | Personnage | Lien avec le lieu |
 |---|---|
-| [Will](../personnages/will.md) | Dîne, analyse les plats, parle de ses envies |
+| [Sujet 07](../personnages/sujet-07.md) | Dîne, analyse les plats, parle de ses envies |
 | [Élise Moreau](../personnages/elise-moreau.md) | Organise la soirée, raconte des souvenirs |
 | [Adrien Vasseur](../personnages/adrien-vasseur.md) | Participe, parle de voyages |
 | [Étienne Marchal](../personnages/etienne-marchal.md) | Plaisante, évoque la randonnée |
@@ -57,9 +57,9 @@ Chaleureuse, vivante, presque familiale. Le contraste avec les serveurs et les l
 | Date in-game | Événement | Réf. |
 |---|---|---|
 | 19/11/2058 | Dîner d'équipe, discussions sur les voyages et la randonnée | t. 279–307 |
-| 19/11/2058 | Will analyse la soupe et parle avec le chef Laurent Paccard | t. 294–300 |
+| 19/11/2058 | Le Sujet 07 analyse la soupe et parle avec le chef Laurent Paccard | t. 294–300 |
 
 ## Notes de canon
 
-- Will recompose la recette de la soupe et la fait confirmer par le chef (t. 294–300).
+- Le Sujet 07 recompose la recette de la soupe et la fait confirmer par le chef (t. 294–300).
 - La soirée débouche sur un projet de randonnée à Val Thorens et une promesse de voyage (t. 301–307).

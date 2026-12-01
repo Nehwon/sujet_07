@@ -33,7 +33,7 @@ tags: [phenomene, reseau, messages, promethee]
 ## Implications
 
 - Une partie de la crise réseau pourrait être une **communication**, pas une panne.
-- Si Will peut percevoir ce bruit, il peut intercepter des messages que personne d'autre ne voit.
+- Si le Sujet 07 peut percevoir ce bruit, il peut intercepter des messages que personne d'autre ne voit.
 - Le code de PRM-COM est une preuve technique exploitable, mais aussi une cible à protéger.
 
 ## Acteurs liés
@@ -41,7 +41,7 @@ tags: [phenomene, reseau, messages, promethee]
 | Personnage / groupe | Lien |
 |---|---|
 | [Étienne Marchal](../personnages/etienne-marchal.md) | A découvert le code et le datagramme |
-| [Will](../personnages/will.md) | Perçoit les échanges électroniques |
+| [Sujet 07](../personnages/sujet-07.md) | Perçoit les échanges électroniques |
 | [PRM-COM](../artefacts/prm-com.md) | Dépôt contenant le sélecteur |
 | [Captures réseau](../artefacts/captures-reseau.md) | Corpus de preuves |
 | [NIGHT WATCH](../artefacts/night-watch.md) | Analyse les récurrences |

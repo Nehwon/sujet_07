@@ -64,7 +64,7 @@ Homme d'une quarantaine d'années, chemise bleu sombre, badge du département de
 | [Marc Delmas](marc-delmas.md) | Collègue, l'a amené à la cafétéria | Professionnel |
 | [Adrien Vasseur](adrien-vasseur.md) | Hiérarchie institutionnelle | Respectueux |
 | [Étienne Marchal](etienne-marchal.md) | Pair technique | Coopération méfiante |
-| [Will](will.md) | Interrogé par un enfant, puis mis à l'écart | Surpris |
+| [Sujet 07](sujet-07.md) | Interrogé par un enfant, puis mis à l'écart | Surpris |
 
 ## Rôle dans l'histoire
 

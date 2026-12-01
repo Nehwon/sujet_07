@@ -48,25 +48,25 @@ Réponse du MJ, qui fixe le contrat :
 
 > (rappel : entre parenthèses, c'est une action non rôle play.)
 
-Le MJ corrige : les parenthèses indiquent une action ou une précision hors dialogue ; elles ne doivent pas être reprises comme une parole de Will.
+Le MJ corrige : les parenthèses indiquent une action ou une précision hors dialogue ; elles ne doivent pas être reprises comme une parole du Sujet 07.
 
 ### 4.2 Le joueur parle à la première personne — tour 360, 27/11/2026 13:20
 
-> (attention, je suis Will, ne parle pas de moi à la troisième personne)
+> (attention, je suis le Sujet 07, ne parle pas de moi à la troisième personne)
 
-Le MJ s'adresse donc directement au joueur (« tu ») dans la narration et ne parle jamais de Will à la troisième personne.
+Le MJ s'adresse donc directement au joueur (« tu ») dans la narration et ne parle jamais du Sujet 07 à la troisième personne.
 
-### 4.3 Le MJ ne connaît que ce que Will sait — tour 333, 27/11/2026 01:37
+### 4.3 Le MJ ne connaît que ce que le Sujet 07 sait — tour 333, 27/11/2026 01:37
 
 > (erreur de ta part : élise n'est pas au courant de cette échange et je ne l'ai pas affiché sur un pc qui n'est pas sensé être connecté à internet surtout si je peux le faire par la pensée et gagner un temps considérable.)
 
-Correction attendue : les PNJ n'apprennent rien par magie ; les actions discrètes de Will restent discrètes ; il n'utilise pas un poste physique quand il agit par sa perception directe.
+Correction attendue : les PNJ n'apprennent rien par magie ; les actions discrètes du Sujet 07 restent discrètes ; il n'utilise pas un poste physique quand il agit par sa perception directe.
 
 ### 4.4 Le MJ tient le compte des présents — tour 307, 26/11/2026 23:13
 
 > Attention, on est quatre.
 
-Le MJ avait fait disparaître Will de la scène au moment du départ du restaurant. Il doit suivre en permanence la position et la présence de chaque personnage.
+Le MJ avait fait disparaître le Sujet 07 de la scène au moment du départ du restaurant. Il doit suivre en permanence la position et la présence de chaque personnage.
 
 ---
 
@@ -81,7 +81,7 @@ Attendu : le MJ ne tranche pas arbitrairement en faveur du spectaculaire. Il con
 ## 6. Demandes hors-jeu ponctuelles
 
 - **Export de la conversation** en Markdown — tours 172 à 179.
-- **Prompt d'image de Will** pour Qwen 2.1 / ComfyUI — tour 176.
+- **Prompt d'image du Sujet 07** pour Qwen 2.1 / ComfyUI — tour 176.
 - **Prompt vidéo I2V** pour Wan 2.2 / ComfyUI — tour 178.
 - **Génération d'une image de la tenue portée** — tour 305.
 
@@ -91,7 +91,7 @@ Les prompts correspondants sont regroupés dans `prompts-images.md`.
 
 ## Synthèse opérationnelle
 
-1. Le joueur seul décide des pensées, paroles et actions de Will.
+1. Le joueur seul décide des pensées, paroles et actions du Sujet 07.
 2. Narration romanesque à la deuxième personne, sans listes, tableaux ni blocs de code dans le récit.
 3. Les PNJ proposent, suggèrent, réagissent — mais ne jouent pas le personnage.
 4. Les parenthèses du joueur sont du hors-jeu : ne pas les mettre en scène.
