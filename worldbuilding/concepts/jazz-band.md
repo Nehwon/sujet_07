@@ -10,24 +10,24 @@ tags: [musique, consortium, activites, jazz, projet]
 
 ## Définition
 
-Un ensemble d'activités musicales proposées par Will au Consortium, présentées comme un projet de **bien-être au travail et de convivialité**, et non comme une prestation à vendre.
+Un ensemble d'activités musicales proposées par le Sujet 07 au Consortium, présentées comme un projet de **bien-être au travail et de convivialité**, et non comme une prestation à vendre.
 
 ## Contenu validé
 
 | Élément | Détail |
 |---|---|
-| Noyau | « Jazz band » autour de Will et Brahim Malime (oud) |
+| Noyau | « Jazz band » autour du Sujet 07 et Brahim Malime (oud) |
 | Chorale | Ouverte au personnel ; Élise veut chanter |
 | Direction musicale | Intervenant extérieur envisagé |
 | Rythme | Brainstorming trimestriel |
 | Matériel | Inventaire des instruments, local à trouver |
 | Public | Personnel du Consortium, dont Camille Lefèvre et Nicolas Aubry |
 
-## Ce que Will a démontré
+## Ce que le Sujet 07 a démontré
 
 Lors du thé de 17 h, il enchaîne : *Wellerman*, une mélodie celtique chantée en gaélique puis en français, le *Requiem* de Fauré en trois progressions (gothique, mélancolique, lumineuse), une mélodie orientale en arabe puis en français, un morceau K-pop/idol japonisant avec changement d'instrument en cours de jeu, puis des variations bossa, dubstep, rock, pop et jazz de la *Lettre à Élise*.
 
-## Position de Will
+## Position du Sujet 07
 
 Il refuse de transformer la démonstration en argument commercial : l'objectif est que les gens se sentent mieux, pas qu'on lui achète quelque chose. Marc retient le principe et parle d'« artiste résident ».
 

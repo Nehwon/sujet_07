@@ -48,7 +48,7 @@ Cheveux bruns coupés court, lunettes de protection souvent relevées sur le fro
 | Personnage | Nature du lien |
 |---|---|
 | [Étienne Marchal](etienne-marchal.md) | Hiérarchie fonctionnelle : il dirige les systèmes, elle tient le banc et les instruments. |
-| [Adrien Vasseur](adrien-vasseur.md) | Sécurité et contrôle d'accès ; elle le trouve procédurier mais compétent. |
+| [Adrien Vasseur](adrien-vasseur.md) | Direction scientifique et technique ; elle le trouve procédurier mais compétent. |
 | [Sujet 07](sujet-07.md) | Curiosité méfiante : un enfant qui pose des questions sur son matériel. |
 
 ## Rôle dans l'histoire

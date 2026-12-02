@@ -23,13 +23,13 @@ worldbuilding/
 |---|---|---|
 | [Sujet 07](personnages/sujet-07.md) | Personnage joueur : fiche générique | Canon |
 | [Dr Élise Moreau](personnages/elise-moreau.md) | Médecin référente, enceinte | Active |
-| [Adrien Vasseur](personnages/adrien-vasseur.md) | Responsable technique et sécurité | Actif |
+| [Adrien Vasseur](personnages/adrien-vasseur.md) | Responsable scientifique et directeur de Technique | Actif |
 | [Étienne Marchal](personnages/etienne-marchal.md) | Chercheur en systèmes cognitifs distribués | Actif |
-| [Marc Delmas](personnages/marc-delmas.md) | Directeur administratif et scientifique | Actif |
+| [Marc Delmas](personnages/marc-delmas.md) | Directeur général et administratif | Actif |
 | [Sixt](personnages/sixt.md) | Entité distribuée de STATE LAB | Actif |
 | [Dr Brahim Malime](personnages/brahim-malime.md) | Médecin, praticien d'Élise | Actif |
 
-Voir aussi le [casting secondaire](personnages/README.md#casting-secondaire) : Thomas Renaud, Julien Morel, Sophie Favre, Laurent Paccard, Lucas Favre, E. Kallistratos, Camille Lefèvre, Nicolas Aubry, Newton et Anaïs Perrin.
+Voir aussi le [casting secondaire](personnages/README.md#casting-secondaire) : Thomas Renaud, Julien Morel, Sophie Favre, Laurent Paccard, Lucas Favre, Ilija Vuković, E. Kallistratos (alias), Camille Lefèvre, Nicolas Aubry, Newton et Anaïs Perrin.
 
 ### Lieux
 
@@ -41,7 +41,7 @@ Index et fiches : [artefacts/README.md](artefacts/README.md). 28 artefacts docum
 
 ### Concepts
 
-Index et fiches : [concepts/README.md](concepts/README.md). 30 concepts documentés (programmes, supports, phénomènes, organisations, événements, droit, cognition).
+Index et fiches : [concepts/README.md](concepts/README.md). 31 concepts documentés (programmes, supports, phénomènes, organisations, événements, droit, cognition).
 
 ## Conventions
 

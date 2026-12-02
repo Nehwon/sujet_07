@@ -8,7 +8,7 @@ Dossier de campagne issu d'une partie jouée avec ChatGPT du 24 au 27 novembre 2
 
 <div align="center">
 
-![Version](https://img.shields.io/badge/version-2.9.0-blue?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-3.0.0-blue?style=for-the-badge)
 ![Langue](https://img.shields.io/badge/langue-fran%C3%A7ais-6f42c1?style=for-the-badge)
 ![Genre](https://img.shields.io/badge/genre-thriller%20SF-8a2be2?style=for-the-badge)
 ![Joueur](https://img.shields.io/badge/joueur-Sujet%2007-2ea44f?style=for-the-badge)
@@ -53,6 +53,16 @@ Le protocole fonctionne avec **ChatGPT**, **Claude**, **Gemini** ou un agent loc
 | **Gemini** | Nouveau chat ou **Gem** avec les fichiers joints |
 | **Agent local** | Dossier cloné, ou lecture directe des URLs |
 
+### 🧰 Utilisation avec Git
+
+**Le clone local est obligatoire** pour toute utilisation Git : historique, branches, commits, push, hooks, travail hors ligne. Sans clone, vous pouvez lire le dépôt via un connecteur, mais vous ne pouvez pas le versionner localement.
+
+```bash
+git clone https://github.com/Nehwon/sujet_07.git
+```
+
+Certaines plateformes savent lire un dépôt GitHub sans clone local : ChatGPT via son connecteur GitHub ou Codex, Claude via l'intégration GitHub ou Claude Code. Ces fonctions dépendent de l'offre, des droits d'accès et de la configuration ; un connecteur en lecture ne remplace pas un clone pour un usage Git complet. Vérifiez la documentation de votre plateforme avant de compter sur elle.
+
 ### Le prompt de démarrage
 
 ```text
@@ -64,8 +74,10 @@ Lis d'abord ces fichiers, dans cet ordre :
 3. https://raw.githubusercontent.com/Nehwon/sujet_07/main/skill-mj/SKILL.md
 4. https://raw.githubusercontent.com/Nehwon/sujet_07/main/SPOILER/SCENARIO.md
 5. https://raw.githubusercontent.com/Nehwon/sujet_07/main/SPOILER/poids-scenario.md
-6. https://raw.githubusercontent.com/Nehwon/sujet_07/main/worldbuilding/personnages/sujet-07.md
-7. https://raw.githubusercontent.com/Nehwon/sujet_07/main/worldbuilding/personnages/README.md
+6. https://raw.githubusercontent.com/Nehwon/sujet_07/main/SPOILER/chronologie-origine.md
+7. https://raw.githubusercontent.com/Nehwon/sujet_07/main/SPOILER/chaine-preuves.md
+8. https://raw.githubusercontent.com/Nehwon/sujet_07/main/worldbuilding/personnages/sujet-07.md
+9. https://raw.githubusercontent.com/Nehwon/sujet_07/main/worldbuilding/personnages/README.md
 
 Les fichiers `SPOILER/` sont les coulisses : lis-les pour maîtriser, ne les cite jamais et ne révèle jamais leur contenu au joueur.
 
@@ -122,8 +134,10 @@ Lis d'abord ces fichiers, dans cet ordre :
 7. https://raw.githubusercontent.com/Nehwon/sujet_07/main/skill-mj/SKILL.md
 8. https://raw.githubusercontent.com/Nehwon/sujet_07/main/SPOILER/SCENARIO.md
 9. https://raw.githubusercontent.com/Nehwon/sujet_07/main/SPOILER/poids-scenario.md
-10. https://raw.githubusercontent.com/Nehwon/sujet_07/main/worldbuilding/personnages/sujet-07.md
-11. https://raw.githubusercontent.com/Nehwon/sujet_07/main/worldbuilding/personnages/README.md
+10. https://raw.githubusercontent.com/Nehwon/sujet_07/main/SPOILER/chronologie-origine.md
+11. https://raw.githubusercontent.com/Nehwon/sujet_07/main/SPOILER/chaine-preuves.md
+12. https://raw.githubusercontent.com/Nehwon/sujet_07/main/worldbuilding/personnages/sujet-07.md
+13. https://raw.githubusercontent.com/Nehwon/sujet_07/main/worldbuilding/personnages/README.md
 
 Les fichiers `SPOILER/` sont les coulisses : lis-les pour maîtriser, ne les cite jamais et ne révèle jamais leur contenu au joueur.
 
@@ -169,10 +183,12 @@ Certains modèles n'ouvrent pas les URLs, ou refusent de le faire. Dans ce cas :
    - `skill-mj/SKILL.md`
    - `SPOILER/SCENARIO.md`
    - `SPOILER/poids-scenario.md`
+   - `SPOILER/chronologie-origine.md`
+   - `SPOILER/chaine-preuves.md`
    - `worldbuilding/personnages/sujet-07.md`
 4. Collez le prompt de démarrage **sans les liens**, en disant : « Utilise les fichiers joints. »
 
-Pour une reprise, joignez plutôt `reprise/SKILL.md`, `reprise/etat-campagne.md`, `skill-mj/SKILL.md`, `SPOILER/SCENARIO.md`, `SPOILER/poids-scenario.md` et `worldbuilding/personnages/sujet-07.md`.
+Pour une reprise, joignez plutôt `reprise/SKILL.md`, `reprise/etat-campagne.md`, `skill-mj/SKILL.md`, `SPOILER/SCENARIO.md`, `SPOILER/poids-scenario.md`, `SPOILER/chronologie-origine.md`, `SPOILER/chaine-preuves.md` et `worldbuilding/personnages/sujet-07.md`.
 
 ### 🧠 Le LLM oublie un fichier ou invente
 
@@ -207,6 +223,8 @@ Pour réduire au strict nécessaire :
 3. [`skill-mj/SKILL.md`](skill-mj/SKILL.md) — narration, protocole d'ouverture et résolution des actions.
 4. [`SPOILER/SCENARIO.md`](SPOILER/SCENARIO.md) — arcs et conseils de maîtrise.
 5. [`SPOILER/poids-scenario.md`](SPOILER/poids-scenario.md) — pondérations secrètes des questions de canon.
+6. [`SPOILER/chronologie-origine.md`](SPOILER/chronologie-origine.md) — chronologie canon de l'origine.
+7. [`SPOILER/chaine-preuves.md`](SPOILER/chaine-preuves.md) — preuves et points de rupture.
 
 Le personnage joueur reste toujours le Sujet 07, décrit dans [`worldbuilding/personnages/sujet-07.md`](worldbuilding/personnages/sujet-07.md).
 
@@ -222,12 +240,13 @@ Le personnage joueur reste toujours le Sujet 07, décrit dans [`worldbuilding/pe
 
 | Fichier | Rôle |
 |---|---|
-| [`SPOILER/`](SPOILER/README.md) | ⚠️ **Coulisses réservées au MJ** : canon, scénario, poids et registre des noms. Ne pas ouvrir si vous jouez. |
+| [`SPOILER/`](SPOILER/README.md) | ⚠️ **Coulisses réservées au MJ** : scénario complet et poids. Ne pas ouvrir si vous jouez. |
 | [`SPOILER/CANON-MJ.md`](SPOILER/CANON-MJ.md) | Source courte de vérité pour le MJ : instant, rôles, institutions, questions ouvertes et règles. |
 | [`SPOILER/ne-pas-reveler.md`](SPOILER/ne-pas-reveler.md) | Faits à ne pas révéler ni canoniser, avec source et tour. |
-| [`SPOILER/registre-noms.md`](SPOILER/registre-noms.md) | Registre onomastique : noms, rôles, statuts, exceptions et règle anti-doublon. |
 | [`SPOILER/SCENARIO.md`](SPOILER/SCENARIO.md) | Scénario complet : prémisse, arcs, distribution, lieux, thèmes, mystères ouverts et conseils de maîtrise. |
 | [`SPOILER/poids-scenario.md`](SPOILER/poids-scenario.md) | Pondérations des questions de canon : candidats, déclencheurs et arcs de réponse. |
+| [`SPOILER/chronologie-origine.md`](SPOILER/chronologie-origine.md) | Chronologie canon 3.0.0 de l'origine du Sujet 07. |
+| [`SPOILER/chaine-preuves.md`](SPOILER/chaine-preuves.md) | Tableau des preuves et points de rupture de la chaîne BICS → BIRCS → IERSC → Consortium. |
 | [`LORE.md`](LORE.md) | Définitions du monde en 2058, extension proposée 2058–2068 et raccord avec Earth-2569. |
 | [`transcription-rp.md`](transcription-rp.md) | Transcription complète et nettoyée de la partie : 872 tours, du réveil du Sujet 07 à la session du 22 novembre 2058. |
 | [`instructions-mj.md`](instructions-mj.md) | Consignes verbatim données au MJ : narration, conventions, corrections, aléatoire. |
@@ -258,6 +277,18 @@ Le plus simple : ouvrir une issue sur le dépôt et y déposer votre retour, un 
 → [`Nehwon/sujet_07/issues`](https://github.com/Nehwon/sujet_07/issues)
 
 Même un retour court est utile : ce qui a bien marché, ce qui a dérapé, où le MJ a esquivé, où le rythme a cassé.
+
+---
+
+## 🤝 Contribuer
+
+Les **forks** et les **pull requests** sont bienvenus, en particulier :
+
+- les ajouts au moteur (skills, prompts, résolution des actions, reprise, gestion du canon) ;
+- les traductions et adaptations linguistiques ;
+- les correctifs de continuité et les tests de reprise.
+
+Ouvrez une PR sur [`Nehwon/sujet_07`](https://github.com/Nehwon/sujet_07), ou une issue pour discuter d'une idée avant de modifier le moteur. Les contributions doivent rester compatibles avec le canon du Sujet 07 et ne pas révéler les coulisses de `SPOILER/`.
 
 ---
 

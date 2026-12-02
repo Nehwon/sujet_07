@@ -18,6 +18,8 @@ Ce n'est pas un coffre-fort : un joueur déterminé peut ouvrir ces fichiers. C'
 | [`ne-pas-reveler.md`](ne-pas-reveler.md) | Faits à ne pas révéler ni canoniser, avec source et tour. |
 | [`SCENARIO.md`](SCENARIO.md) | Vue d'ensemble de la campagne : prémisse, monde, arcs, distribution, lieux, thèmes, mystères ouverts et conseils de maîtrise. |
 | [`poids-scenario.md`](poids-scenario.md) | Pondérations et déclencheurs pour résoudre les questions de canon laissées ouvertes. |
+| [`chronologie-origine.md`](chronologie-origine.md) | Chronologie canon 3.0.0 de l'origine du Sujet 07 : BICS, BIRCS, IERSC, transport, Consortium, société secrète. |
+| [`chaine-preuves.md`](chaine-preuves.md) | Tableau des preuves et des points de rupture de la chaîne BICS → BIRCS → IERSC → Consortium. |
 | [`registre-noms.md`](registre-noms.md) | Registre onomastique : noms complets, rôles, exceptions et règles anti-doublon. |
 
 ## Consignes pour l'IA / le MJ

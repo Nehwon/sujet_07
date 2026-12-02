@@ -29,7 +29,7 @@ Le Sujet 07 est le protagoniste de `transcription-rp.md`, mais cette transcripti
 | Parents | Inconnus ; l'« autorisation familiale » du dossier 07 est vide dans la copie disponible | t. 738 |
 | Nationalité / lieu de naissance | Inconnus | — |
 
-**Origine non fixée par ce dossier.** Le sexe, le prénom et l'origine du Sujet 07 sont des choix de partie, à établir à l'introduction ou en jeu. La transcription donne une trajectoire possible, pas un canon universel. Ne pas transformer une hypothèse ou un document de la campagne en vérité imposée. Le corps associé à BIO-HOST-07 a été développé dans le cadre de `PHASE-IV/07` (t. 226) ; le lien exact entre ce corps et la personne du Sujet 07 n'est pas documenté.
+**Ce dossier ne tranche pas l'origine.** Le sexe et le prénom sont des choix de partie, à établir à l'introduction ou en jeu. L'origine du Sujet 07 reste un **fil d'enquête** : les documents de la campagne sont des affirmations à vérifier, pas une vérité omnisciente. La transcription donne une trajectoire possible, pas un canon universel. Le corps associé à BIO-HOST-07 a été développé dans le cadre de `PHASE-IV/07` (t. 226) ; le lien exact entre ce corps et la personne du Sujet 07 n'est pas documenté.
 
 ## Apparence
 
@@ -90,7 +90,7 @@ Réf. : t. 164.
 | Apprentissage adaptatif | `true` | t. 164 |
 | Self-model | `RECONFIGURED` | t. 164 |
 | Opérateur | `E.KALLISTRATOS`, mode `EXTERNAL`, authentification `continuity-auth` | t. 164 |
-| Délai | 15 secondes après la dernière authentification de Kallistratos | t. 164 |
+| Délai | 15 secondes après la dernière authentification du compte `E.KALLISTRATOS` | t. 164 |
 | Recovery | Aucune restauration d'origine, aucun rollback, `previous_identity NOT_RETAINED` | t. 164 |
 | Paires synchronisées | Six, groupe `PROMETHEE/PHASE-IV` | t. 164 |
 
@@ -207,9 +207,9 @@ Le Sujet 07 n'est pas un surhomme. Le canon insiste sur les échecs, la fatigue 
 | Personnage | Nature du lien | État | Réf. |
 |---|---|---|---|
 | [Élise Moreau](../worldbuilding/personnages/elise-moreau.md) | Médecin référente, figure de confiance | Solide, parfois tendu par les non-dits ; elle est enceinte et le protège | t. 9-30, 586-647 |
-| [Adrien Vasseur](../worldbuilding/personnages/adrien-vasseur.md) | Directeur, autorité protectrice | Respect prudent, méfiance sur ce qu'il cache | t. 9-30 |
+| [Adrien Vasseur](../worldbuilding/personnages/adrien-vasseur.md) | Responsable scientifique et directeur de Technique, autorité protectrice | Respect prudent, méfiance sur ce qu'il cache | t. 9-30 |
 | [Étienne Marchal](../worldbuilding/personnages/etienne-marchal.md) | Allié technique, complice ironique | Bonne entente ; prudence méthodologique partagée | t. 180-374 |
-| [Marc Delmas](../worldbuilding/personnages/marc-delmas.md) | Agent de sécurité / direction | Cordial, fonctionnel ; zone d'ombre sur ce qu'il sait | t. 122, 735-739 |
+| [Marc Delmas](../worldbuilding/personnages/marc-delmas.md) | Directeur général et administratif | Cordial, fonctionnel ; zone d'ombre sur ce qu'il sait | t. 122, 735-739 |
 | [Brahim Malime](../worldbuilding/personnages/brahim-malime.md) | Médecin, d'abord adversaire puis allié | Conflit (t. 599), excuses (t. 636-638), dîner et musique (t. 751-766) | t. 588-599, 636-638, 751-766 |
 | [Thomas Renaud](../worldbuilding/personnages/thomas-renaud.md) | Professeur d'arts martiaux, randonnée | Évaluation, entraînement, relation sportive et amicale | t. 401-412, 552-568, 705-709 |
 | [Sophie Favre](../worldbuilding/personnages/sophie-favre.md) | Serveuse de la salle de restauration | Premier miroir émotionnel ; le Sujet 07 remarque sa tristesse et propose de l'aider | t. 101-104 |
@@ -296,7 +296,7 @@ Ces pistes sont **hors canon**. Elles ne doivent être introduites qu'avec l'acc
 | Période 14-18/11/2058 | Ce qui s'est passé entre la transition et le réveil | Journaux de BIO-HOST-07, logs de la chambre, témoins du site | Ne pas inventer un rapt ou une opération sans indice |
 | Nature biologique | Humain, modifié, synthétique, hybride | Comparaison génomique avec BIO-HOST-07 et avec une référence humaine | Le dossier complet est protégé ; un résultat peut être incomplet |
 | BIO-NET-03 | Ce qu'était cette entité, pourquoi elle est `LOST` | Archives CONTINUITY, journaux de Kallistratos, autres transitions | Ne pas confondre BIO-NET-03 et BIO-HOST-07 |
-| Rôle de Kallistratos | Qui il est, pourquoi il a opéré à 03:17 | Enquête sur l'authentification `continuity-auth`, le site extérieur | Kallistratos peut être un exécutant, pas le décideur |
+| Compte E. Kallistratos | Qui se cache derrière ce compte, pourquoi il a opéré à 03:17 | Enquête sur l'authentification `continuity-auth`, le site extérieur | Le compte peut être un faux drapeau ; ne pas l'assimiler trop vite à une personne |
 | Recrutement | Qui a identifié le Sujet 07, quand, avec quel consentement | Document « Origine et statut du sujet avant intégration », registre du site | Le Consortium n'est peut-être que dépositaire des archives |
 | Origine des savoir-faire | Où le Sujet 07 a appris la musique, les arts martiaux, la médecine, les langues | Comparer avec les dossiers des autres BIO-HOST, chercher un entraînement antérieur | La mémoire procédurale n'explique pas la provenance |
 | Autres sujets | Où sont BIO-HOST-01 à 12, ce que sont les six paires | Journaux de suivi longitudinal, échanges avec Sixt | Ne pas peupler la série sans nécessité |

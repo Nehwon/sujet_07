@@ -72,5 +72,9 @@ tags: [programme, bio-host, biologie, promethee]
 ## Mise à jour — 22 novembre 2058
 
 - Le transfert du 18/11/2058 est enregistré comme « retour de matériel documentaire et biologique » vers l'IERSC, avec la mention « Sujet 07 — transfert physique sous responsabilité du destinataire » (t. 783-790).
-- Le champ « éléments biologiques associés » est vide : Will en déduit que le matériel biologique, c'est lui (t. 790).
+- Le champ « éléments biologiques associés » est vide : le Sujet 07 en déduit que le matériel biologique, c'est lui (t. 790).
 - La fiche d'indexation confirme une identité civile antérieure, une naissance le 14/03/2047 et deux représentants légaux (t. 796).
+
+## Note MJ — canon 3.0.0
+
+La vérité sur l'origine de BIO-HOST-07 est fixée dans [`SPOILER/chronologie-origine.md`](../../SPOILER/chronologie-origine.md). Cette fiche publique conserve les documents et les hypothèses ; ne pas révéler le fond avant les indices.

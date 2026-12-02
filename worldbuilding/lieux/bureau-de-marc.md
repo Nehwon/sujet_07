@@ -6,7 +6,7 @@ tags: [administration, direction, entretien, consortium]
 
 # Bureau de Marc Delmas
 
-> **Le bureau du directeur, dans le bâtiment administratif.** Lieu de l'entretien contractuel et des décisions qui engagent le Sujet 07.
+> **Le bureau du directeur général, dans le bâtiment administratif.** Lieu de l'entretien contractuel et des décisions qui engagent le Sujet 07.
 
 ## Localisation
 
@@ -33,7 +33,7 @@ Calme, un peu formel. Le clavier qui s'arrête quand on entre dit assez de la ch
 
 | Personnage | Lien avec le lieu |
 |---|---|
-| [Marc Delmas](../personnages/marc-delmas.md) | Directeur, y travaille |
+| [Marc Delmas](../personnages/marc-delmas.md) | Directeur général et administratif, y travaille |
 | [Sujet 07](../personnages/sujet-07.md) | Y présente son dossier |
 | [Adrien Vasseur](../personnages/adrien-vasseur.md) | Confirme l'architecture technique |
 | [Étienne Marchal](../personnages/etienne-marchal.md) | Confirme les limites méthodologiques |

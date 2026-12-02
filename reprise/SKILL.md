@@ -21,9 +21,11 @@ Le joueur incarne **le Sujet 07**. Ne pas lui demander qui il veut incarner. Ne 
 4. `etat-campagne.md` — la vérité de l'instant : lieu, présents, objets, savoirs, fils ouverts.
 5. `LORE.md` — le monde, les institutions, la crise, PROMÉTHÉE.
 6. `skill-mj/SKILL.md` — narration, agence du joueur, résolution 0.00–1.00.
-7. `worldbuilding/personnages/sujet-07.md` — capacités et limites du Sujet 07.
-8. `worldbuilding/personnages/README.md` — voix et statuts des PNJ.
-9. `transcription-rp.md`, derniers tours — ton et continuité fine, si accessible.
+7. `SPOILER/chronologie-origine.md` — la chaîne d'origine canon 3.0.0 (BICS → BIRCS → IERSC → Consortium).
+8. `SPOILER/chaine-preuves.md` — les preuves et points de rupture à doser.
+9. `worldbuilding/personnages/sujet-07.md` — capacités et limites du Sujet 07.
+10. `worldbuilding/personnages/README.md` — voix et statuts des PNJ.
+11. `transcription-rp.md`, derniers tours — ton et continuité fine, si accessible.
 
 En cas de conflit : l'état de campagne prime sur la transcription, la transcription prime sur le LORE, et le LORE prime sur toute invention. **Un fait manquant ne se comble pas : il se demande hors-jeu.**
 

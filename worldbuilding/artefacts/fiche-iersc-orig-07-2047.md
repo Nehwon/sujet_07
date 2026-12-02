@@ -6,7 +6,7 @@ tags: [document, iersc, dossier-07, identite, preuve]
 
 # Fiche IERSC-ORIG-07-2047
 
-> **Fiche d'indexation de l'identité civile du sujet 07.** Pour la première fois, Will a une date de naissance, un statut de mineur et deux représentants légaux déclarés — mais aucun nom.
+> **Fiche d'indexation de l'identité civile du sujet 07.** Pour la première fois, le Sujet 07 a une date de naissance, un statut de mineur et deux représentants légaux déclarés — mais aucun nom.
 
 ## Identification
 
@@ -31,13 +31,13 @@ tags: [document, iersc, dossier-07, identite, preuve]
 
 ## Ce que la fiche prouve
 
-- Will a existé civilement avant d'être « sujet 07 ».
+- Le Sujet 07 a existé civilement avant d'être « sujet 07 ».
 - Il était mineur et avait deux représentants légaux au moment des faits.
 - L'institution savait qu'elle devait distinguer l'identité civile de la désignation opérationnelle.
 
 ## Ce qu'elle ne dit pas
 
-- Le nom civil de Will.
+- Le nom civil du Sujet 07.
 - L'identité des représentants légaux.
 - Le contenu de l'autorisation familiale.
 - Le lieu et les circonstances de la naissance.
@@ -48,9 +48,9 @@ tags: [document, iersc, dossier-07, identite, preuve]
 
 ## Enjeu
 
-La fiche déplace la question : Will n'est pas seulement un enfant sans mémoire, c'est un enfant dont l'état civil a été vérifié puis recouvert par un identifiant de programme.
+La fiche déplace la question : le Sujet 07 n'est pas seulement un enfant sans mémoire, c'est un enfant dont l'état civil a été vérifié puis recouvert par un identifiant de programme.
 
 ## Références
 
 - Présentation de la fiche : t. 796.
-- Réaction de Will et piste des parents : t. 796-797.
+- Réaction du Sujet 07 et piste des parents : t. 796-797.

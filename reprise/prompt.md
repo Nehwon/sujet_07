@@ -21,8 +21,10 @@ Lis d'abord ces fichiers, dans cet ordre :
 7. https://raw.githubusercontent.com/Nehwon/sujet_07/main/skill-mj/SKILL.md
 8. https://raw.githubusercontent.com/Nehwon/sujet_07/main/SPOILER/SCENARIO.md
 9. https://raw.githubusercontent.com/Nehwon/sujet_07/main/SPOILER/poids-scenario.md
-10. https://raw.githubusercontent.com/Nehwon/sujet_07/main/worldbuilding/personnages/sujet-07.md
-11. https://raw.githubusercontent.com/Nehwon/sujet_07/main/worldbuilding/personnages/README.md
+10. https://raw.githubusercontent.com/Nehwon/sujet_07/main/SPOILER/chronologie-origine.md
+11. https://raw.githubusercontent.com/Nehwon/sujet_07/main/SPOILER/chaine-preuves.md
+12. https://raw.githubusercontent.com/Nehwon/sujet_07/main/worldbuilding/personnages/sujet-07.md
+13. https://raw.githubusercontent.com/Nehwon/sujet_07/main/worldbuilding/personnages/README.md
 
 Les fichiers `SPOILER/` sont les coulisses : lis-les pour maîtriser, ne les cite jamais et ne révèle jamais leur contenu au joueur.
 
@@ -50,6 +52,8 @@ Lis d'abord :
 5. https://raw.githubusercontent.com/Nehwon/sujet_07/main/skill-mj/SKILL.md
 6. https://raw.githubusercontent.com/Nehwon/sujet_07/main/SPOILER/SCENARIO.md
 7. https://raw.githubusercontent.com/Nehwon/sujet_07/main/SPOILER/poids-scenario.md
+8. https://raw.githubusercontent.com/Nehwon/sujet_07/main/SPOILER/chronologie-origine.md
+9. https://raw.githubusercontent.com/Nehwon/sujet_07/main/SPOILER/chaine-preuves.md
 
 Si tu ne peux pas ouvrir un lien, dis-le et demande-moi de joindre le fichier.
 
@@ -60,4 +64,4 @@ Ne décide jamais de ce que le Sujet 07 pense, ressent, dit ou fait. Protocole d
 
 ## Si les liens ne sont pas lus
 
-Joindre au minimum `SPOILER/CANON-MJ.md`, `reprise/ETAT.md`, `reprise/etat-campagne.md`, `reprise/SKILL.md`, `skill-mj/SKILL.md`, `SPOILER/SCENARIO.md` et `SPOILER/poids-scenario.md`, puis coller le prompt en remplaçant la liste par : « Utilise les fichiers joints. »
+Joindre au minimum `SPOILER/CANON-MJ.md`, `reprise/ETAT.md`, `reprise/etat-campagne.md`, `reprise/SKILL.md`, `skill-mj/SKILL.md`, `SPOILER/SCENARIO.md`, `SPOILER/poids-scenario.md`, `SPOILER/chronologie-origine.md` et `SPOILER/chaine-preuves.md`, puis coller le prompt en remplaçant la liste par : « Utilise les fichiers joints. »

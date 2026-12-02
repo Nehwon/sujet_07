@@ -21,8 +21,8 @@ tags: [organisation, consortium, institution]
 - L'établissement est rattaché à un consortium de recherche international (t. 77).
 - Il emploie quelques centaines de chercheurs, techniciens et personnels médicaux (t. 77, 122).
 - Le consortium dispose de segments distants, d'un annuaire photographique, d'une administration des systèmes et d'une équipe de recherche biologique (t. 77, 166, 194).
-- Il entretient des liens avec d'autres institutions scientifiques, notamment l'[Institut européen de bio-ingénierie](institut-europeen-bioingenierie.md) (t. 54).
-- Le directeur de l'établissement, [Adrien Vasseur](../personnages/adrien-vasseur.md), y exerce une autorité hiérarchique et scientifique (t. 21).
+- Il entretient des liens scientifiques avec d'autres institutions, notamment l'[Institut européen de bio-ingénierie](institut-europeen-bioingenierie.md) ; aucun lien contractuel n'est établi par les documents accessibles (t. 54).
+- La direction générale et administrative est assurée par [Marc Delmas](../personnages/marc-delmas.md) ; [Adrien Vasseur](../personnages/adrien-vasseur.md) est responsable scientifique et directeur de Technique (canon actuel).
 - Le consortium est directement concerné par la [Crise des infrastructures](crise-infrastructures.md) et par les restrictions d'accès aux données (t. 132, 325).
 
 ## Ce qui est supposé
@@ -33,7 +33,7 @@ tags: [organisation, consortium, institution]
 
 ## Implications
 
-- Les décisions d'Adrien ne sont pas seulement locales : elles engagent une institution plus large.
+- Les décisions de Marc et d'Adrien ne sont pas seulement locales : elles engagent une institution plus large.
 - Protéger le Sujet 07 revient à protéger une preuve contre son propre employeur.
 - La loyauté des personnages est prise en tension entre le consortium et le Sujet 07.
 
@@ -41,11 +41,11 @@ tags: [organisation, consortium, institution]
 
 | Personnage / groupe | Lien |
 |---|---|
-| [Adrien Vasseur](../personnages/adrien-vasseur.md) | Directeur de l'établissement |
+| [Adrien Vasseur](../personnages/adrien-vasseur.md) | Responsable scientifique et directeur de Technique |
 | [Élise Moreau](../personnages/elise-moreau.md) | Médecin du consortium |
 | [Étienne Marchal](../personnages/etienne-marchal.md) | Administration des systèmes |
-| [Marc Delmas](../personnages/marc-delmas.md) | Sécurité |
-| [Institut européen de bio-ingénierie](institut-europeen-bioingenierie.md) | Partenaire scientifique |
+| [Marc Delmas](../personnages/marc-delmas.md) | Directeur général et administratif |
+| [Institut européen de bio-ingénierie](institut-europeen-bioingenierie.md) | Institution liée — relation scientifique, non contractuelle |
 
 ## Questions ouvertes
 

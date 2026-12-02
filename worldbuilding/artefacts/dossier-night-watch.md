@@ -15,7 +15,7 @@ tags: [document, night-watch, contrat, consortium, will]
 | Type | Document relié, cinq parties |
 | Titre | « Proposition de modernisation des systèmes informatiques et projet NIGHT WATCH - Note de présentation » |
 | Production | Imprimante multifonction du Consortium, sur demande mentale du Sujet 07 (t. 569) |
-| Destinataire | Marc Delmas, directeur administratif et scientifique |
+| Destinataire | Marc Delmas, directeur général et administratif |
 
 ## Contenu
 

@@ -39,7 +39,7 @@ Technique, tendue, silencieuse malgré le bruit. La chaleur et les voyants donne
 |---|---|
 | [Étienne Marchal](../personnages/etienne-marchal.md) | Enquête sur l'appliance, forensics, copies isolées |
 | [Adrien Vasseur](../personnages/adrien-vasseur.md) | Supervise l'opération, autorise les accès |
-| [Marc Delmas](../personnages/marc-delmas.md) | Sécurité, contrôle des accès |
+| [Marc Delmas](../personnages/marc-delmas.md) | Direction générale, contrôle des accès |
 | [Sujet 07](../personnages/sujet-07.md) | Observe, perçoit la machine, propose des hypothèses |
 
 ## Objets notables

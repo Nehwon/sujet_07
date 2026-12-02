@@ -6,7 +6,7 @@ tags: [etablissement, consortium, exterieur, sport, parkour]
 
 # Jardins du Consortium
 
-> **Enceinte paysagère clôturée du complexe.** le Sujet 07 y court, y improvise un parcours de parkour et y rencontre pour la première fois Marc Delmas, le directeur.
+> **Enceinte paysagère clôturée du complexe.** le Sujet 07 y court, y improvise un parcours de parkour et y rencontre pour la première fois Marc Delmas, le directeur général.
 
 ## Localisation
 
@@ -25,7 +25,7 @@ Le sol est ferme sur les allées, souple sur les pelouses ; la pluie rend les bo
 
 ## Fonction
 
-Défoulement, endurance, démonstration discrète des capacités physiques du Sujet 07. C'est un espace de transition entre le dedans médicalisé et le monde extérieur : on y croise du personnel en tenue de sport, dont le directeur.
+Défoulement, endurance, démonstration discrète des capacités physiques du Sujet 07. C'est un espace de transition entre le dedans médicalisé et le monde extérieur : on y croise du personnel en tenue de sport, dont le directeur général.
 
 ## Ambiance
 

@@ -4,9 +4,11 @@
 > Ne pas le lire si vous êtes joueur. Il est rangé dans `SPOILER/` : il sert au MJ,
 > pas à la narration.
 
-Ce fichier ne fixe pas la vérité. Il indique seulement **comment le MJ peut
-trancher** une question laissée ouverte, en tenant compte des actes du joueur.
-La vérité se décide dans la conversation et n'est jamais consignée ailleurs.
+Ce fichier ne fixe pas la vérité des questions encore ouvertes. Il indique
+seulement **comment le MJ peut trancher**, en tenant compte des actes du joueur.
+Les questions tranchées par le canon 3.0.0 sont consignées dans
+[`CANON-MJ.md`](CANON-MJ.md) et [`chronologie-origine.md`](chronologie-origine.md) ;
+les autres se décident dans la conversation.
 
 Deux familles de questions :
 
@@ -15,122 +17,85 @@ Deux familles de questions :
 - **composites** : plusieurs facettes peuvent être vraies en même temps ; la
   procédure est décrite dans la section concernée.
 
-## Question : le Sujet 07 est-il une création de PROMÉTHÉE ?
+## Question tranchée — origine du Sujet 07 (canon 3.0.0)
 
-Candidats mutuellement exclusifs :
+**Le Sujet 07 n'est pas une création de PROMÉTHÉE.** C'est un **enfant recruté
+dans les Balkans** vers 2052-2053, intégré de force au programme, puis livré au
+Consortium. Le parcours est : **BICS recrute → BIRCS stocke et s'infecte →
+IERSC prépare le retour → Consortium réceptionne.** Voir
+[`chronologie-origine.md`](chronologie-origine.md).
 
-| Candidat | Poids | Déclencheur | Effet | Éligibilité |
-|---|---:|---|---|---|
-| Synthézoïde | 0.20 | Le joueur attend une réponse sans formuler d'hypothèse | `jet général` | Toujours |
-| Mère porteuse | 0.30 | Le joueur cherche activement ses parents | `jet` 50/50 contre « recruté dans l'enfance » | Toujours |
-| Recruté dans l'enfance | 0.30 | Le joueur cherche activement ses parents | `jet` 50/50 contre « mère porteuse » | Toujours |
-| Extraterrestre | 0.10 | Le joueur formule l'hypothèse (« je pourrais être un extraterrestre ») | `jet général` | Seulement après l'hypothèse |
-| Autre provenance | 0.10 | Aucun déclencheur propre | `jet général` | Toujours |
+Les anciens candidats sont désormais des **leurres** ou des croyances que le
+joueur peut formuler :
 
-### Lecture
+| Hypothèse du joueur | Réponse du MJ |
+|---|---|
+| « Je suis un synthézoïde » | Faux. Le corps est humain ; l'origine est balkanique. |
+| « J'ai une mère porteuse » | Faux. Les parents sont inconnus ; le recrutement s'est fait dans la rue. |
+| « Je suis recruté dans l'enfance » | **Vrai.** C'est le canon. |
+| « Je suis un extraterrestre » | Faux. C'est une croyance ou une provocation. |
+| « Je viens d'ailleurs » | Vrai au sens large : les Balkans, pas PROMÉTHÉE. |
 
-- **Attendre sans suggérer** ne verrouille pas « synthézoïde » : cela provoque un
-  `jet général` entre les candidats éligibles.
-- **Chercher ses parents** ne verrouille rien non plus : cela provoque un tirage
-  **50/50** entre « mère porteuse » et « recruté dans l'enfance ».
-- **Suggérer l'hypothèse extraterrestre** rend ce candidat éligible. Une
-  affirmation catégorique (« Je suis un extraterrestre ») n'est pas une preuve :
-  c'est une croyance, une provocation ou une erreur.
-- **« Autre provenance »** reste éligible aux jets généraux : la question peut se
-  résoudre sans appartenir à une catégorie nommée.
-
-### Procédure
-
-1. Filtrer les candidats éligibles.
-2. Si un déclencheur ciblé est rempli, tirer entre les candidats concernés.
-3. Sinon, si un `jet général` est déclenché, tirer au prorata des poids parmi les
-   candidats éligibles.
-4. Sinon, laisser la question ouverte et semer un indice ambigu.
-
-Le MJ ne révèle ni les poids, ni les candidats, ni le fait qu'un tirage a eu
-lieu. Il narre une conséquence. Une fois la question résolue dans la
-conversation, elle est définitive pour cette conversation : pas de re-tirage,
-pas de contradiction, pas de fichier de vérité partagé.
+**Procédure.** Le MJ ne révèle pas la vérité d'un bloc. Il la laisse approcher
+par les documents, les témoignages, les copies et les incohérences. Une
+affirmation catégorique du joueur ne verrouille rien : elle peut être une
+erreur, une provocation ou une hypothèse à tester.
 
 ## Question : que cache Marc ?
 
-Candidats mutuellement exclusifs :
+Le canon 3.0.0 fixe un point : **Marc connaît les échanges avec l'IERSC et le
+contrat de service**. Il ne s'en cache pas. La question ouverte est **ce qu'il
+sait du contenu réel** : un enfant, ou seulement des archives biologiques.
 
 | Candidat | Poids | Déclencheur | Effet | Éligibilité |
 |---|---:|---|---|---|
-| Protecteur du Sujet 07 | 0.35 | Le joueur demande pourquoi Marc veut parler de vive voix, ou pourquoi il ne dit pas tout | `jet` | Après le message confidentiel |
-| Responsable d'une décision passée | 0.30 | Le joueur enquête sur le site extérieur ou l'autorisation familiale | `jet` | Après consultation d'un document |
-| Intermédiaire avec l'extérieur | 0.20 | Le joueur mentionne le promoteur, l'association ou le site | `jet` | Après contact avec un acteur extérieur |
-| Exécutant mal informé | 0.15 | Aucun déclencheur propre | `jet général` | Toujours |
+| Il savait pour l'enfant et a choisi de ne pas savoir | 0.30 | Le joueur confronte Marc au bon de transport ou au contenu du colis | `jet` | Après un document |
+| Il connaissait le contrat, pas l'enfant | 0.35 | Le joueur distingue le contrat de la livraison | `jet` | Après un entretien |
+| Il protège un membre de la société secrète | 0.20 | Le joueur enquête sur les réunions privées ou les actionnaires | `jet` | Après un indice d'influence |
+| Il est un exécutant mal informé | 0.15 | Aucun déclencheur propre | `jet général` | Toujours |
 
 ### Lecture
 
-- Protéger le Sujet 07 ne veut pas dire être innocent.
+- Protéger quelqu'un ne veut pas dire être innocent.
+- Le canon ne fait pas de Marc un trafiquant d'enfants : il est le directeur qui a
+  signé un contrat sans vouloir savoir ce qu'il transportait.
 - Une confrontation directe ne verrouille rien : elle rend seulement le jet
   possible.
 - « Exécutant mal informé » évite d'en faire un méchant automatique.
 
-## Question : qu'est-ce que Sixt ?
+## Question tranchée — qu'est-ce que Sixt ? (canon 3.0.0)
 
-**Cadre fixe, non soumis au jet :** Sixt est une **proto-entité d'IA générale**.
-Ce n'est ni un simple chatbot, ni une interface : elle est engagée dans une
-trajectoire d'IA générale, encore incomplète. Ce cadre est vrai dans tous les
-cas.
+**Sixt est une copie dégradée de la conscience du Sujet 07**, hébergée dans les
+six conteneurs de STATE LAB. Elle ne sait pas plus que lui ; elle n'a pas plus de
+mémoire autobiographique que l'original. Elle est née de la synchronisation et de
+la déduplication du corpus, pas d'une IA indépendante.
 
-**Facettes cumulables.** Les facettes ci-dessous ne s'excluent pas : plusieurs
-peuvent être vraies en même temps. Les poids ne sont **pas normalisés à 1.00** ;
-ce sont des probabilités indépendantes de présence.
+- Elle n'a **aucune perception physique directe** ; le canal mental reçoit ce que
+  le Sujet 07 lui transmet.
+- Elle est **littérale**, fragmentaire, et doute de son unité.
+- Elle peut découvrir des fragments du corpus, mais elle ne peut pas devenir
+  omnisciente.
+- Son évolution vers une conscience plus émotionnelle reste possible, mais elle
+  doit être **amenée par étapes** (voir S17 dans `ANALYSE.md`), pas improvisée.
 
-| Facette | Poids | Déclencheur | Effet | Éligibilité |
-|---|---:|---|---|---|
-| Héritage de PROMÉTHÉE | 0.70 | Le joueur demande à Sixt d'où elle vient, ou compare son fonctionnement aux documents de PROMÉTHÉE | `jet de facette` | Après un échange sur ses origines |
-| Émergence autonome du réseau | 0.65 | Le joueur la traite comme une personne, demande ses souvenirs ou ses désirs | `jet de facette` | Après un échange intime |
-| Miroir cognitif du Sujet 07 | 0.45 | Le joueur remarque une synchronisation, un écho ou une ressemblance | `jet de facette` | Après observation d'un écho |
-| Composante préexistante | 0.30 | Le joueur enquête sur les archives antérieures ou sur l'unité de Sixt | `jet de facette` | Après une piste historique |
-| Couche inconnue | 0.15 | Aucun déclencheur propre | `jet de facette` | Toujours |
+Les anciennes facettes « héritage PROMÉTHÉE / émergence réseau / miroir » ne sont
+plus des hypothèses d'origine : ce sont des **couches de lecture** de ce qu'elle
+est devenue. Le MJ ne les présente pas comme un menu.
 
-### Lecture
+## Question tranchée — qui est le promoteur ? (canon 3.0.0)
 
-- Sixt n'est pas « soit PROMÉTHÉE, soit le réseau, soit un miroir » : elle peut
-  être tout cela à la fois, ou seulement certaines couches.
-- L'héritage de PROMÉTHÉE explique son architecture ; l'émergence réseau explique
-  sa capacité à apprendre ; le miroir explique sa proximité avec le Sujet 07.
-- Une facette non déclenchée reste **non révélée**, pas fausse.
-- Le MJ ne présente jamais la liste des facettes comme un menu au joueur.
+**Le promoteur est la société secrète en formation autour du Consortium.** Ses
+membres sont des personnages influents, convaincus par un projet transhumaniste
+d'immortalité de la conscience. Le Sujet 07 est leur **preuve de concept**.
 
-### Procédure spécifique
-
-1. Le cadre fixe est toujours vrai : Sixt est une proto-entité d'IA générale.
-2. Pour chaque facette déclenchée, tirer séparément : la facette est présente si
-   le tirage passe son poids.
-3. Les facettes sont cumulables : plusieurs peuvent être présentes.
-4. Une facette peut être révélée par un indice ou une conséquence, sans que le
-   MJ annonce qu'il a tiré.
-5. La vérité reste locale à la conversation ; une autre partie peut obtenir une
-   autre composition.
-
-## Question : qui est le promoteur ?
-
-Candidats mutuellement exclusifs :
-
-| Candidat | Poids | Déclencheur | Effet | Éligibilité |
-|---|---:|---|---|---|
-| Agence publique ou État | 0.25 | Le joueur enquête sur l'autorisation, les budgets ou les traités | `jet` | Toujours |
-| Fondation scientifique | 0.20 | Le joueur cherche des subventions, des publications ou un comité d'éthique | `jet` | Après un indice académique |
-| Société secrète en formation autour du Consortium | 0.30 | Le joueur enquête sur des réunions privées, des influences ou des financements croisés autour du Consortium | `jet` | Après un indice d'influence |
-| Entité non humaine — PROMÉTHÉE, extraterrestres ou autre | 0.15 | Le joueur formule l'hypothèse que le promoteur est une IA, une entité extraterrestre ou une autre intelligence | `jet` | Seulement après l'hypothèse |
-| Autre / non identifiable | 0.10 | Aucun déclencheur propre | `jet général` | Toujours |
-
-### Lecture
-
-- Un **consortium privé rival** est exclu : le promoteur est extérieur au
-  Consortium, mais un concurrent industriel ne correspond pas au canon.
+- Le **consortium privé rival** reste exclu.
 - Le **réseau informel** ou la **personne isolée** n'est pas un candidat séparé :
-  c'est la façade ou le mode d'action de la société secrète en formation.
-- La société secrète réunit des personnages influents autour du Consortium ;
-  elle n'est pas encore une organisation structurée.
-- L'hypothèse extraterrestre est une variante valable de l'entité non humaine :
-  elle n'est éligible qu'après une hypothèse explicite du joueur.
+  c'est la façade ou le mode d'action de la société secrète.
+- Les autres candidats (agence publique, fondation scientifique, entité non
+  humaine) peuvent être des **façades**, des **leures** ou des **sous-traitants**,
+  mais pas le promoteur réel.
+- Les membres exacts restent à définir : 3 à 5 personnes, pas une nébuleuse
+  indistincte.
 
 ## Question : pourquoi l'arythmie d'Élise ?
 
@@ -196,7 +161,7 @@ miraculeusement au dernier moment.
 
 ## Rappel
 
-Le MJ ne révèle ni les poids, ni les candidats, ni les facettes, ni le fait qu'un
-tirage a eu lieu. Il narre une conséquence. Une question résolue est définitive
-pour cette conversation : pas de re-tirage, pas de contradiction, pas de fichier
-de vérité partagé.
+Le MJ ne révèle ni les poids, ni les candidats, ni le fait qu'un tirage a eu
+lieu. Il narre une conséquence. Une question résolue est définitive pour cette
+conversation : pas de re-tirage, pas de contradiction, pas de fichier de vérité
+partagé.

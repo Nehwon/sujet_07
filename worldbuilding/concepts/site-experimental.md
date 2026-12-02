@@ -32,6 +32,11 @@ tags: [promethee, site, infrastructure, mystere, exterieur]
 
 Le site extérieur déplace l'enquête hors du Consortium : il oblige le groupe à chercher une **voie indépendante**, sans accès intrusif aux systèmes externes.
 
+## Notes de canon
+
+- L'**IEB** n'est pas ce site : sa publication est une analyse de terrain et d'expériences cellulaires, sans lien d'expérimentation PROMÉTHÉE établi. Elle n'est pas un candidat valable pour l'expérimentation externe.
+- L'**IERSC** est une structure privée internationale, distincte de l'IEB ; son rôle exact dans le site expérimental reste à établir.
+
 ## Références
 
 - Découverte : t. 735-739.

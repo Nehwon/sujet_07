@@ -30,6 +30,14 @@ tags: [protocole, continuite, transfert, promethee]
 - La mémoire autobiographique n'est pas requise pour la continuité ; la mémoire sémantique et procédurale reste disponible ; les nouvelles mémoires épisodiques sont encodées normalement après le bootstrap (t. 162).
 - La transition `CONTINUITY/07` applique ce protocole de BIO-NET-03 vers BIO-HOST-07 (t. 164).
 
+## Mise à jour — canon 3.0.0
+
+- La transition du 14/11/2058 est un **reset général** : la mémoire autobiographique est effacée, pas seulement mise de côté.
+- Elle est suivie d'une **implantation massive** d'un corpus filtré et consolidé : connaissances, savoir-faire, langues, fragments de vies.
+- Le **catalogue** du corpus est verrouillé : le sujet peut parler plusieurs langues sans savoir tout faire, ni retrouver une connaissance à volonté.
+- Les **copies** sont produites par synchronisation et incrémentation ; elles sont dédupliquées et dorment tant que l'hôte envoie des synchronisations.
+- Le compte `E.KALLISTRATOS` qui apparaît dans les logs est un **faux drapeau** : il utilise le nom de plume du journaliste Ilija Vuković. Le véritable opérateur reste inconnu. Voir [`e-kallistratos.md`](e-kallistratos.md).
+
 ## Ce qui est supposé
 
 - L'absence de mémoire autobiographique chez le Sujet 07 n'est donc pas un accident : elle est **prévue par le protocole** (t. 162–164).
@@ -47,7 +55,7 @@ tags: [protocole, continuite, transfert, promethee]
 | Personnage / groupe | Lien |
 |---|---|
 | [Sujet 07](../personnages/sujet-07.md) | Instance transférée par CONTINUITY/07 |
-| [E. Kallistratos](e-kallistratos.md) | Opérateur de la transition |
+| [E. Kallistratos](e-kallistratos.md) | Alias d'opérateur ; faux drapeau utilisé pour la transition |
 | [Étienne Marchal](../personnages/etienne-marchal.md) | A déchiffré et analysé le payload |
 | [PROMÉTHÉE](promethee.md) | Programme porteur du protocole |
 | [Substrat biologique](substrat-biologique.md) | Support d'accueil des continuités |
@@ -62,4 +70,5 @@ tags: [protocole, continuite, transfert, promethee]
 
 - Ne pas confondre le protocole CONTINUITY avec l'événement [Transition CONTINUITY/07](transition-continuity-07.md).
 - Le paquet est aussi appelé `PROMETHEE_CONTINUITY` dans le manifeste.
+- Le nom de plume `E. Kallistratos` appartient à [Ilija Vuković](../personnages/ilija-vukovic.md), journaliste et témoin infiltré ; il n'a pas opéré la transition.
 - Références : t. 161–164, 257.

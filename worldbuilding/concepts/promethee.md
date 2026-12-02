@@ -45,7 +45,7 @@ tags: [programme, promethee, bio-numerique, continuite]
 | Personnage / groupe | Lien |
 |---|---|
 | [Sujet 07](../personnages/sujet-07.md) | Sujet 07, produit ou participant du programme |
-| [Adrien Vasseur](../personnages/adrien-vasseur.md) | Directeur de l'établissement, donne les accès au corpus |
+| [Adrien Vasseur](../personnages/adrien-vasseur.md) | Responsable scientifique et directeur de Technique, donne les accès au corpus |
 | [Étienne Marchal](../personnages/etienne-marchal.md) | Analyse les dépôts, le code et les traces réseau |
 | [Élise Moreau](../personnages/elise-moreau.md) | Suit la dimension biologique et médicale |
 | [E. Kallistratos](e-kallistratos.md) | Opérateur autorisé des transitions |
@@ -81,6 +81,6 @@ Trois documents retrouvés par Sixt dans le corpus, avec références et emprein
 
 ## Mise à jour — 22 novembre 2058
 
-- Le porteur administratif du projet est l'**IERSC**, Institut européen de recherche sur les systèmes cognitifs, via une convention de **2047** ; le Consortium n'est que **partenaire d'accueil clinique et de suivi expérimental** (t. 784-786).
+- Le porteur administratif du projet est l'**IERSC**, structure privée internationale, via une convention de **2047** ; le Consortium n'est que **partenaire d'accueil clinique et de suivi expérimental** (t. 784-786).
 - Une **autorisation de recherche délivrée à une entité extérieure** apparaît dans la nomenclature, distincte des autorisations habituelles du Consortium.
-- L'identité juridique actuelle de l'IERSC est incertaine : Catherine Delmas et Will évoquent un changement de statut, voire une façade (t. 814).
+- La structure de contrôle actuelle du groupe IERSC et le rôle de ses filiales restent incertains : Catherine Delmas et le Sujet 07 évoquent un changement de statut, voire une façade (t. 814).

@@ -45,7 +45,7 @@ tags: [document, registre, transfert, iersc, preuve, adrien]
 
 ## Hypothèses
 
-- **Will** : le « matériel biologique », c'est lui ; l'IERSC cherche à faire porter la responsabilité au Consortium et à Adrien.
+- **le Sujet 07** : le « matériel biologique », c'est lui ; l'IERSC cherche à faire porter la responsabilité au Consortium et à Adrien.
 - **Adrien** : il n'a jamais signé ; il veut voir l'original et faire expertiser l'écriture.
 - **Catherine** : un document conservé ne prouve pas à lui seul qui l'a écrit.
 

@@ -27,7 +27,7 @@ Cheveux gris attachés, lunettes fines, tailleur sobre. Elle porte un bracelet d
 
 - **Rigoureuse** : elle distingue ce qui est enregistré, ce qui est conservé et ce qui est prouvé.
 - **Prudente** : elle refuse de conclure à la responsabilité d'une institution sur la seule présence d'un document.
-- **Conciliante** : elle coopère avec Will et Adrien, sans se substituer à la direction.
+- **Conciliante** : elle coopère avec le Sujet 07 et Adrien, sans se substituer à la direction.
 - **Attentive aux formes** : elle rappelle que la valeur d'une pièce dépend de sa chaîne de conservation.
 
 ## Savoir
@@ -49,7 +49,7 @@ Cheveux gris attachés, lunettes fines, tailleur sobre. Elle porte un bracelet d
 |---|---|
 | [Marc Delmas](marc-delmas.md) | Direction ; elle travaille sous son autorité |
 | [Adrien Vasseur](adrien-vasseur.md) | Confronte la signature qui porte son nom |
-| [Will (Sujet 07)](sujet-07.md) | Le traite comme un sujet de dossier, puis comme une personne |
+| [Sujet 07](sujet-07.md) | Le traite comme un sujet de dossier, puis comme une personne |
 
 ## Rôle dans l'histoire
 
@@ -57,7 +57,7 @@ Catherine est la gardienne des traces : elle ouvre l'accès aux documents sans e
 
 ## Secrets et fils ouverts
 
-- Ce que la convention de 2047 ne dit pas : qui a recruté Will, et comment.
+- Ce que la convention de 2047 ne dit pas : qui a recruté le Sujet 07, et comment.
 - Sa véritable relation avec Marc Delmas.
 - Ce qu'elle sait de la docteure Delmas de 2047.
 - Les pièces qu'elle n'a pas encore sorties des archives.
@@ -77,4 +77,4 @@ Catherine est la gardienne des traces : elle ouvre l'accès aux documents sans e
 
 - Son prénom est gravé à l'intérieur de son bracelet ; les initiales CD figurent sur sa mallette (t. 814).
 - Elle n'est pas la « docteure Delmas » de 2047 : elle parle d'une homonyme.
-- Elle apparaît ensuite au thé de 17 h, invitée par Will avec Marc.
+- Elle apparaît ensuite au thé de 17 h, invitée par le Sujet 07 avec Marc.

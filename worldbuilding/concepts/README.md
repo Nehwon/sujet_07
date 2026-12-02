@@ -1,6 +1,6 @@
 # Concepts
 
-Index des programmes, théories, organisations et événements. Les 17 fiches sont créées. Modèle : [`../_templates/concept.md`](../_templates/concept.md).
+Index des programmes, théories, organisations et événements. Les 31 fiches sont créées. Modèle : [`../_templates/concept.md`](../_templates/concept.md).
 
 ## Programmes et projets
 
@@ -32,9 +32,9 @@ Index des programmes, théories, organisations et événements. Les 17 fiches so
 | Concept | Nature | Statut | Fiche |
 |---|---|---|---|
 | Consortium | Organisation de recherche | Confirmé | [consortium.md](consortium.md) |
-| Institut européen de bio-ingénierie | Rattachement institutionnel | Confirmé | [institut-europeen-bioingenierie.md](institut-europeen-bioingenierie.md) |
+| Institut européen de bio-ingénierie | Institution scientifique publique transfrontalière ; publication de terrain et d'expériences cellulaires | Confirmé | [institut-europeen-bioingenierie.md](institut-europeen-bioingenierie.md) |
 | Association hébergeuse | Infrastructure de calcul contactée par le Sujet 07 | En attente | [association-hebergeuse.md](association-hebergeuse.md) |
-| E. Kallistratos | Identité d'opérateur | Non identifiée | [e-kallistratos.md](e-kallistratos.md) |
+| E. Kallistratos | Nom de plume d'Ilija Vuković ; alias d'opérateur et faux drapeau | Alias documenté | [e-kallistratos.md](e-kallistratos.md) |
 
 ## Événements
 
@@ -67,7 +67,13 @@ Index des programmes, théories, organisations et événements. Les 17 fiches so
 
 | Concept | Nature | Statut | Fiche |
 |---|---|---|---|
-| IERSC | Institut européen de recherche sur les systèmes cognitifs, porteur du projet | Confirmé | [iersc.md](iersc.md) |
+| IERSC | Structure privée internationale, porteur du projet ; filiales BIRCS/USIRCS et régionales ; entité distincte de l'IEB | Confirmé | [iersc.md](iersc.md) |
 | Statut de jeune résident | Cadre proposé par Marc Delmas | Proposé | [statut-jeune-resident.md](statut-jeune-resident.md) |
-| Canal mental Will ↔ Sixt | Lien perceptif discret et enregistrement | Confirmé | [canal-mental.md](canal-mental.md) |
+| Canal mental Sujet 07 ↔ Sixt | Lien de synchronisation discret et enregistrement | Confirmé | [canal-mental.md](canal-mental.md) |
 | Jazz band et activités musicales | Projet collectif validé dans son principe | En cours | [jazz-band.md](jazz-band.md) |
+
+## Filiale balkanique
+
+| Concept | Nature | Statut | Fiche |
+|---|---|---|---|
+| BICS — Balkan Institute for Cognitive Systems | Filiale fictive de l'IERSC ; indice PIF | Confirmé | [bics.md](bics.md) |

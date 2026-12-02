@@ -410,7 +410,8 @@ Le monde n'est pas un décor de ruines. C'est un monde sous tension, avec des in
 | Acteur | Nature | Ce qu'on sait |
 |---|---|---|
 | **Consortium** | Organisation de recherche internationale normale en 2058 | Quelques centaines de chercheurs, techniciens et personnel médical ; segments distants ; administration des systèmes ; partenariats télécoms et universitaires (t. 77, 122, 194, 326). Ses laboratoires essaimeront après 2068 en sociétés de bio-tech, nano-ingénierie, automatisation et énergie. Le noyau de dirigeants qui subsiste alors devient le **Consortium des continuités**. |
-| **Institut européen de bio-ingénierie** | Institution scientifique | Auteur de la publication du 6 novembre 2058 sur la convergence des systèmes bio-numériques autonomes (t. 54). |
+| **Institut européen de bio-ingénierie** | Institution scientifique publique transfrontalière | Auteur de la publication du 6 novembre 2058 sur la convergence des systèmes bio-numériques autonomes ; analyse de terrain et d'expériences cellulaires, sans lien d'expérimentation PROMÉTHÉE établi (t. 54). |
+| **IERSC** | Structure privée internationale | Porteur administratif du projet en 2047 ; groupe privé avec filiales BIRCS (R.-U.), USIRCS (États-Unis) et filiales régionales (Moyen-Orient, Afrique, Asie) ; intérêts occultes (publications, opérations boursières). |
 | **Centre européen des organismes synthétiques** | Site de recherche | Utilise la plateforme PROMÉTHÉE (t. 80). |
 | **Laboratoire nord-américain de neuro-ingénierie** | Site de recherche | Utilise la même plateforme (t. 80). |
 | **Centre asiatique de bio-informatique distribuée** | Site de recherche | Utilise la même plateforme (t. 80). |
@@ -453,6 +454,22 @@ Le monde n'est pas un décor de ruines. C'est un monde sous tension, avec des in
 
 ---
 
+## 8 bis. Origine canon 3.0.0 du Sujet 07
+
+> **Canon secret.** Détail complet dans [`SPOILER/chronologie-origine.md`](SPOILER/chronologie-origine.md) et [`SPOILER/chaine-preuves.md`](SPOILER/chaine-preuves.md).
+
+- **Recrutement, pas création.** Le Sujet 07 est un enfant recruté dans les Balkans par **BICS** (Balkan Institute for Cognitive Systems), filiale de l'IERSC, puis sélectionné pour PROMÉTHÉE / BIO-HOST.
+- **Parcours de flipper.** BICS le recrute ; **BIRCS** le reçoit illégalement, le stocke pour documenter avec plus de puissance de calcul, et s'infecte par la duplication de sa conscience ; BIRCS le transfère à l'**IERSC** en France, qui le fournit au **Consortium**. Le Consortium doit l'intégrer à ses résidents pendant que l'IERSC gagne du temps administratif.
+- **Transport.** Le colis est déclaré comme « prélèvements biologiques ». **Adrien Vasseur** signe le bon de transport sans vérifier le contenu. L'**archiviste du centre de cryogénie**, transfuge de l'IERSC, prépare le dossier ; un **employé acheté par l'IERSC** ouvre le colis et dépose l'enfant au centre médical. Les deux hommes sont retrouvables.
+- **Responsabilités.** **Marc Delmas** connaît les échanges avec l'IERSC et le contrat de service, sans s'en cacher ; il ne sait pas forcément que le colis contient un enfant. **Élise Moreau** est hors du coup. **Adrien** ne pouvait pas savoir que le colis contenait un enfant.
+- **Société secrète en formation.** Des personnages influents autour du Consortium poursuivent un projet transhumaniste d'immortalité de la conscience. Le Sujet 07 est leur **preuve de concept**.
+- **E. Kallistratos.** Le nom est le nom de plume d'**Ilija Vuković**, journaliste et enquêteur bosnien infiltré pour savoir ce que deviennent les enfants « empruntés ». Le compte `E.KALLISTRATOS` est un **faux drapeau** ; le vrai opérateur reste inconnu.
+- **Reset et corpus.** Reset **général** le 14/11/2058, puis implantation massive excluant un pan de contrôle du corpus. Le corpus est un **agrégat filtré et consolidé** de connaissances, savoir-faire et morceaux de vies. Le Sujet 07 ne peut pas distinguer les copies des prélèvements.
+- **Sixt.** **Copie dégradée** de la conscience du Sujet 07, synchronisée par le canal mental ; elle ne sait pas plus que lui. Les copies dorment tant que l'hôte envoie des synchronisations ; elles sont dédupliquées. Tuer le Sujet 07 active une copie et provoque des dégâts en cascade. La question morale — meurtre, génocide, purge — reste ouverte ; le canon penche vers **meurtre**.
+- **Preuve vivante.** Le Sujet 07 est la preuve vivante du programme et de la chaîne BICS → BIRCS → IERSC → Consortium.
+
+---
+
 ## 9. Qui sait quoi
 
 | Niveau | Ce qui est connu |
@@ -460,18 +477,19 @@ Le monde n'est pas un décor de ruines. C'est un monde sous tension, avec des in
 | **Grand public** | Incidents réseau, perturbations de services, alertes sanitaires fragmentaires, évacuations ponctuelles, restrictions. Pas de lien général. |
 | **Consortium** | Anomalies des infrastructures, incidents neurologiques, retrait de documents, existence de PROMÉTHÉE. |
 | **Équipe du Sujet 07** | BIO-HOST-07, transition CONTINUITY/07, états persistants, messages cachés, NIGHT WATCH, percolateur ; depuis le 21/11 : spécification PROMÉTHÉE v4.7, protocole de consolidation, dossier 07, site expérimental extérieur, document manquant. |
-| **le Sujet 07** | Sa propre nature de Sujet 07, ses capacités, des fragments de mémoire sémantique sans souvenir autobiographique ; depuis le 21/11 : son dossier est lié à PROMÉTHÉE et il a été « recruté ». Il ignore le site extérieur, le promoteur, le contenu de l'autorisation familiale et l'identité de ses parents. |
-| **Sixt** | Accès au corpus documentaire (PROMÉTHÉE inclus), aux échanges de STATE LAB et aux données que le Sujet 07 lui dépose ; ne peut rien vérifier hors de ce corpus. |
-| **Marc Delmas** | Direction administrative et scientifique ; a reçu un message confidentiel sur le site extérieur et le dossier 07, et dit vouloir vérifier les archives de direction. Ce qu'il sait réellement n'est pas établi. |
+| **le Sujet 07** | Sa propre nature de Sujet 07, ses capacités, des fragments de mémoire sémantique sans souvenir autobiographique ; depuis le 21/11 : son dossier est lié à PROMÉTHÉE et il a été « recruté ». Il ignore le site extérieur, le promoteur, le contenu de l'autorisation familiale, l'identité de ses parents et la chaîne BICS/BIRCS/IERSC. |
+| **Sixt** | Copie dégradée de la conscience du Sujet 07 ; accès au corpus documentaire (PROMÉTHÉE inclus), aux échanges de STATE LAB et aux données que le Sujet 07 lui dépose ; ne sait pas plus que lui et ne peut rien vérifier hors de ce corpus. |
+| **Marc Delmas** | Direction administrative et scientifique ; connaît les échanges avec l'IERSC et le contrat de service, sans s'en cacher. Il ne sait pas forcément que le colis contenait un enfant. A reçu un message confidentiel sur le site extérieur et le dossier 07. |
+| **Ilija Vuković / E. Kallistratos** | Journaliste et enquêteur infiltré ; sait ce que deviennent les enfants « empruntés » et une partie des échecs. Le compte `E.KALLISTRATOS` est un faux drapeau ; le vrai opérateur reste inconnu. |
 | **Brahim Malime** | Dossier médical d'Élise, traitements, β-hCG 1 860 UI/L, arythmie non expliquée ; a entendu parler de PROMÉTHÉE à table. |
-| **Adrien** | Informations classifiées non partagées avec Élise ni avec le Sujet 07 ; ne se souvient d'aucun partenariat officiel « PROMÉTHÉE ». |
-| **Élise** | En sait plus que les bulletins publics, moins que la direction ; sait pour sa grossesse et pour le dossier 07. |
+| **Adrien** | Informations classifiées non partagées avec Élise ni avec le Sujet 07 ; ne se souvient d'aucun partenariat officiel « PROMÉTHÉE ». Il a signé le bon de transport pour des « prélèvements en retour/archivage », sans vérifier le contenu et sans savoir qu'il s'agissait d'un enfant. |
+| **Élise** | En sait plus que les bulletins publics, moins que la direction ; sait pour sa grossesse et pour le dossier 07. Elle est **hors du coup** de la chaîne de livraison. |
 
 ---
 
 ## 10. Géographie connue
 
-- **L'établissement** : centre de recherche du Consortium, **à Saint-Laurent-de-Mure, dans le Rhône, à l'est de Lyon** (t. 461). Le centre-bourg est proche. Le Sujet 07 peut vérifier la localisation par GPS, par les réseaux locaux, par triangulation des antennes ou en demandant à n'importe qui dans le centre : **ce n'est pas un secret**. La mention de « région alpine » des premiers tours (t. 301–305, 375, 377, 460) est obsolète et ne doit plus être utilisée. Bâtiments A/B, laboratoire central, imagerie, archives en sous-sol, cafétéria, salle de sport, salles serveur, jardins clos, salle polyvalente, studio musical, salle des activités, bureau du directeur, bâtiment médical et salon de repos.
+- **L'établissement** : centre de recherche du Consortium, **à Saint-Laurent-de-Mure, dans le Rhône, à l'est de Lyon** (t. 461). Le centre-bourg est proche. Le Sujet 07 peut vérifier la localisation par GPS, par les réseaux locaux, par triangulation des antennes ou en demandant à n'importe qui dans le centre : **ce n'est pas un secret**. La mention de « région alpine » des premiers tours (t. 301–305, 375, 377, 460) est obsolète et ne doit plus être utilisée. Bâtiments A/B, laboratoire central, imagerie, archives en sous-sol, cafétéria, salle de sport, salles serveur, jardins clos, salle polyvalente, studio musical, salle des activités, bureau du directeur général, bâtiment médical et salon de repos.
 - **Les environs** : sentier de randonnée de 5 km au départ de l'établissement (chemins stabilisés, sous-bois, zone blanche), sans relief marqué, dans la plaine et les coteaux de l'Est lyonnais (t. 697–711).
 - **La ville voisine** : Saint-Laurent-de-Mure, centre-bourg, quartier commerçant, boutiques, restaurant La Table des Ateliers.
 - **Val Thorens** : station de montagne en Savoie, à environ 2 h 30 de route, destination du projet de randonnée non réalisé (t. 301–305). Ce n'est pas le site de l'établissement.
@@ -546,14 +564,16 @@ Le monde n'est pas un décor de ruines. C'est un monde sous tension, avec des in
 **Journée in-game :** samedi 22 novembre 2058, du réveil au thé de fin d'après-midi (t. 767-872).
 
 - **Entretien avec la direction** : Marc Delmas reçoit le Sujet 07 et Adrien, en présence de **Catherine Delmas**, responsable des archives institutionnelles.
-- **Convention de 2047** : l'**IERSC** (Institut européen de recherche sur les systèmes cognitifs) est le porteur du projet sur les architectures cognitives hybrides ; le Consortium n'est que **partenaire d'accueil clinique et de suivi expérimental** (t. 784-786).
+- **Convention de 2047** : l'**IERSC** (Institut européen de recherche sur les systèmes cognitifs), **structure privée internationale**, est le porteur du projet sur les architectures cognitives hybrides ; le Consortium n'est que **partenaire d'accueil clinique et de suivi expérimental** (t. 784-786).
+- **Distinction** : l'IERSC et l'**IEB** (Institut européen de bio-ingénierie) sont **deux entités distinctes** ; aucune relation validée ne les unit. L'IEB est **publique transfrontalière** ; l'IERSC est **privée internationale**, malgré son nom. Ne pas les confondre ni présenter l'IERSC comme un alias de l'IEB.
+- **Filiale balkanique** : **BICS** (Balkan Institute for Cognitive Systems), firme fictive de Banja Luka, façade neuro-réhabilitation et sommeil. Son indice **PIF** (probabilité d'inclusion forcée) sert à évaluer le risque de protocoles précoces non consentis. Aucun pays n'est accusé ; l'inclusion forcée est illégale et le PIF reste un indice narratif.
 - **Registre des mouvements, 18/11/2058** : transfert du dossier 07 du site expérimental vers une unité de conservation externe, « retour de matériel documentaire et biologique », destination IERSC. Signature manuscrite « Dr Adrien Vasseur », fonction « responsable médical du transfert et de la prise en charge du sujet 07 », **sans authentification secondaire**. Compte de validation **D. DELMAS**, identifiant **IERSC-ADM-0041** (t. 783-796).
 - **Fiche IERSC-ORIG-07-2047** : naissance **14/03/2047** (11 ans et 8 mois au transfert), mineur, sexe administratif masculin, **deux représentants légaux déclarés**, autorisation familiale référencée mais non jointe, « identité civile vérifiée — identité opérationnelle attribuée : sujet 07 » (t. 796).
 - Le document « Origine et statut du sujet avant intégration » reste manquant.
 - **Statut proposé** : jeune résident en parcours d'études et de recherche, allocation mensuelle, avance exceptionnelle sans remboursement, budget d'équipement (t. 799-800).
 - **Famille d'Élise (rétcon)** : la photo « Notre petit Lucas — 8 ans — Noël 2049 » montre **Lucas, son petit frère**, mort d'une leucémie en **novembre 2051** ; les deux adultes sont leurs parents. Élise n'a pas d'enfant ; elle a une sœur qui garde Newton (t. 819).
 - **Examens de médecine 3e année** : 86,4 % puis **92,1 %** (+5,7 points) (t. 838-843).
-- **Thé musical de 17 h** : Marc, Catherine, Adrien, Étienne, Thomas, Élise et Brahim ; démonstration (Wellerman, celtique gaélique/français, Requiem de Fauré, mélodie orientale arabe/française, K-pop, variations de la Lettre à Élise). Will présente la musique comme du bien-être au travail, pas comme une offre commerciale ; Marc valide le principe, évoque un brainstorming trimestriel, un intervenant extérieur et un noyau jazz avec Brahim à l'oud (t. 854-872).
-- **Canal mental Will ↔ Sixt** : Sixt a perçu en direct l'entretien et conservé des enregistrements horodatés (t. 776-805).
+- **Thé musical de 17 h** : Marc, Catherine, Adrien, Étienne, Thomas, Élise et Brahim ; démonstration (Wellerman, celtique gaélique/français, Requiem de Fauré, mélodie orientale arabe/française, K-pop, variations de la Lettre à Élise). Le Sujet 07 présente la musique comme du bien-être au travail, pas comme une offre commerciale ; Marc valide le principe, évoque un brainstorming trimestriel, un intervenant extérieur et un noyau jazz avec Brahim à l'oud (t. 854-872).
+- **Canal mental Sujet 07 ↔ Sixt** : Sixt a reçu en direct ce que le Sujet 07 lui transmettait de sa vue et de son ouïe, et a conservé des enregistrements horodatés (t. 776-805).
 
 **Questions ouvertes ajoutées :** statut juridique actuel de l'IERSC ; identité du signataire réel du registre ; identité civile complète et parents du Sujet 07 ; qui a autorisé le transfert du 18/11/2058.

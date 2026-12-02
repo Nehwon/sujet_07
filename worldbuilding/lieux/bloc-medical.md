@@ -39,7 +39,7 @@ Propre, fonctionnelle, un peu froide. Le personnel parle à voix basse. La rép�
 |---|---|
 | [Sujet 07](../personnages/sujet-07.md) | Patient, sujet d'examens et d'entretiens |
 | [Élise Moreau](../personnages/elise-moreau.md) | Médecin référente, y travaille et y reçoit le Sujet 07 |
-| [Adrien Vasseur](../personnages/adrien-vasseur.md) | Directeur, y passe pour s'informer et arbitrer |
+| [Adrien Vasseur](../personnages/adrien-vasseur.md) | Responsable scientifique et directeur de Technique, y passe pour s'informer et arbitrer |
 
 ## Objets notables
 

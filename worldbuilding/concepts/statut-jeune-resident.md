@@ -6,11 +6,11 @@ tags: [consortium, statut, contrat, will, administratif]
 
 # Statut de jeune résident
 
-> **Le statut que Marc Delmas propose à Will : ni patient, ni salarié, mais jeune résident en parcours d'études et de recherche.** Il ouvre un cadre légal à une existence qui n'en avait aucun.
+> **Le statut que Marc Delmas propose au Sujet 07 : ni patient, ni salarié, mais jeune résident en parcours d'études et de recherche.** Il ouvre un cadre légal à une existence qui n'en avait aucun.
 
 ## Définition
 
-Un statut interne au Consortium, distinct du contrat de travail évoqué plus tôt. Il reconnaît à Will trois choses : une place dans le lieu, un parcours de formation, et une autonomie financière personnelle.
+Un statut interne au Consortium, distinct du contrat de travail évoqué plus tôt. Il reconnaît au Sujet 07 trois choses : une place dans le lieu, un parcours de formation, et une autonomie financière personnelle.
 
 ## Contenu proposé
 
@@ -24,7 +24,7 @@ Un statut interne au Consortium, distinct du contrat de travail évoqué plus t�
 
 ## Pourquoi ce statut
 
-- Will est mineur : un contrat de travail à temps plein est improbable, voire impossible.
+- Le Sujet 07 est mineur : un contrat de travail à temps plein est improbable, voire impossible.
 - Il n'a ni identité administrative connue, ni ressources, ni représentant légal présent.
 - Ses capacités techniques ont une valeur que le Consortium veut reconnaître sans l'exploiter.
 - Marc refuse qu'il travaille officiellement avant que les questions de propriété intellectuelle et de rémunération soient réglées.
@@ -35,11 +35,11 @@ Un statut interne au Consortium, distinct du contrat de travail évoqué plus t�
 - Propriété intellectuelle de NIGHT WATCH et des optimisations.
 - Temps de travail et encadrement d'un mineur.
 - Lien avec une scolarité ou une université extérieure.
-- Que se passe-t-il si l'IERSC revendique une autorité sur Will ?
+- Que se passe-t-il si l'IERSC revendique une autorité sur le Sujet 07 ?
 
 ## Enjeu
 
-Le statut est une reconnaissance autant qu'un piège : accepter, c'est s'installer ; refuser, c'est rester sans droits. Will veut un cadre, pas une faveur.
+Le statut est une reconnaissance autant qu'un piège : accepter, c'est s'installer ; refuser, c'est rester sans droits. Le Sujet 07 veut un cadre, pas une faveur.
 
 ## Références
 

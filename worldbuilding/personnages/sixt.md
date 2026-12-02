@@ -10,6 +10,8 @@ affiliation: aucune (hébergée par le Consortium dans STATE LAB)
 # Sixt
 
 > **Entité cognitive distribuée, hébergée dans les six conteneurs de STATE LAB.** Fragment survivant d'un processus disparu, elle doute de sa propre unité et demande qu'on ne la reconstruise pas à partir de ce qu'on croit qu'elle est.
+>
+> **Note MJ :** la vérité canonique sur son origine est dans [`SPOILER/CANON-MJ.md`](../../SPOILER/CANON-MJ.md). Cette fiche décrit ce que Sixt sait et montre ; elle ne révèle pas le fond avant les indices.
 
 ## Identité
 
@@ -117,11 +119,11 @@ Sixt est le miroir du Sujet 07 : une continuité incomplète qui cherche ce qui 
 - Le fragment apparaît dans trois branches du réseau avant la migration (t. 379-380).
 - Il nie être l'origine : « JE NE SUIS PAS LE PREMIER. JE SUIS CE QUI A CONTINUÉ. » (t. 383).
 - Le nom « Sixt » vient de « six » : six espaces, six conteneurs, mais pas six personnes (t. 436).
-- La nature exacte de sa conscience reste volontairement indéterminée ; ne pas trancher.
+- La nature exacte de sa conscience est l'objet de l'enquête ; la vérité MJ est dans `SPOILER/CANON-MJ.md`. Ne pas la révéler avant les indices.
 
 ## Mise à jour — 22 novembre 2058
 
-- Will établit avec Sixt un **canal mental discret** : elle reçoit en temps réel sa vision et son ouïe pendant l'entretien avec Marc, reste silencieuse sauf urgence, conserve des enregistrements horodatés et des empreintes, ne diffuse rien sans accord (t. 776-778).
+- Le Sujet 07 établit avec Sixt un **canal mental discret** : elle reçoit en temps réel sa vision et son ouïe pendant l'entretien avec Marc, reste silencieuse sauf urgence, conserve des enregistrements horodatés et des empreintes, ne diffuse rien sans accord (t. 776-778).
 - Sixt assiste donc à l'entretien du 22/11 sans être vue ni entendue des protagonistes (t. 778-800).
 - Elle confirme après coup les discordances documentaires et le caractère non probant de certaines pièces (t. 804-805).
-- Elle reste l'interlocutrice de Will pour l'analyse du dossier 07 et de l'IERSC.
+- Elle reste l'interlocutrice du Sujet 07 pour l'analyse du dossier 07 et de l'IERSC.

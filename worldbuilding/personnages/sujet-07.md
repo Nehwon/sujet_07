@@ -93,6 +93,13 @@ Référence visuelle : [`../assets/will-reference.png`](../../assets/will-refere
 - Apprentissage moteur rapide ; capacité à varier les enchaînements plutôt qu'à réciter une chorégraphie.
 - Évaluation d'arts martiaux prévue avec Thomas Renaud.
 
+### Apprentissage et limites
+
+- **Apprentissage exceptionnel, pas omniscience.** Le Sujet 07 assimile vite, mais comprendre n'est pas exécuter. Ses connaissances restent limitées par ce qu'il a appris, testé ou rencontré.
+- **Le joueur choisit son rapport au savoir.** Il peut jouer le prodige qui pousse ses capacités, ou l'enfant qui reste intuitif et vulnérable. Le MJ ne force jamais un accès de connaissance.
+- **Les limites sont réelles.** Un appareil hors tension n'apparaît pas ; un système protégé résiste ; une compétence théorique ne remplace pas une pratique.
+- **L'origine exacte de son savoir est un fil d'enquête**, pas une fiche de capacités.
+
 ### Poids de compétences
 
 | Domaine | Poids (0.00–1.00) | Note |
@@ -102,7 +109,7 @@ Référence visuelle : [`../assets/will-reference.png`](../../assets/will-refere
 | Combat et corps | 0.80 | Endurance, musculation, taï-chi, kung-fu ; limite d'un corps d'enfant |
 | Social et persuasion | 0.40 | Direct, parfois abrupt ; peu manipulateur |
 | Discrétion et observation | 0.60 | Très attentif, mais un enfant se remarque |
-| Médecine et biologie | 0.20 | Connaissances générales seulement |
+| Médecine et biologie | 0.20 | Connaissances théoriques ; comprendre n'est pas exécuter |
 | Autorité et institution | 0.20 | Aucun statut reconnu |
 | Perception électronique | 1.00 | Systèmes actifs uniquement |
 | Action par intention | 0.80 | Puissante mais expérimentale |
@@ -115,9 +122,9 @@ Référence visuelle : [`../assets/will-reference.png`](../../assets/will-refere
 | Personnage | Nature du lien | État |
 |---|---|---|
 | [Élise Moreau](elise-moreau.md) | Médecin référente, figure de confiance | Solide, parfois tendu par les non-dits |
-| [Adrien Vasseur](adrien-vasseur.md) | Directeur, autorité protectrice | Respect prudent, méfiance sur ce qu'il cache |
+| [Adrien Vasseur](adrien-vasseur.md) | Responsable scientifique et directeur de Technique, autorité protectrice | Respect prudent, méfiance sur ce qu'il cache |
 | [Étienne Marchal](etienne-marchal.md) | Allié technique, complice ironique | Bonne entente |
-| [Marc Delmas](marc-delmas.md) | Agent de sécurité | Cordial, fonctionnel |
+| [Marc Delmas](marc-delmas.md) | Directeur général et administratif | Cordial, fonctionnel |
 | Thomas Renaud | Futur professeur d'arts martiaux | Rendez-vous à venir |
 
 ## Rôle dans l'histoire

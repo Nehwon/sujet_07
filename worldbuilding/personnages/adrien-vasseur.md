@@ -2,16 +2,16 @@
 type: personnage
 statut: actif
 alias: [Professeur Vasseur, Adrien]
-tags: [directeur, autorite, consortium, promethee]
+tags: [directeur, scientifique, technique, autorite, consortium, promethee]
 age: environ 50 ans
-affiliation: Consortium — direction de l'établissement
+affiliation: Consortium — direction scientifique et technique
 ---
 
 # Pr Adrien Vasseur
 
-> **Responsable technique et sécurité des systèmes du Consortium.** Prudent et politique, il protège l'institution autant que le Sujet 07 — et sait plus de choses qu'il n'en dit.
+> **Responsable scientifique et directeur de Technique du Consortium.** Prudent et politique, il protège l'institution autant que le Sujet 07 — et sait plus de choses qu'il n'en dit.
 
-> **Rétcon de continuité.** Les fiches antérieures le présentaient comme directeur de l'établissement. Le t. 464 corrige explicitement cette méprise : Adrien est responsable technique et sécurité des systèmes, la direction du complexe revenant à Marc Delmas. La version récente est retenue comme canon.
+> **Rétcon de continuité.** Les fiches antérieures le présentaient comme directeur de l'établissement ou comme simple responsable technique et sécurité. Le canon actuel est plus précis : Adrien est **responsable scientifique et directeur de Technique** ; la direction générale et administrative revient à Marc Delmas. Adrien conserve l'autorité scientifique et technique, pas la direction générale.
 
 ## Identité
 
@@ -21,8 +21,8 @@ affiliation: Consortium — direction de l'établissement
 | Titre | Professeur |
 | Âge | Environ 50 ans |
 | Genre | Masculin |
-| Occupation | Responsable technique et sécurité des systèmes (t. 464) |
-| Affiliation | Consortium — systèmes et sécurité |
+| Occupation | Responsable scientifique et directeur de Technique |
+| Affiliation | Consortium — direction scientifique et technique |
 | Statut | Actif |
 
 ## Apparence
@@ -53,9 +53,9 @@ Homme d'une cinquantaine d'années, grand, cheveux gris soigneusement coiffés. 
 
 ## Capacités
 
-- Direction scientifique et administrative.
+- Direction scientifique et technique.
 - Accès à des informations classifiées.
-- Arbitrage des autorisations, des accès et des enquêtes.
+- Arbitrage des protocoles de recherche, des accès et des enquêtes.
 - Réseau institutionnel et politique.
 
 ### Poids de compétences
@@ -68,7 +68,7 @@ Homme d'une cinquantaine d'années, grand, cheveux gris soigneusement coiffés. 
 | Social et persuasion | 0.80 | Courtois, politique, sait cadrer un échange |
 | Discrétion et observation | 0.60 | Lit les rapports de force |
 | Médecine et biologie | 0.40 | Formation scientifique générale |
-| Autorité et institution | 1.00 | Directeur, accès classifiés, pouvoir de décision |
+| Autorité et institution | 1.00 | Direction scientifique et technique, accès classifiés, pouvoir de décision dans son domaine |
 | Perception électronique | 0.00 | — |
 | Action par intention | 0.00 | — |
 | Sang-froid et volonté | 1.00 | Très difficile à déstabiliser |
@@ -82,11 +82,11 @@ Homme d'une cinquantaine d'années, grand, cheveux gris soigneusement coiffés. 
 | [Sujet 07](sujet-07.md) | Sujet d'étude, protégé ambigu | Bienveillance intéressée, méfiance réciproque |
 | [Élise Moreau](elise-moreau.md) | Subordonnée et consœur | Coopération, désaccord sur la transparence |
 | [Étienne Marchal](etienne-marchal.md) | Subordonné | Confiance technique |
-| [Marc Delmas](marc-delmas.md) | Subordonné | Relation professionnelle |
+| [Marc Delmas](marc-delmas.md) | Supérieur hiérarchique — directeur général et administratif | Relation professionnelle |
 
 ## Rôle dans l'histoire
 
-Adrien incarne l'autorité qui ouvre et ferme les portes. Il autorise les examens, les accès aux archives, les copies isolées, les expériences. Il sait manifestement plus de choses que ce qu'il révèle sur PROMÉTHÉE, sur l'origine du Sujet 07 et sur la crise extérieure.
+Adrien incarne l'autorité scientifique et technique qui ouvre et ferme les portes. Il autorise les examens, les accès aux archives, les copies isolées, les expériences. Il sait manifestement plus de choses que ce qu'il révèle sur PROMÉTHÉE, sur l'origine du Sujet 07 et sur la crise extérieure. Il rend compte à Marc Delmas pour la direction générale et administrative.
 
 Il n'est pas un adversaire : il est un responsable pris entre la vérité scientifique, la sécurité de l'institution et la protection du Sujet 07. Ses décisions pèseront lourd dans la suite.
 
@@ -121,7 +121,7 @@ Il n'est pas un adversaire : il est un responsable pris entre la vérité scient
 
 ## Mise à jour — tours 375 à 766
 
-- **Rôle exact.** Responsable technique et sécurité des systèmes (t. 464) ; se présente à Sixt comme la « frontière » (t. 430).
+- **Rôle exact.** Responsable scientifique et directeur de Technique ; la formulation « responsable technique et sécurité » (t. 464) décrit une partie de ses fonctions, pas son titre complet. Il se présente à Sixt comme la « frontière » (t. 430).
 - **Fonctions observées.** Confirme l'architecture de STATE LAB devant Marc (t. 572) ; gère les accès, les messages à la direction, l'audit des flux du laboratoire (t. 625-632, 739-741) ; récupère la guitare et le matériel des activités (t. 524-526).
 - **Position sur le Sujet 07.** « Je ne vais pas te mettre à pied d'un poste que tu n'occupes pas encore » (t. 625) ; ne cautionne pas l'intrusion mais le protège ; veut « un moyen légal et sécurisé » (t. 628-629) ; envisage une clause contractuelle sur les accès non autorisés.
 - **Musique.** Guitariste autodidacte (t. 482) ; violoncelle à la technique hésitante (t. 536) ; réclame une revanche à la guitare (t. 526).
@@ -130,6 +130,6 @@ Il n'est pas un adversaire : il est un responsable pris entre la vérité scient
 ## Mise à jour — 22 novembre 2058
 
 - Une **signature manuscrite « Dr Adrien Vasseur »**, datée du **18/11/2058**, figure au registre des mouvements des archives, avec la fonction « responsable médical du transfert et de la prise en charge du sujet 07 » (t. 787-790).
-- Adrien **nie avoir signé** et affirme n'avoir jamais reçu Will ; il demande à voir l'original et une expertise de l'écriture (t. 790-796).
+- Adrien **nie avoir signé** et affirme n'avoir jamais reçu le Sujet 07 ; il demande à voir l'original et une expertise de l'écriture (t. 790-796).
 - **Aucune authentification secondaire** (badge, jeton, biométrie, vidéo) n'accompagne la signature, alors que la procédure de 2058 l'exigeait ; le compte de validation est **D. DELMAS**, identifiant **IERSC-ADM-0041** (t. 796).
-- Will le défend publiquement devant Marc et Catherine : hypothèse d'une dilution de responsabilité par l'IERSC (t. 797-800).
+- Le Sujet 07 le défend publiquement devant Marc et Catherine : hypothèse d'une dilution de responsabilité par l'IERSC (t. 797-800).

@@ -39,7 +39,7 @@ Technique, silencieuse, impressionnante. Le patient est seul dans la machine ; l
 |---|---|
 | [Sujet 07](../personnages/sujet-07.md) | Patient examiné |
 | [Élise Moreau](../personnages/elise-moreau.md) | Médecin, supervise les examens |
-| [Adrien Vasseur](../personnages/adrien-vasseur.md) | Directeur, consulte les résultats |
+| [Adrien Vasseur](../personnages/adrien-vasseur.md) | Responsable scientifique et directeur de Technique, consulte les résultats |
 
 ## Objets notables
 

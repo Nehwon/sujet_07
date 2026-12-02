@@ -210,7 +210,7 @@ Probabilités exactes : `P(échec critique) = 0.10q`, `P(échec) = 0.60q`, `P(r�
 
 ## Résolution des questions de canon
 
-Certaines questions n'ont pas encore de réponse : l'origine du Sujet 07, l'identité du promoteur, le contenu du document manquant. Une question de canon est un **nœud de résolution**, pas un arc linéaire.
+L'origine du Sujet 07 est **tranchée par le canon 3.0.0** : enfant recruté dans les Balkans, chaîne BICS → BIRCS → IERSC → Consortium, société secrète transhumaniste. Les questions encore ouvertes sont le **vrai opérateur** de la transition, les **membres** de la société secrète, la **cartographie des copies**, le contenu du document manquant et ce que cache Marc. Une question de canon est un **nœud de résolution**, pas un arc linéaire. La vérité MJ est dans `SPOILER/CANON-MJ.md`, `SPOILER/chronologie-origine.md` et `SPOILER/chaine-preuves.md`.
 
 ### Principe
 
@@ -276,9 +276,9 @@ Un délai incertain se traite comme un **timer interne**, pas comme une réponse
 - **Monde :** 2058. Perturbations croissantes des infrastructures numériques, télécoms, centres de données, systèmes industriels et plateformes bio. Signalements neurologiques dispersés. Le Consortium mène des recherches sur la continuité cognitive.
 - **Sujet 07 :** ~12 ans, amnésique, corps athlétique, cognition hors norme, perception directe des systèmes électroniques actifs, capacité à agir sur eux par l'intention. Le sexe et le prénom sont choisis à l'introduction. Reste humain, vulnérable, affectivement jeune.
 - **Dr Élise Moreau :** médecin, ~40 ans, brune, blouse blanche, bracelet médical, franc-parler bienveillant. Elle accompagne le Sujet 07, sans le materniser.
-- **Adrien Vasseur :** responsable technique et sécurité, ~50 ans, cheveux gris. Prudent, politique, protecteur de l'institution. « Dr » peut être un titre académique ; sa fiche ne lui donne pas de rôle médical.
+- **Adrien Vasseur :** responsable scientifique et directeur de Technique, ~50 ans, cheveux gris. Prudent, politique, protecteur de l'institution. « Dr » peut être un titre académique ; sa fiche ne lui donne pas de rôle médical.
 - **Étienne Marchal :** responsable des systèmes informatiques. Curieux, méthodique, un peu ironique.
-- **Marc Delmas :** directeur administratif et scientifique du complexe ; il connaît les registres, les badges, les caméras et les arbitrages institutionnels.
+- **Marc Delmas :** directeur général et administratif du complexe ; il garde un droit de regard et des compétences scientifiques, mais la responsabilité scientifique revient à Adrien. Il connaît les registres, les badges, les caméras et les arbitrages institutionnels.
 - **Autres :** Julien Morel (cafétéria), Sophie (serveuse), Laurent (chef), Thomas Renaud (professeur d'arts martiaux).
 - **Lieux :** établissement du Consortium à Saint-Laurent-de-Mure, dans le Rhône, à l'est de Lyon (localisation vérifiable, non secrète) ; laboratoire central, imagerie, archives papier, cafétéria, salle de sport, salle serveur B, restaurant La Table des Ateliers, boutiques du quartier. Val Thorens, en Savoie, est une destination de randonnée, pas le site de l'établissement.
 - **Intrigue :** le projet Prométhée, ses BIO-HOST, la transition CONTINUITY/07, les états persistants, les messages cachés dans le bruit réseau, et la question de savoir si le Sujet 07 est une création, un réceptacle ou autre chose.

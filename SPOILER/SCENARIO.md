@@ -26,7 +26,7 @@ Le Sujet 07 se réveille dans une chambre médicale du Consortium. L'enfant a l'
 Autour de lui, trois adultes qui vont devenir sa famille de circonstance :
 
 - **Élise Moreau**, médecin, qui le soigne et refuse de le traiter comme un dossier ;
-- **Adrien Vasseur**, responsable technique et sécurité des systèmes, qui devient sa frontière et son avocat ;
+- **Adrien Vasseur**, responsable scientifique et directeur de Technique, qui devient sa frontière et son avocat ;
 - **Étienne Marchal**, chercheur en systèmes cognitifs distribués, qui veut comprendre sans conclure.
 
 Très vite, trois anomalies :
@@ -61,7 +61,7 @@ La campagne n'est pas une course-poursuite. C'est une enquête d'identité mené
 
 ### Ce que le joueur doit pouvoir décider
 
-Le canon ne fixe ni l'origine biologique du Sujet 07, ni la nature exacte de son intégration, ni son avenir. La campagne est écrite pour que ces réponses se construisent à la table, à partir des documents trouvés, pas pour imposer une révélation finale.
+Le canon 3.0.0 fixe l'origine : le Sujet 07 est un **enfant recruté dans les Balkans**, intégré de force, puis livré au Consortium. Ce qui reste ouvert, c'est **ce qu'il en fait** : comment il l'apprend, à qui il fait confiance, ce qu'il décide de publier, de protéger ou de détruire. La campagne ne doit pas imposer une révélation finale ; elle doit laisser le joueur découvrir et choisir.
 
 Le **sexe** et le **prénom** du Sujet 07 sont choisis à l'introduction. Élise propose au joueur de choisir son prénom dans la première scène. **Le sexe n'est jamais décidé par un jet** : c'est un choix du joueur, posé avant l'ouverture.
 
@@ -100,12 +100,24 @@ La mention de « région alpine » des premiers tours relève du lore initial et
 ### Ce que PROMÉTHÉE n'est pas
 
 - Ce n'est **pas** un programme dont le Consortium est prouvé auteur : les documents sont dans ses archives, ce qui ne prouve pas qui les a produits (t. 737).
-- Dans la transcription, le Sujet 07 n'est **pas** une création du programme : l'annexe distingue les **sujets conçus** et les **sujets recrutés** ; la référence 07 relève de la seconde catégorie (t. 736). Le Sujet 07 aurait été « identifié, puis recruté ».
-- Ce n'est **pas** résolu : le résultat de l'intégration est inconnu, le document **« Origine et statut du sujet avant intégration »** manque, et la rubrique **« Autorisation familiale »** est vide dans la copie disponible.
+- Le canon 3.0.0 confirme que le Sujet 07 est **recruté**, pas conçu : enfant des rues dans les Balkans, approché par **BICS**, intégré de force, puis livré au Consortium. L'annexe distingue bien les **sujets conçus** et les **sujets recrutés** (t. 736).
+- L'origine est **fixée** ; les documents manquants restent des traces à trouver, pas des portes ouvertes sur une autre vérité. La fiche `IERSC-ORIG-07-2047` est une **identité forgée** ; la date du 14/03/2047 et les deux représentants légaux sont des affirmations à vérifier.
 
 ### Les acteurs possibles
 
-Trois rôles à ne pas confondre : le **site d'hébergement** (où le Sujet 07 a été retrouvé), l'**organisme pilote ou financeur** (le promoteur juridique, extérieur au Consortium), le **partenaire technique** (qui a construit l'architecture). Un identifiant administratif de site expérimental figure dans une ancienne nomenclature d'infrastructure, mais aucun document accessible ne le localise.
+Trois rôles à ne pas confondre : le **site de recrutement** (BICS, Balkans), le **site de stockage** (BIRCS, Royaume-Uni), l'**organisme pilote** (IERSC), et le **réceptacle final** (Consortium). Un identifiant administratif de site expérimental figure dans une ancienne nomenclature d'infrastructure ; il renvoie à la chaîne BICS/BIRCS.
+
+### Origine canon 3.0.0
+
+- **BICS recrute** l'enfant dans la rue, avec un consentement institutionnel de façade.
+- **BIRCS stocke** le sujet au Royaume-Uni, le documente, et s'infecte par la duplication de sa conscience.
+- **IERSC** prépare le retour, applique la transition CONTINUITY/07 le **14/11/2058** : reset général, mémoire autobiographique `EXCLUDED`, implantation massive d'un corpus filtré.
+- **Livraison** le **18/11/2058** sous couvert de « prélèvements biologiques ». Adrien signe le bon de retour sans vérifier ; un **archiviste transfuge** prépare le dossier ; un **employé acheté** ouvre le colis et dépose l'enfant au centre médical.
+- **Marc** connaît le contrat IERSC, pas forcément le contenu du colis. **Élise** est hors du coup.
+- **Société secrète en formation** : projet transhumaniste d'immortalité de la conscience ; le Sujet 07 est la **preuve de concept**.
+- **Preuve vivante** : le Sujet 07. Le papier peut disparaître ; l'enfant, Sixt et les copies ne le peuvent pas.
+
+Détail : [Chronologie de l'origine](chronologie-origine.md) et [Chaîne des preuves](chaine-preuves.md).
 
 ---
 
@@ -145,7 +157,7 @@ Le Sujet 07 découvre une mémoire musicale prodigieuse : piano, violon, batteri
 
 ### Arc VI — Le contrat (t. 546 à 574)
 
-Le Sujet 07 veut breveter NIGHT WATCH. On lui explique le droit, la propriété, le conflit d'intérêts. Il propose une licence interne et un contrat d'intervenant. **Marc Delmas**, directeur administratif et scientifique, reçoit le Sujet 07, sépare la valeur technique du cadre contractuel et lance une étude RH et juridique indépendante. Aucun contrat n'est signé.
+Le Sujet 07 veut breveter NIGHT WATCH. On lui explique le droit, la propriété, le conflit d'intérêts. Il propose une licence interne et un contrat d'intervenant. **Marc Delmas**, directeur général et administratif, reçoit le Sujet 07, sépare la valeur technique du cadre contractuel et lance une étude RH et juridique indépendante. Aucun contrat n'est signé.
 
 **Enjeu de table :** exister administrativement, pour un enfant qui n'a pas d'état civil.
 
@@ -179,9 +191,9 @@ La journée se termine par un dîner, un concert, l'intégration de Brahim au gr
 |---|---|---|
 | [Sujet 07](../worldbuilding/personnages/sujet-07.md) | Personnage joueur | Tous |
 | [Élise Moreau](../worldbuilding/personnages/elise-moreau.md) | Médecin, conscience morale, grossesse en cours | Tous |
-| [Adrien Vasseur](../worldbuilding/personnages/adrien-vasseur.md) | Sécurité des systèmes, frontière et avocat | Tous |
+| [Adrien Vasseur](../worldbuilding/personnages/adrien-vasseur.md) | Responsable scientifique et directeur de Technique, frontière et avocat | Tous |
 | [Étienne Marchal](../worldbuilding/personnages/etienne-marchal.md) | Chercheur, garde-fou méthodologique | Tous |
-| [Marc Delmas](../worldbuilding/personnages/marc-delmas.md) | Directeur administratif et scientifique | V, IX |
+| [Marc Delmas](../worldbuilding/personnages/marc-delmas.md) | Directeur général et administratif | V, IX |
 
 La fiche du personnage joueur est [Sujet 07](../worldbuilding/personnages/sujet-07.md).
 
@@ -191,7 +203,8 @@ La fiche du personnage joueur est [Sujet 07](../worldbuilding/personnages/sujet-
 
 | Personnage | Fonction |
 |---|---|
-| [Sixt](../worldbuilding/personnages/sixt.md) | Entité distribuée, miroir du Sujet 07, lectrice du corpus |
+| [Sixt](../worldbuilding/personnages/sixt.md) | Copie dégradée de la conscience du Sujet 07, lectrice du corpus |
+| [Ilija Vuković](../worldbuilding/personnages/ilija-vukovic.md) | Journaliste d'investigation, témoin infiltré |
 | [Thomas Renaud](../worldbuilding/personnages/thomas-renaud.md) | Instructeur sportif, évaluateur du corps |
 | [Brahim Malime](../worldbuilding/personnages/brahim-malime.md) | Médecin d'Élise, oudiste, nouveau membre du groupe |
 | [Sophie Favre](../worldbuilding/personnages/sophie-favre.md) | Cafétéria, présence chaleureuse |
@@ -205,7 +218,7 @@ La fiche du personnage joueur est [Sujet 07](../worldbuilding/personnages/sujet-
 |---|---|
 | [Julien Morel](../worldbuilding/personnages/julien-morel.md) | Badge et traces d'un ancien personnel |
 | [Laurent Paccard](../worldbuilding/personnages/laurent-paccard.md) | Archives, paperasse, silences |
-| [E. Kallistratos](../worldbuilding/personnages/e-kallistratos.md) | Nom qui revient dans les documents |
+| [E. Kallistratos](../worldbuilding/concepts/e-kallistratos.md) | Nom de plume d'Ilija Vuković ; alias d'opérateur, faux drapeau |
 
 ---
 
@@ -240,15 +253,16 @@ Ton : **SF discret, réaliste, empathique**. Pas de jargon gratuit, pas de cours
 
 ## 9. Mystères ouverts
 
-1. **Qui est le Sujet 07 avant intégration ?** Document manquant, site extérieur, parents.
-2. **Qu'a fait PROMÉTHÉE ?** Résultat de l'intégration inconnu ; protocole de consolidation partiellement décrit.
-3. **Qui est le promoteur ?** Entité extérieure au Consortium, autorisation de recherche distincte.
-4. **Qu'est-ce que Sixt ?** Proto-entité d'IA générale ; composition et origine ouvertes.
-5. **Que sont les trois familles de séquences NIGHT WATCH ?** Une corrélée aux synchronisations, deux inexpliquées.
-6. **Pourquoi l'arythmie d'Élise ?** Lien environnemental possible, non démontré.
-7. **Que veut l'association contactée ?** Accusé de réception seulement.
-8. **Que cache Marc ?** Il demande un entretien direct après le message confidentiel.
-9. **Le Consortium est-il responsable ?** Preuves insuffisantes ; ne pas trancher.
+1. **Quel était le nom d'origine du Sujet 07, et qui étaient ses parents ?** L'origine balkanique et le recrutement sont canon ; l'identité précise reste à retrouver.
+2. **Qui a réellement opéré la transition du 14/11 ?** Le compte `E.KALLISTRATOS` est un faux drapeau ; le véritable opérateur est inconnu.
+3. **Qui sont les membres de la société secrète ?** Le promoteur est canon ; les noms et les rôles restent à définir.
+4. **Où sont les copies, et combien sont actives ?** La duplication est canon ; la cartographie du réseau reste ouverte.
+5. **Quel est le résultat exact de l'intégration ?** Le Sujet 07 est stable, mais le corpus, les fragments et les effets à long terme ne sont pas entièrement connus.
+6. **Que sont les trois familles de séquences NIGHT WATCH ?** Une corrélée aux synchronisations, deux inexpliquées.
+7. **Pourquoi l'arythmie d'Élise ?** Lien environnemental possible, non démontré.
+8. **Que veut l'association contactée ?** Accusé de réception seulement.
+9. **Que cache Marc exactement ?** Il connaît le contrat IERSC ; ce qu'il sait du contenu du colis reste ouvert.
+10. **Le Consortium est-il responsable ?** Preuves insuffisantes ; ne pas trancher.
 
 ---
 
@@ -266,7 +280,6 @@ Ton : **SF discret, réaliste, empathique**. Pas de jargon gratuit, pas de cours
 ## 11. Sources et avertissements de canon
 
 - Transcription : [`transcription-rp.md`](../transcription-rp.md), 766 tours, export du 01/12/2026.
-- Archives brutes : conservées dans le dépôt de travail, non publiées ici.
 - **Géographie** : canon fixé à Saint-Laurent-de-Mure (Rhône), à l'est de Lyon ; la mention alpine des premiers tours est obsolète.
 - **Calendrier** : le MJ a daté certaines journées de la session (20-22 novembre 2058) avec un jour de décalage par rapport au calendrier grégorien. Détail mineur, sans incidence sur les événements ; il peut être corrigé sans casser le scénario.
 - **Repas du soir** appelé « déjeuner » dans les tours 744-758 : incohérence de vocabulaire, sans incidence sur la continuité.
