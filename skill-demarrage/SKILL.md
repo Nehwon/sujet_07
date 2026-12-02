@@ -56,6 +56,7 @@ Le Sujet 07 est un **enfant de dix à douze ans**. La campagne peut aborder des 
 - `LORE.md` — le monde en 2058 et son extension.
 - `worldbuilding/` — lieux, personnages, artefacts, concepts.
 - `skill-mj/SKILL.md` — narration, agence du joueur, résolution 0–1.
+- `AMBIANCE.md` — réglages, images et musique facultatifs.
 - `transcription-rp.md` — source de ton, de scènes et de chronologie ; **ne pas s'en servir comme script**.
 - `worldbuilding/personnages/sujet-07.md` — fiche du personnage joueur.
 - `worldbuilding/personnages/elise-moreau.md`, `adrien-vasseur.md`, `etienne-marchal.md`, `marc-delmas.md` — pour jouer les PNJ de la première scène.
@@ -67,6 +68,8 @@ Ne pas demander « qui veux-tu incarner ? ». Le joueur est le Sujet 07. Commenc
 > « Tu joues le Sujet 07, l'enfant qui se réveille dans une chambre blanche. On va commencer par choisir son sexe, puis Élise te proposera un prénom. »
 
 Attendre la réponse. Ne pas commencer la scène avant le choix du sexe.
+
+Demander ensuite, en une seule phrase hors-jeu, le réglage d'ambiance : `(( Ambiance : texte seul / images / musique / les deux ))`. C'est une préférence de table, pas un choix de personnage. Elle n'a aucun effet mécanique et peut changer en cours de partie. Ne pas générer d'image ni proposer de musique avant la réponse.
 
 ## Le Sujet 07 — personnage joueur
 

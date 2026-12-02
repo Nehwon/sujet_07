@@ -8,7 +8,7 @@ Dossier de campagne issu d'une partie jouée avec ChatGPT du 24 au 27 novembre 2
 
 <div align="center">
 
-![Version](https://img.shields.io/badge/version-3.0.0-blue?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-3.1.0-blue?style=for-the-badge)
 ![Langue](https://img.shields.io/badge/langue-fran%C3%A7ais-6f42c1?style=for-the-badge)
 ![Genre](https://img.shields.io/badge/genre-thriller%20SF-8a2be2?style=for-the-badge)
 ![Joueur](https://img.shields.io/badge/joueur-Sujet%2007-2ea44f?style=for-the-badge)
@@ -90,6 +90,8 @@ Rappelle-moi le protocole de messages :
 - `( )` = action ou demande d'information ;
 - `(VOILE)` = je suis mal à l'aise, corrige le tir et propose une sortie douce.
 
+Après mon choix de sexe, demande-moi mon réglage d'ambiance : texte seul, images, musique, ou les deux.
+
 N'ouvre pas la scène avant mon choix de sexe. Ne me révèle pas les secrets du scénario.
 ```
 
@@ -104,6 +106,30 @@ Trois écritures suffisent. Elles sont rappelées au début de chaque partie.
 > 🟠 **`(VOILE)` — signal de sécurité.** Le joueur est mal à l'aise ; le MJ arrête la scène, retire le sujet difficile ou la solution agressive et propose une sortie douce.
 
 Le détail du protocole et le cadre sensible sont dans [`skill-demarrage/SKILL.md`](skill-demarrage/SKILL.md).
+
+---
+
+<div align="center">
+
+![Ambiance](https://img.shields.io/badge/-AMBIANCE-db61a2?style=for-the-badge)
+
+</div>
+
+## 🎨 Ambiance — images et musique
+
+L'ambiance est **facultative**. Le texte doit tenir seul ; une image ou un thème ne remplace jamais une description, un dialogue ou un jet. Le joueur choisit son réglage en hors-jeu :
+
+```text
+(( Ambiance : texte seul / images / musique / les deux ))
+```
+
+> 🖼️ **Images.** Deux sources : une recherche web (source et lien donnés, mention « image d'ambiance, non canonique ») ou une génération IA dans la limite du compte utilisé. Le MJ donne aussi le **prompt** pour que l'image puisse être refaite ailleurs. Une image ne montre que ce que le Sujet 07 perçoit : pas de personnage caché, pas de document non lu, pas de scène future.
+
+> 🎵 **Musique.** Le MJ ne peut pas lancer l'audio : il donne un titre, un lien et le moment. YouTube, Bandcamp, Free Music Archive, Pixabay, Musopen ou Internet Archive suffisent. Un seul thème par scène, sans paroles qui racontent l'intrigue. Les morceaux joués par le Sujet 07 sont canoniques ; les enregistrements proposés sont des interprétations.
+
+> ⚖️ **Limites.** Pas de visage d'enfant réel, pas de rendu photoréaliste du Sujet 07, pas de téléchargement ni de réupload d'un morceau protégé. Si le compte n'a plus de quota ou si l'outil refuse, le MJ propose le prompt ou une alternative ; il ne contourne ni le filtre, ni le paywall, ni les droits.
+
+Le protocole complet, les formats de messages et la banque de thèmes sont dans [`AMBIANCE.md`](AMBIANCE.md).
 
 ---
 
@@ -257,6 +283,7 @@ Le personnage joueur reste toujours le Sujet 07, décrit dans [`worldbuilding/pe
 | [`reprise/ETAT.md`](reprise/ETAT.md) | En-tête de reprise machine : date, tour, commit, sources vérifiées et statut. |
 | [`reprise/etat-campagne.md`](reprise/etat-campagne.md) | État exact de la campagne au dernier tour joué : lieu, présents, objets, savoirs, fils ouverts. |
 | [`prompts-images.md`](prompts-images.md) | Demandes et prompts de génération d'images (Qwen 2.1, Wan 2.2), avec paramètres. |
+| [`AMBIANCE.md`](AMBIANCE.md) | Images et musique facultatives : réglages, sources libres, formats de messages et banque de thèmes. |
 | [`worldbuilding/`](worldbuilding/README.md) | Base de connaissances : [personnages](worldbuilding/personnages/README.md), lieux, artefacts, concepts. |
 | [`assets/`](assets/README.md) | Images de la campagne, renommées et référencées dans la transcription. |
 

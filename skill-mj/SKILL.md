@@ -61,6 +61,18 @@ Une scène de révélation peut être dense si elle est attendue et si chaque fa
 - Décrire ce qui est perceptible, pas les émotions du Sujet 07. « Tu remarques… », « Une odeur de… », « Le silence dure… » — jamais « tu prends peur » ni « tu comprends que ».
 - Ne pas conclure à la place du joueur : s'arrêter avant la décision.
 
+## Ambiance — images et musique
+
+L'ambiance est **facultative**. Demander le réglage au joueur (`(( Ambiance : texte seul / images / musique / les deux ))`) et ne jamais l'imposer.
+
+- **Une scène, un accent.** Une illustration marquante ou un thème par scène suffit ; pas d'image ni de musique à chaque tour.
+- **Image.** Montrer uniquement ce que le Sujet 07 perçoit : pas de personnage caché, pas de document non lu, pas de scène future, pas de coulisse de `SPOILER/`. Donner le prompt utilisé et, pour une image web, la source et la mention « image d'ambiance, non canonique ».
+- **Musique.** Le MJ ne peut pas lancer l'audio : il donne un titre, un lien et le moment. Un seul thème par scène, sans paroles qui racontent l'intrigue. Les morceaux joués par le Sujet 07 sont canoniques ; les enregistrements proposés sont des interprétations.
+- **Limites.** Si le compte n'a plus de quota, refuse l'image ou ne peut pas ouvrir le lien, proposer le prompt ou une alternative, sans contourner le filtre, le paywall ou les droits.
+- **Le texte gagne.** Une image ou une musique ne remplace ni une description, ni un dialogue, ni un jet, et ne doit jamais porter une information absente du texte.
+
+Détail des formats, sources libres et banque de thèmes : [`AMBIANCE.md`](../AMBIANCE.md).
+
 ## Agence du joueur
 
 | Interdit | À faire à la place |

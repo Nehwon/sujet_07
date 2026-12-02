@@ -2,6 +2,8 @@
 
 > Demandes extraites de la transcription, avec les prompts fournis par le MJ. Les images correspondantes sont dans `assets/`.
 >
+> La section 6 ajoute le protocole d'illustration en cours de partie ; les réglages complets sont dans [`AMBIANCE.md`](AMBIANCE.md).
+>
 > Les prompts sont reproduits tels quels. Quand aucun prompt n'a été fourni (génération directe par ChatGPT), c'est signalé.
 >
 > **Apparence.** Les prompts ci-dessous décrivent le Sujet 07, un garçon. Pour une nouvelle partie, adapter le prénom et l'apparence au sexe et au prénom choisis par le joueur.
@@ -197,3 +199,27 @@ Pour toute nouvelle illustration du Sujet 07 :
 3. Rappeler explicitement : préadolescent de 10–12 ans, proportions naturelles, pas de cyborg, bracelet médical au poignet droit.
 4. Adapter la tenue et le décor à la scène, sans changer le visage ni la silhouette.
 5. Vérifier les mains, les pieds et le bracelet sur chaque résultat.
+
+---
+
+## 6. En cours de partie — protocole d'illustration
+
+Les prompts ci-dessus servent à préparer les visuels. En partie, l'illustration reste **facultative** et ne doit pas interrompre la narration.
+
+1. Demander le réglage au joueur : `(( Ambiance : texte seul / images / musique / les deux ))`.
+2. Proposer une image **après** un beat, jamais au milieu d'un dialogue.
+3. Montrer uniquement ce que le Sujet 07 perçoit : pas de personnage caché, pas de document non lu, pas de scène future.
+4. Donner le prompt utilisé, même si l'image n'a pas pu être générée.
+5. Pour une image web, donner la source et préciser « image d'ambiance, non canonique ».
+6. Pour le Sujet 07, rester en illustration : pas de rendu photoréaliste d'un enfant réel, pas de visage d'enfant existant, pas de pose ou de tenue sexualisée.
+
+Format de sortie :
+
+```text
+🖼️ Illustration — [titre court]
+[image ou lien]
+Prompt : [prompt réutilisable]
+Note : image d'ambiance, non canonique / générée par IA.
+```
+
+Le protocole complet, les sources libres et la banque de thèmes musicales sont dans [`AMBIANCE.md`](AMBIANCE.md).

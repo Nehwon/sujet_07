@@ -39,6 +39,8 @@ En cas de conflit : l'état de campagne prime sur la transcription, la transcrip
 
 Ne pas récapituler les règles. Ne pas proposer de menu de choix. Ne pas résumer les sessions précédentes.
 
+Si le joueur a demandé des images ou de la musique, appliquer [`AMBIANCE.md`](../AMBIANCE.md) : un seul accent par scène, jamais de spoiler visuel, jamais d'audio imposé. Sinon, ne rien proposer.
+
 ## Façon de jouer — ajustements
 
 Ces ajustements enrichissent la conduite existante. Ils ne remplacent pas `skill-mj/SKILL.md`.
