@@ -1,44 +1,47 @@
 <!--
-date_in_game: 2058-11-22, fin d'après-midi ; la nuit commence
+date_in_game: 2058-11-22, environ 17 h
 dernier_tour: 872
 canon: 3.0.0
 commit: 07c9d99
-sources_vérifiées: reprise/etat-campagne.md@07c9d99 ; SPOILER/CANON-MJ.md@local
-statut: à jour
-prochaine_pression: réponse de l'IERSC ; expertise de la signature ; identité des parents ; réaction de Marc au message confidentiel
+sources_vérifiées: reprise/derniers-tours.md ; reprise/etat-campagne.md ; SPOILER/CANON-MJ.md
+statut: à jour (tour 872, thé musical)
+prochaine_pression: séance de 18 h avec Thomas ; réponse de l'IERSC ; expertise de la signature ; identité des parents ; réaction de Marc au message confidentiel
 -->
 
-# État de campagne — 22 novembre 2058, fin d'après-midi
+# État de campagne — 22 novembre 2058, 17 h — thé musical
 
 > Fiche de reprise. Vérité au dernier tour joué (**tour 872**). À relire avant toute narration.
 > Ce qui n'est pas établi ici ne doit pas être inventé : le demander hors-jeu.
 
 ## Instant
 
-- **Date in-game :** samedi 22 novembre 2058, en fin d’après-midi (tour 872).
-- **Lieu :** établissement du Consortium, Saint-Laurent-de-Mure (Rhône), chambre du Sujet 07.
-- **Dernière action :** après avoir rangé le violon et confié Élise à Brahim Malime, le Sujet 07 s'est douché, a laissé venir l'état altéré de conscience (réorganisation des éléments de la journée), puis s'est endormi. Aucune notification nocturne.
-- **Dernière réplique du MJ :** la nuit commence, sans incident.
+- **Date in-game :** samedi 22 novembre 2058, environ 17 h (tour 872).
+- **Lieu :** établissement du Consortium, Saint-Laurent-de-Mure (Rhône), cafétéria.
+- **Dernière action :** le Sujet 07 vient de jouer cinq variations de la *Lettre à Élise* (bossa nova, dubstep, rock, pop, jazz) en changeant d'instrument. Élise est arrivée en retard et a applaudi avec le groupe.
+- **Dernière réplique du MJ :** Marc Delmas — « Je crois que nous avons officiellement trouvé notre premier artiste résident. »
+- **Après la scène :** Thomas a prévu une séance à **18 h**.
 
 ## Présents
 
 | Personnage | Position | Activité | Sait |
 |---|---|---|---|
-| Sujet 07 | chambre, lit | endormi après l'état altéré | tout ce qui a été dit et découvert devant lui |
-| Élise Moreau | bâtiment médical, chambre | repos, sous surveillance | sa grossesse, le dossier 07, les craintes du groupe |
-| Brahim Malime | bâtiment médical | de garde, raccompagne Élise | dossier médical d'Élise, β-hCG, PROMÉTHÉE entendu à table |
-| Adrien Vasseur | non établi | doit demander un rendez-vous à Marc | message confidentiel, architecture STATE LAB |
-| Étienne Marchal | non établi | analyse les rapports d'examens | documents PROMÉTHÉE, limites méthodologiques |
-| Marc Delmas | non établi | a accusé réception du message | l'identifiant du site, le dossier 07, le document manquant |
+| Sujet 07 | cafétéria, près des instruments | vient de terminer la performance | tout ce qui a été dit et découvert devant lui |
+| Élise Moreau | cafétéria, près d'Adrien | arrivée en retard, vient d'applaudir | sa grossesse, le dossier 07, les craintes du groupe |
+| Marc Delmas | cafétéria | parle d'un premier artiste résident | l'identifiant du site, le dossier 07, le document manquant |
+| Catherine Delmas | cafétéria | applaudit les transitions | les archives, la convention 2047, la fiche d'origine |
+| Adrien Vasseur | cafétéria, près d'Élise | profite du thé | message confidentiel, architecture STATE LAB |
+| Étienne Marchal | cafétéria | amusé par les variations | documents PROMÉTHÉE, limites méthodologiques |
+| Thomas Renaud | cafétéria | a battu le rythme ; séance à 18 h | l'évaluation martiale, le tai-chi, le potentiel du Sujet 07 |
+| Brahim Malime | cafétéria | présent au thé | dossier médical d'Élise, β-hCG, PROMÉTHÉE entendu à table |
 | Sixt | STATE LAB | observe son corpus, prépare son avatar | les trois documents et la référence 07 |
 
 ## État du Sujet 07
 
 - Apparence de 10-12 ans ; il se déclare « 10 ou 11 ans » (t. 738). Aucun souvenir autobiographique.
-- Bracelet médical « SUJET 07 — ÉVEILLÉ », constantes normales, aucune alerte cette nuit.
+- Bracelet médical « SUJET 07 — ÉVEILLÉ », constantes normales, aucune alerte à ce stade.
 - Récupération physique complète après la migration de Sixt ; séquelles : aucune connue.
 - Fatigue morale réelle : la révélation PROMÉTHÉE, l'« autorisation familiale » vide et l'hypothèse d'avoir été « recruté » pèsent plus que les faits médicaux.
-- Violon d'étude emprunté, rangé dans sa chambre, dans son étui.
+- Violon d'étude emprunté, encore près de lui après la performance ; étui, archet et colophane accessibles.
 
 ## Acquis de la journée du 21 novembre
 
@@ -112,14 +115,14 @@ prochaine_pression: réponse de l'IERSC ; expertise de la signature ; identité 
 
 ## Règles de reprise
 
-1. Reprendre à la dernière action : le Sujet 07 s'endort dans sa chambre, la nuit du 22 novembre commence, sans ellipse non annoncée.
+1. Reprendre après le tour 872, à la cafétéria, au moment où le groupe applaudit la performance ; ne pas rejouer les tours 871-872 ni la journée déjà vécue.
 2. Ne pas décider des pensées, paroles ou actions du Sujet 07.
 3. Chaque PNJ n'agit que sur ce qu'il sait.
 4. Action incertaine : annoncer compétence, difficulté, poids de réussite, tirer, assumer.
 5. Terminer sur une accroche concrète.
 6. Ne pas résoudre les fils ouverts sans indice joué ; toute révélation doit ouvrir une question.
 
-## Mise à jour — tour 872 (22/11/2058, fin d'après-midi)
+## Mise à jour — tour 872 (22/11/2058, environ 17 h)
 
 - **Lieu** : cafétéria du Consortium, thé musical avec Marc Delmas, Catherine Delmas, Adrien, Étienne, Thomas, Élise et Brahim.
 - **Acquis du matin** : l'IERSC est le porteur du projet (convention 2047) ; le Consortium n'est que partenaire d'accueil ; registre du 18/11/2058 signé « Dr Adrien Vasseur » sans authentification secondaire ; compte D. DELMAS / IERSC-ADM-0041 ; fiche IERSC-ORIG-07-2047 (naissance 14/03/2047, mineur, deux représentants légaux, autorisation familiale non jointe).

@@ -2,13 +2,13 @@
 
 **Un thriller de science-fiction en 2058. Un enfant sans mémoire. Un monde qui déraille.**
 
-Dossier de campagne issu d'une partie jouée avec ChatGPT du 24 au 27 novembre 2026.
+Dossier de campagne issu d'une partie jouée avec ChatGPT du 24 novembre au 2 décembre 2026 (872 tours).
 
 > 🎭 **Vous incarnez toujours le Sujet 07.** Jamais un autre personnage. Le sexe est choisi avant l'ouverture ; le prénom est proposé par Élise dans les premières répliques.
 
 <div align="center">
 
-![Version](https://img.shields.io/badge/version-3.1.0-blue?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-3.1.2-blue?style=for-the-badge)
 ![Langue](https://img.shields.io/badge/langue-fran%C3%A7ais-6f42c1?style=for-the-badge)
 ![Genre](https://img.shields.io/badge/genre-thriller%20SF-8a2be2?style=for-the-badge)
 ![Joueur](https://img.shields.io/badge/joueur-Sujet%2007-2ea44f?style=for-the-badge)
@@ -33,6 +33,8 @@ Une chambre blanche. Un enfant se réveille sans savoir qui il est. Autour de lu
 Le Sujet 07 devra apprendre à connaître ses capacités, choisir à qui faire confiance et décider ce qu'il veut savoir de lui-même. Les réponses existent. Elles se découvrent en jouant.
 
 *Le sexe du Sujet 07 est choisi avant l'ouverture ; son prénom lui est proposé par Élise dans les premières répliques.*
+
+> 📍 **Point de reprise.** La transcription couvre **872 tours**, jusqu'au **22 novembre 2058**. La reprise se fait **après le tour 872** : lire les tours 871-872 dans [`reprise/derniers-tours.md`](reprise/derniers-tours.md), puis reprendre sans rejouer la scène. Au dernier tour : cafétéria, thé musical, Élise vient d'arriver, le Sujet 07 vient de jouer cinq variations de la *Lettre à Élise*, et Marc parle d'un premier artiste résident.
 
 ---
 
@@ -148,7 +150,7 @@ Quand la conversation d'origine sature, ou quand vous voulez reprendre plus tard
 ```text
 Tu es le maître du jeu de la campagne « Sujet 07 », un thriller de science-fiction en 2058.
 
-La campagne est déjà en cours. Tu ne la redémarres pas : tu la reprends exactement à son point d'arrêt, le samedi 22 novembre 2058 en fin d'après-midi ; la nuit commence. Le Sujet 07 s'est endormi dans sa chambre du Consortium après l'état altéré.
+La campagne est déjà en cours. Tu ne la redémarres pas : tu la reprends exactement après le tour 872, le samedi 22 novembre 2058 en fin d'après-midi, à la cafétéria du Consortium, pendant le thé musical. Les tours 871 et 872 sont la référence : Élise vient d'arriver, le Sujet 07 vient de jouer cinq variations de la *Lettre à Élise*, et Marc parle d'un premier artiste résident. Ne rejoue pas ces deux tours.
 
 Lis d'abord ces fichiers, dans cet ordre :
 1. https://raw.githubusercontent.com/Nehwon/sujet_07/main/SPOILER/CANON-MJ.md
@@ -164,6 +166,7 @@ Lis d'abord ces fichiers, dans cet ordre :
 11. https://raw.githubusercontent.com/Nehwon/sujet_07/main/SPOILER/chaine-preuves.md
 12. https://raw.githubusercontent.com/Nehwon/sujet_07/main/worldbuilding/personnages/sujet-07.md
 13. https://raw.githubusercontent.com/Nehwon/sujet_07/main/worldbuilding/personnages/README.md
+14. https://raw.githubusercontent.com/Nehwon/sujet_07/main/reprise/derniers-tours.md
 
 Les fichiers `SPOILER/` sont les coulisses : lis-les pour maîtriser, ne les cite jamais et ne révèle jamais leur contenu au joueur.
 
@@ -183,9 +186,9 @@ Protocole de messages : `(( ))` = hors-jeu (HRP) ; `( )` = action ou demande d'i
 Si vous gardez la conversation d'origine, pas besoin de prompt de reprise :
 
 1. Lire [`skill-mj/SKILL.md`](skill-mj/SKILL.md).
-2. Lire les derniers tours de [`transcription-rp.md`](transcription-rp.md) — à partir du tour 740 environ.
+2. Lire les derniers tours de [`transcription-rp.md`](transcription-rp.md) — à partir du tour 740 environ, jusqu'au tour 872.
 3. Ouvrir [`assets/will-reference.png`](assets/will-reference.png) pour garder le Sujet 07 en tête.
-4. Reprendre la scène du thé musical, tour 872.
+4. Lire [`reprise/derniers-tours.md`](reprise/derniers-tours.md) pour les tours 871-872, puis reprendre juste après le tour 872, sans rejouer la scène.
 
 ---
 
@@ -214,7 +217,7 @@ Certains modèles n'ouvrent pas les URLs, ou refusent de le faire. Dans ce cas :
    - `worldbuilding/personnages/sujet-07.md`
 4. Collez le prompt de démarrage **sans les liens**, en disant : « Utilise les fichiers joints. »
 
-Pour une reprise, joignez plutôt `reprise/SKILL.md`, `reprise/etat-campagne.md`, `skill-mj/SKILL.md`, `SPOILER/SCENARIO.md`, `SPOILER/poids-scenario.md`, `SPOILER/chronologie-origine.md`, `SPOILER/chaine-preuves.md` et `worldbuilding/personnages/sujet-07.md`.
+Pour une reprise, joignez plutôt `reprise/SKILL.md`, `reprise/etat-campagne.md`, `reprise/derniers-tours.md`, `skill-mj/SKILL.md`, `SPOILER/SCENARIO.md`, `SPOILER/poids-scenario.md`, `SPOILER/chronologie-origine.md`, `SPOILER/chaine-preuves.md` et `worldbuilding/personnages/sujet-07.md`.
 
 ### 🧠 Le LLM oublie un fichier ou invente
 
@@ -246,11 +249,12 @@ Pour réduire au strict nécessaire :
 
 1. [`SPOILER/CANON-MJ.md`](SPOILER/CANON-MJ.md) — source courte de vérité : instant, rôles, institutions et règles.
 2. [`reprise/ETAT.md`](reprise/ETAT.md) — date, tour, commit et statut de reprise.
-3. [`skill-mj/SKILL.md`](skill-mj/SKILL.md) — narration, protocole d'ouverture et résolution des actions.
-4. [`SPOILER/SCENARIO.md`](SPOILER/SCENARIO.md) — arcs et conseils de maîtrise.
-5. [`SPOILER/poids-scenario.md`](SPOILER/poids-scenario.md) — pondérations secrètes des questions de canon.
-6. [`SPOILER/chronologie-origine.md`](SPOILER/chronologie-origine.md) — chronologie canon de l'origine.
-7. [`SPOILER/chaine-preuves.md`](SPOILER/chaine-preuves.md) — preuves et points de rupture.
+3. [`reprise/derniers-tours.md`](reprise/derniers-tours.md) — les tours 871-872, référence de reprise.
+4. [`skill-mj/SKILL.md`](skill-mj/SKILL.md) — narration, protocole d'ouverture et résolution des actions.
+5. [`SPOILER/SCENARIO.md`](SPOILER/SCENARIO.md) — arcs et conseils de maîtrise.
+6. [`SPOILER/poids-scenario.md`](SPOILER/poids-scenario.md) — pondérations secrètes des questions de canon.
+7. [`SPOILER/chronologie-origine.md`](SPOILER/chronologie-origine.md) — chronologie canon de l'origine.
+8. [`SPOILER/chaine-preuves.md`](SPOILER/chaine-preuves.md) — preuves et points de rupture.
 
 Le personnage joueur reste toujours le Sujet 07, décrit dans [`worldbuilding/personnages/sujet-07.md`](worldbuilding/personnages/sujet-07.md).
 
@@ -274,7 +278,7 @@ Le personnage joueur reste toujours le Sujet 07, décrit dans [`worldbuilding/pe
 | [`SPOILER/chronologie-origine.md`](SPOILER/chronologie-origine.md) | Chronologie canon 3.0.0 de l'origine du Sujet 07. |
 | [`SPOILER/chaine-preuves.md`](SPOILER/chaine-preuves.md) | Tableau des preuves et points de rupture de la chaîne BICS → BIRCS → IERSC → Consortium. |
 | [`LORE.md`](LORE.md) | Définitions du monde en 2058, extension proposée 2058–2068 et raccord avec Earth-2569. |
-| [`transcription-rp.md`](transcription-rp.md) | Transcription complète et nettoyée de la partie : 872 tours, du réveil du Sujet 07 à la session du 22 novembre 2058. |
+| [`transcription-rp.md`](transcription-rp.md) | Transcription complète et nettoyée de la partie : 872 tours, du réveil du Sujet 07 au thé musical du 22 novembre 2058. |
 | [`instructions-mj.md`](instructions-mj.md) | Consignes verbatim données au MJ : narration, conventions, corrections, aléatoire. |
 | [`skill-mj/SKILL.md`](skill-mj/SKILL.md) | Skill opérationnel pour reprendre la campagne ou masteriser dans le même style. |
 | [`skill-demarrage/SKILL.md`](skill-demarrage/SKILL.md) | Skill de démarrage : jouer le Sujet 07 depuis le début, protocole de messages (`(( ))`, `( )`, `(VOILE)`) et cadre sensible. |
@@ -282,6 +286,7 @@ Le personnage joueur reste toujours le Sujet 07, décrit dans [`worldbuilding/pe
 | [`reprise/SKILL.md`](reprise/SKILL.md) | Skill de reprise : continuer la campagne en cours, avec les ajustements de conduite et de monde. |
 | [`reprise/ETAT.md`](reprise/ETAT.md) | En-tête de reprise machine : date, tour, commit, sources vérifiées et statut. |
 | [`reprise/etat-campagne.md`](reprise/etat-campagne.md) | État exact de la campagne au dernier tour joué : lieu, présents, objets, savoirs, fils ouverts. |
+| [`reprise/derniers-tours.md`](reprise/derniers-tours.md) | Instantané des tours 871-872 pour reprendre après le thé musical sans recharger la transcription. |
 | [`prompts-images.md`](prompts-images.md) | Demandes et prompts de génération d'images (Qwen 2.1, Wan 2.2), avec paramètres. |
 | [`AMBIANCE.md`](AMBIANCE.md) | Images et musique facultatives : réglages, sources libres, formats de messages et banque de thèmes. |
 | [`worldbuilding/`](worldbuilding/README.md) | Base de connaissances : [personnages](worldbuilding/personnages/README.md), lieux, artefacts, concepts. |
