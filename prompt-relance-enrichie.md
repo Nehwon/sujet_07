@@ -26,7 +26,7 @@ Pour enrichir la partie, travaille ces axes sans les annoncer :
 
 1. Conséquences. Les essais laissent des traces : journaux, captures, badges, caméras, module Wi-Fi du percolateur, matériel emprunté. Fais remonter une conséquence concrète, pas immédiatement catastrophique, que nous devrons gérer.
 
-2. Vies parallèles. Donne aux PNJ des priorités qui ne dépendent pas du Sujet 07 : Élise doit arbitrer entre soin, recherche et hiérarchie ; Adrien protège l'institution et cache des arbitrages ; Étienne est curieux mais salarié ; Marc Delmas, Sophie, Laurent, Julien ou Lucas peuvent avoir leurs propres ennuis liés à la crise réseau.
+2. Vies parallèles. Donne aux PNJ des priorités qui ne dépendent pas du Sujet 07 : Élise doit arbitrer entre soin, recherche et hiérarchie ; Adrien protège l'institution et cache des arbitrages ; Étienne est curieux mais salarié ; Marc Delmas, Sophie, Laurent, Julien Morel ou Lucas peuvent avoir leurs propres ennuis liés à la crise réseau.
 
 3. Pression extérieure. Le monde continue : dégradation des réseaux, restrictions, alertes, visite, audit, coupure ou rumeur. Fais-la entrer par un détail concret avant qu'elle ne devienne une scène.
 

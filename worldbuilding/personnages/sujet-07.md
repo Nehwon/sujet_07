@@ -41,6 +41,11 @@ affiliation: aucune (sujet d'étude du Consortium)
 - La nature exacte de l'intégration et du lien avec PROMÉTHÉE.
 - L'avenir du personnage.
 
+## Savoir et voix
+
+- **Savoir** : dynamique, dépend de la partie ; l'état courant est dans `reprise/ETAT.md` ou le fichier de sauvegarde. Ne pas le figer dans cette fiche.
+- **Voix** : choisie par le joueur ; aucun tic ni tabou imposé. Cette fiche décrit le corps et les capacités, pas une personnalité canonique.
+
 ## Apparence
 
 Enfant prépubère de proportions humaines normales. Silhouette mince et athlétique, musculature étonnamment dessinée pour son âge, sans hypertrophie de culturiste. Visage juvénile, sérieux, regard attentif.
@@ -177,3 +182,13 @@ Son arc va du cobaye qui subit des examens à l'enquêteur qui décide de ce qu'
 
 - Dossier détaillé : [`../../skill-sujet-07/SKILL.md`](../../skill-sujet-07/SKILL.md).
 - Démarrage : [`../../skill-demarrage/SKILL.md`](../../skill-demarrage/SKILL.md).
+
+## Mise à jour — 22 novembre 2058
+
+- **Identité civile** : la fiche `IERSC-ORIG-07-2047` donne une date de naissance, le **14/03/2047**, un sexe administratif masculin, un statut de **mineur** et **deux représentants légaux déclarés** — mais aucun nom (t. 796).
+- Au transfert du 18/11/2058, il avait **11 ans et 8 mois**. Il se déclare lui-même « 10 ou 11 ans » (t. 810).
+- Il apprend que son dossier est lié à l'**IERSC**, porteur du projet, et que le Consortium n'était que partenaire d'accueil.
+- Il refuse de laisser accuser Adrien et défend l'hypothèse d'un bouc émissaire (t. 797-800).
+- **Examens de médecine 3e année** : 86,4 % à la première épreuve, puis **92,1 %** à la seconde (+5,7 points), avec dossiers de raisonnement (t. 838-843). Seuil personnel : progresser, pas seulement réussir.
+- Se voit proposer un **statut de jeune résident** avec allocation et avance (t. 799-800).
+- Organisation du thé diplomatique du 22/11 à 17 h et démonstration musicale (t. 854-872).

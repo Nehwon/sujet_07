@@ -33,6 +33,19 @@ Garçon de 11 ans, cheveux assez foncés (t. 102), visage que le Sujet 07 ne con
 - **Créatif.** Il envoie des dessins à sa mère (t. 115).
 - **Rassurant.** Il va bien, mais l'absence de sa mère pèse sur lui.
 
+## Savoir
+
+- **Sait** : que sa mère travaille au Consortium et qu'elle est absentée ; sa grand-mère, l'école, ses dessins et son exercice de sciences ; que le Sujet 07 a rendu l'appel vidéo possible.
+- **Ignore** : les secrets du Consortium, PROMÉTHÉE, la nature du Sujet 07, les raisons exactes de l'absence prolongée de sa mère.
+- **Veut** : revoir sa mère, partager ses dessins, être rassuré.
+- **Craint** : que sa mère ne revienne pas ; la séparation.
+- **Ment sur** : rien d'établi ; il peut cacher sa peine pour rassurer sa mère.
+
+## Voix
+
+- **Tics** : questions directes ; parle de l'école et de ses dessins ; appelle sa mère « Maman ».
+- **Tabou** : qu'on lui mente sur le retour de sa mère.
+
 ## Capacités
 
 - Aucune capacité extraordinaire établie.

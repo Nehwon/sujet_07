@@ -59,3 +59,10 @@ Index des objets, documents, dispositifs et logiciels. Modèle : [`../_templates
 | Bracelet de surveillance d'Élise | Poignet d'Élise | Constantes, nausées, historique | [Bracelet d'Élise](bracelet-elise.md) |
 | Fauteuil roulant | Local de matériel médical | Sortie d'Élise à la cafétéria | [Fauteuil roulant](fauteuil-roulant.md) |
 | SSID « will-rocks » | Zone blanche | Point d'accès Wi-Fi et relais satellite | [SSID will-rocks](ssid-will-rocks.md) |
+
+## Archives et preuves (session du 22/11/2058)
+
+| Artefact | Emplacement | Fonction | Fiche |
+|---|---|---|---|
+| Fiche IERSC-ORIG-07-2047 | Archives du Consortium | Identité civile du sujet 07, naissance 14/03/2047 | [Fiche IERSC-ORIG-07-2047](fiche-iersc-orig-07-2047.md) |
+| Registre des mouvements du 18/11/2058 | Archives du Consortium | Transfert du dossier 07 vers l'IERSC, signature contestée | [Registre des mouvements](registre-mouvements-18-11-2058.md) |

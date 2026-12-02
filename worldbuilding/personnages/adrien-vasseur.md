@@ -38,6 +38,19 @@ Homme d'une cinquantaine d'années, grand, cheveux gris soigneusement coiffés. 
 - **Socratique.** Il fait raisonner ses interlocuteurs en les interrogeant plutôt qu'en leur assénant des réponses.
 - **Détail personnel.** Il n'a pas d'animaux ; il est incapable de garder un cactus en vie.
 
+## Savoir
+
+- **Sait** : l'architecture de STATE LAB ; les accès, audits et flux ; une partie de PROMÉTHÉE et de BIO-HOST-07 ; les informations classifiées sur la crise ; la signature « Dr Adrien Vasseur » au registre et l'absence d'authentification secondaire ; le compte `D. DELMAS`.
+- **Ignore** : qui a signé en son nom ; l'origine exacte du Sujet 07 ; l'étendue complète de PROMÉTHÉE ; ce que l'IERSC est devenu.
+- **Veut** : protéger l'institution ; garder le Sujet 07 dans un cadre légal et sécurisé ; obtenir une expertise de la signature ; contrôler les accès.
+- **Craint** : un scandale, une perte de contrôle, que sa signature soit utilisée contre lui, que le Sujet 07 soit instrumentalisé.
+- **Ment sur** : il nie avoir signé le registre (t. 790-796) ; il omet aussi ce qu'il sait de PROMÉTHÉE et des informations classifiées.
+
+## Voix
+
+- **Tics** : répond par une question socratique ; pèse ses mots avec un vocabulaire de procédure ; ironie sèche, jamais insultante.
+- **Tabou** : qu'on mette sa parole en doute sans preuve.
+
 ## Capacités
 
 - Direction scientifique et administrative.
@@ -113,3 +126,10 @@ Il n'est pas un adversaire : il est un responsable pris entre la vérité scient
 - **Position sur le Sujet 07.** « Je ne vais pas te mettre à pied d'un poste que tu n'occupes pas encore » (t. 625) ; ne cautionne pas l'intrusion mais le protège ; veut « un moyen légal et sécurisé » (t. 628-629) ; envisage une clause contractuelle sur les accès non autorisés.
 - **Musique.** Guitariste autodidacte (t. 482) ; violoncelle à la technique hésitante (t. 536) ; réclame une revanche à la guitare (t. 526).
 - **Vie privée.** Prend l'ascenseur pour deux étages (t. 459) ; aucun détail familial établi.
+
+## Mise à jour — 22 novembre 2058
+
+- Une **signature manuscrite « Dr Adrien Vasseur »**, datée du **18/11/2058**, figure au registre des mouvements des archives, avec la fonction « responsable médical du transfert et de la prise en charge du sujet 07 » (t. 787-790).
+- Adrien **nie avoir signé** et affirme n'avoir jamais reçu Will ; il demande à voir l'original et une expertise de l'écriture (t. 790-796).
+- **Aucune authentification secondaire** (badge, jeton, biométrie, vidéo) n'accompagne la signature, alors que la procédure de 2058 l'exigeait ; le compte de validation est **D. DELMAS**, identifiant **IERSC-ADM-0041** (t. 796).
+- Will le défend publiquement devant Marc et Catherine : hypothèse d'une dilution de responsabilité par l'IERSC (t. 797-800).

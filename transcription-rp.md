@@ -1,11 +1,11 @@
 # Sujet 07 — Transcription du jeu de rôle
 
 > **Campagne :** « Maîtriser un jeu de rôle » — thriller de science-fiction, 2058.  
-> **Joueur :** Will, dit Sujet 07. **MJ :** ChatGPT (export du 01/12/2026, 766 tours).  
-> **Source :** export intégral `Archives/ChatGPT-Maîtriser un jeu de rôle-20261201-0838.md.xz`.  
-> **Archives :** les deux exports bruts (27/11 et 01/12/2026) sont conservés compressés dans `Archives/` ; seul ce fichier fait foi pour l'avancement.
+> **Joueur :** Will, dit Sujet 07. **MJ :** ChatGPT (export du 02/12/2026, 872 tours).  
+> **Source :** exports intégraux archivés dans `Archives/` (27/11, 01/12 et 02/12/2026).  
+> **Archives :** les exports bruts sont conservés compressés dans `Archives/` ; seul ce fichier fait foi pour l'avancement.
 
-Transcription nettoyée : les vignettes de recherche web et les indicateurs d'interface de ChatGPT ont été retirés, les images référencées sont classées dans `assets/`. Les interventions hors-jeu du joueur sont signalées comme telles. Le fichier couvre l'intégralité de la partie, du réveil de Will (tour 1) au coucher du 21 novembre 2058 (tour 766).
+Transcription nettoyée : les vignettes de recherche web et les indicateurs d'interface de ChatGPT ont été retirés, les images référencées sont classées dans `assets/`. Les interventions hors-jeu du joueur sont signalées comme telles. Le fichier couvre l'intégralité de la partie, du réveil de Will (tour 1) à la fin de la session du 1er décembre 2026 (tour 872), soit les 21 et 22 novembre 2058 in-game.
 
 ---
 
@@ -689,7 +689,7 @@ Puis la porte s'ouvre à nouveau.
 
 Une jeune femme entre, poussant un petit chariot. Elle porte une tenue médicale bleu pâle et tient un paquet de vêtements pliés.
 
-— Bonjour ! Je m'appelle Anaïs. Le docteur Moreau m'a demandé de t'apporter ça.
+— Bonjour ! Je m'appelle [Anaïs](worldbuilding/personnages/anais-perrin.md). Le docteur Moreau m'a demandé de t'apporter ça.
 
 Elle dépose les vêtements sur le lit.
 
@@ -8786,7 +8786,7 @@ Adrien choisit une table légèrement à l'écart, mais suffisamment proche de l
 
 Une dizaine de minutes plus tard, Marc apparaît à l'entrée, accompagné d'un homme d'une quarantaine d'années, vêtu d'une chemise bleu sombre et portant un badge du département des infrastructures.
 
-— Je vous présente **Julien Morel**, annonce Marc. Il travaille sur l'administration des systèmes du consortium.
+— Je vous présente **[Julien Morel](worldbuilding/personnages/julien-morel.md)**, annonce Marc. Il travaille sur l'administration des systèmes du consortium.
 
 Julien salue le groupe, visiblement sans inquiétude particulière.
 
@@ -20805,7 +20805,7 @@ Tu commences à ranger le matériel, en prenant soin de remettre chaque instrume
 
 La jeune femme sourit.
 
-— Avec plaisir ! Je m'appelle Camille, au fait. Et lui, c'est Julien.
+— Avec plaisir ! Je m'appelle [Camille](worldbuilding/personnages/camille-lefevre.md), au fait. Et lui, c'est [Nicolas](worldbuilding/personnages/nicolas-aubry.md).
 
 Adrien récupère le dernier câble et se tourne vers vous.
 
@@ -20837,7 +20837,7 @@ Adrien récupère l'étui et vérifie son contenu avant de te le tendre.
 
 — Tiens. Prends-en soin, et surtout, ne te sens pas obligé de nous donner un concert privé tous les soirs !
 
-Camille et Julien échangent un regard amusé, puis le groupe reprend tranquillement le chemin de la cafétéria.
+Camille et Nicolas échangent un regard amusé, puis le groupe reprend tranquillement le chemin de la cafétéria.
 
 ## 543. 30/11/2026 08:43:52
 
@@ -28177,13 +28177,13 @@ Il attend ton approbation avant d'envoyer quoi que ce soit.
 
 **Joueur — Will**
 
-Comment s'appelait nos groupies de l'autre jour déjà ? Camille et Julien, non ? Je crois qu'il y a de quoi faire avec les gens qui viennent manger à la cafet' le soir en espérant juste m'entendre jouer. Bizarrement, personne ne s'est jamais plaind. Tu peux demandé, Adrien, on aura beaucoup sollicité Marc aujourd'hui. Tiens on pourrais aussi aller regarder sur l'intranet les réaction sur le cours de Tai-Chi !
+Comment s'appelait nos groupies de l'autre jour déjà ? Camille et Nicolas, non ? Je crois qu'il y a de quoi faire avec les gens qui viennent manger à la cafet' le soir en espérant juste m'entendre jouer. Bizarrement, personne ne s'est jamais plaind. Tu peux demandé, Adrien, on aura beaucoup sollicité Marc aujourd'hui. Tiens on pourrais aussi aller regarder sur l'intranet les réaction sur le cours de Tai-Chi !
 
 **MJ — 01/12/2026 00:21:54**
 
 Adrien sourit à ta remarque.
 
-— Camille et Julien, oui ! Je m'en souviens. Ils étaient venus écouter ton petit concert improvisé. Et « groupies », je ne suis pas certain qu'ils apprécieraient le terme…
+— Camille et Nicolas, oui ! Je m'en souviens. Ils étaient venus écouter ton petit concert improvisé. Et « groupies », je ne suis pas certain qu'ils apprécieraient le terme…
 
 Brahim rit.
 
@@ -28347,3 +28347,3147 @@ Le sommeil finit par prendre le relais.
 
 La chambre reste silencieuse. Pour cette nuit, aucune notification ne vient interrompre ton repos.
 
+
+## 767. 01/12/2026 17:37:04
+
+**Joueur — Will**
+
+Tu es le maître du jeu de la campagne « Sujet 07 », un thriller de science-fiction en 2058.
+
+La campagne est déjà en cours. Tu ne la redémarres pas : tu la reprends exactement à son point d'arrêt, dans la nuit du vendredi 21 au samedi 22 novembre 2058, dans la chambre du Sujet 07 au Consortium, au moment où il s'endort.
+
+Lis d'abord ces fichiers, dans cet ordre :
+1. https://raw.githubusercontent.com/Nehwon/sujet_07/main/reprise/SKILL.md
+2. https://raw.githubusercontent.com/Nehwon/sujet_07/main/reprise/etat-campagne.md
+3. https://raw.githubusercontent.com/Nehwon/sujet_07/main/LORE.md
+4. https://raw.githubusercontent.com/Nehwon/sujet_07/main/skill-mj/SKILL.md
+5. https://raw.githubusercontent.com/Nehwon/sujet_07/main/SPOILER/SCENARIO.md
+6. https://raw.githubusercontent.com/Nehwon/sujet_07/main/SPOILER/poids-scenario.md
+7. https://raw.githubusercontent.com/Nehwon/sujet_07/main/worldbuilding/personnages/sujet-07.md
+8. https://raw.githubusercontent.com/Nehwon/sujet_07/main/worldbuilding/personnages/README.md
+
+Les fichiers `SPOILER/` sont les coulisses : lis-les pour maîtriser, ne les cite jamais et ne révèle jamais leur contenu au joueur.
+
+Si tu ne peux pas ouvrir un lien, dis-le et demande-moi de joindre le fichier. Ne compense jamais un fichier manquant par une invention.
+
+Applique le skill de reprise. Je suis Sujet 07 : ne me demande pas qui je veux incarner, ne rejoue pas la session zéro et ne recommence pas l'histoire.
+
+Avant d'ouvrir la scène, confirme en cinq lignes maximum : la date et le lieu, les personnes présentes ou joignables, ce que le Sujet 07 sait à ce stade et ce que chaque PNJ sait. Puis enchaîne immédiatement sur la scène, à la deuxième personne, sans résumé de la partie et sans rappeler les règles.
+
+N'ouvre pas une nouvelle intrigue : poursuis celle qui est en cours. Ne me révèle pas ce que le Sujet 07 ne sait pas encore. Ne décide jamais de ce que le Sujet 07 pense, ressent, dit ou fait.
+
+Protocole de messages : `(( ))` = hors-jeu (HRP) ; `( )` = action ou demande d'information ; `(VOILE)` = je suis mal à l'aise, arrête la scène et propose une sortie douce.
+
+**MJ — 01/12/2026 17:37:04**
+
+> **Vérifiant la cohérence**
+> Je compare la date actuelle avec la sauvegarde et je consulte les sections restantes, car le dépôt semble obsolète. Je vais privilégier la continuité récente tout en signalant explicitement les divergences au lieu d’inventer.
+> **Vérifié la cohérence**
+> **Réconciliant les sources**
+> Je retiens la continuité la plus récente : la nuit du 21 au 22 novembre, dans la chambre de Will au Consortium. L’état daté du 19 novembre est obsolète ; je m’appuie sur le scénario actualisé sans inventer d’informations supplémentaires.
+> **Cadre établi**
+> Je conserve l’ouverture pendant la nuit du vendredi 21 au samedi 22 novembre : Will dort dans sa chambre, sans notification. Je distingue soigneusement ce que chaque personnage sait, notamment concernant PROMÉTHÉE, le dossier et les échanges avec Marc.
+> **Réconcilié les sources et établi le cadre**
+> **Finalisant la vérification**
+> Je dois encore contrôler les dernières sections du dossier pour éviter une incohérence avec les règles du scénario. Ensuite, je pourrai lancer la scène en respectant le point d’arrêt, les connaissances distinctes et l’absence de notification.
+> **Finalisé la vérification**
+> **Préparant la scène**
+> J’ai vérifié les éléments nécessaires et je vais maintenant respecter la continuité nocturne, les informations connues par chacun, les disponibilités plausibles et l’absence de notification pendant la nuit.
+> **Préparant la scène**
+> Je fixe le cadre : nuit du 21 au 22 novembre, Will dort seul dans sa chambre du Consortium, sans notification. Je distingue les savoirs de chacun et garde Marc, Sixt et l’équipe accessibles seulement selon la continuité établie.
+> **Confirmant le cadre**
+> Je retiens la nuit du vendredi 21 au samedi 22 novembre, dans la chambre de Will au Consortium.
+> Will dort seul, sans notification.
+> Adrien et Étienne connaissent le dossier partagé ; Élise et Brahim n’en connaissent que les éléments entendus.
+> Marc vérifie les archives, tandis que Sixt reste limité au corpus disponible.
+> **Confirmant les repères**
+> Je retiens la nuit du vendredi 21 au samedi 22 novembre, dans la chambre de Will au Consortium. Will dort seul, sans notification. Adrien et Étienne connaissent le dossier partagé ; Élise et Brahim seulement les éléments entendus. Marc vérifie les archives, Sixt reste limité au corpus disponible.
+> **Confirmant les repères**
+> Je retiens la nuit du vendredi 21 au samedi 22 novembre, dans la chambre de Will au Consortium. Will dort seul, sans notification. Adrien et Étienne connaissent le dossier partagé ; Élise et Brahim seulement les éléments entendus. Marc vérifie les archives, Sixt reste limité au corpus disponible.
+> **Préparé la scène et confirmé le cadre et les repères**
+
+**Repères de reprise**
+
+- **Nuit du vendredi 21 au samedi 22 novembre 2058** - dans ta chambre, au Consortium de Saint-Laurent-de-Mure.
+- Tu es seul et tu viens de t'endormir. Adrien et Étienne sont dans l'établissement ; Élise est au secteur médical, accompagnée par Brahim. Marc et Sixt restent joignables.
+- Tu connais les trois documents PROMÉTHÉE, la mention « sujet recruté », la référence au site extérieur et l'absence du document sur ton origine ; tu sais aussi que la rubrique d'autorisation familiale est vide dans la copie consultée.
+- Adrien connaît les éléments partagés et conserve des informations classifiées ; Étienne connaît les relevés et leurs limites ; Élise connaît le dossier 07 et ta situation ; Brahim connaît le dossier médical d'Élise et a entendu parler de PROMÉTHÉE.
+- Marc a reçu votre demande confidentielle et annoncé une vérification ; Sixt connaît le corpus et les données qui lui ont été transmises, sans pouvoir vérifier au-delà.
+
+**Note de concordance :** `etat-campagne.md` correspond encore au 19 novembre et à l'ancienne scène du laboratoire ; `SCENARIO.md`, mis à jour le 1er décembre, couvre les événements jusqu'au tour 766 et confirme la séquence plus récente. Je retiens donc le point d'arrêt que tu viens de fixer. [[GitHub](https://raw.githubusercontent.com/Nehwon/sujet_07/main/reprise/etat-campagne.md?utm_source=chatgpt.com); [GitHub](https://raw.githubusercontent.com/Nehwon/sujet_07/main/SPOILER/SCENARIO.md?utm_source=chatgpt.com)]
+
+---
+
+La chambre est plongée dans la pénombre. La tablette repose à proximité du lit, avec les partitions et les paroles enregistrées au cours de la soirée. Ton violon est rangé dans son étui.
+
+Les derniers rapprochements de la journée se défont progressivement. Les fragments de PROMÉTHÉE, les examens médicaux, les séquences de NIGHT WATCH et les observations sur tes propres capacités ne forment plus une réflexion suivie. Le passage entre veille et sommeil devient indistinct.
+
+La nuit s'écoule.
+
+Aucune alerte ne vient interrompre ton repos. Aucun message de Marc, aucune sollicitation de Sixt. Les systèmes du bâtiment poursuivent leur fonctionnement ordinaire, avec leurs ventilations, leurs relais et leurs petites variations de bruit électrique.
+
+Quand la lumière du matin atteint le bord des rideaux, un signal discret vient de ton terminal.
+
+Un message d'Adrien, horodaté **08 h 17** :
+
+« Bonjour Will. Marc m'a répondu. Il souhaite nous recevoir ce matin au sujet de notre demande. Je passerai te voir après le petit-déjeuner pour qu'on y aille ensemble. Rien d'autre pour le moment. »
+
+Le message ne contient ni pièce jointe ni précision sur ce que Marc a pu retrouver.
+
+Le terminal reste silencieux. Le rendez-vous est désormais confirmé, mais la nature de ce que Marc souhaite vous dire demeure inconnue.
+
+## 768. 01/12/2026 17:42:00
+
+**Joueur *(hors-jeu)***
+
+(( dans mon cas de joueur, je t'autorise à aborder des thèmes sombres et / ou violents, je sais que je peux t'indiquer de revenir en arrière si je le souhaite en invoquant le voile. Je suis rôliste depuis 40 ans, je sais faire la part des choses entre l'histoire et la réalité ! ))
+
+**MJ — 01/12/2026 17:42:00**
+
+(( Bien reçu. Je prends cette autorisation en compte pour la campagne.
+
+Je ne vais donc pas édulcorer artificiellement les événements : les menaces, la violence, les conséquences physiques et psychologiques, les situations moralement difficiles ou les révélations dérangeantes pourront faire partie du récit lorsqu'elles sont justifiées par l'histoire.
+
+Je respecterai bien sûr le protocole `(VOILE)` : arrêt immédiat de la scène, sans discussion ni justification exigée, puis proposition d'une sortie douce.
+
+Et surtout, je continuerai à respecter ton autonomie de joueur : je décris le monde et les PNJ, mais je ne décide jamais de tes réactions ni de tes actes.))
+
+## 769. 01/12/2026 21:36:39
+
+**Joueur — Will**
+
+comme chaque matin, je passe mes vêtements de sports et regarde par la fenêtre, pour avoir une idée du temps.
+
+**MJ — 01/12/2026 21:36:39**
+
+La lumière du matin filtre à travers les rideaux. Tu enfiles tes vêtements de sport, puis t'approches de la fenêtre.
+
+Dehors, le ciel est couvert. Une couche de nuages gris laisse passer une lumière froide et diffuse. Les arbres du parc bougent légèrement sous une brise régulière. Le sol semble encore humide de la pluie tombée pendant la nuit, mais aucune précipitation n'est visible pour le moment.
+
+La température paraît fraîche, sans être glaciale. Une matinée plutôt adaptée au parkour, à condition de tenir compte des surfaces encore glissantes.
+
+Au loin, le Consortium commence à s'animer : quelques membres du personnel traversent les allées, d'autres rejoignent les bâtiments.
+
+Ton terminal affiche toujours le message d'Adrien. Rien de nouveau depuis 08 h 17.
+
+## 770. 01/12/2026 21:41:21
+
+**Joueur — Will**
+
+je vais faire mes 4 tours acrobatiques de jardin en prenant bien compte de l'humidité, je ne souhaite pas prendre plus de risques que nécessaire. je termine évidemment pas un sprint et un tour à plat pour faire redescendre mon cardio. puis je rejoins le jardin intérieur pour pratiquer mes mouvements d'arts martiaux au sec. une fois lentement comme au Tai-Chi puis une fois à vitesse de combat.
+
+**MJ — 01/12/2026 21:41:21**
+
+Le jardin extérieur est encore humide, et tu adaptes ton parcours en conséquence.
+
+Tu commences tranquillement, en vérifiant les appuis et les surfaces avant chaque passage. Sur les éléments en bois et les zones métalliques, tu réduis les prises d'élan et privilégies les trajectoires que tu connais bien. Tu renonces à quelques figures qui demanderaient trop d'adhérence : inutile de transformer l'entraînement en prise de risque.
+
+Les quatre tours s'enchaînent sans incident. Tu termines par ton sprint, puis un tour à plat à allure décroissante pour laisser ton rythme cardiaque revenir progressivement à la normale.
+
+Tu rejoins ensuite le jardin intérieur, où le sol est sec.
+
+Tu commences tes mouvements d'arts martiaux très lentement. Les déplacements sont fluides, les changements d'appui mesurés. Tu enchaînes les postures, les esquives, les contrôles de bras et les mouvements circulaires dans une continuité proche du Tai-Chi.
+
+Puis tu recommences à vitesse de combat.
+
+Les mêmes enchaînements prennent une autre dimension : accélérations, changements d'angle, feintes, contrôles et projections simulées. Tu conserves la précision des gestes sans chercher à frapper ni à provoquer de contact violent.
+
+Au terme de la seconde séquence, le jardin est toujours calme.
+
+Thomas apparaît à l'entrée, son café à la main. Il a visiblement observé une partie de ton entraînement.
+
+— Bonjour Will. Je vois que tu as déjà commencé ta journée. Tu as adapté ton parcours à l'humidité, cette fois ?
+
+Il jette un regard vers l'espace où tu viens de pratiquer tes enchaînements.
+
+— Et tu as encore travaillé les deux vitesses. J'aimerais bien qu'on reprenne ça ensemble un de ces jours. Il y a quelques détails de contrôle que je voudrais te montrer.
+
+## 771. 01/12/2026 21:44:19
+
+**Joueur — Will**
+
+bonjour Thomas, je suis désolé, mais aujourd'hui j'ai rendez-vous avec le directeur. Je ne vais pas avoir le temps ce matin... (je laisse un silence) mais suivant ton planning, en fin de journée...
+
+**MJ — 01/12/2026 21:44:19**
+
+Thomas sourit en entendant ta proposition.
+
+— Ah, le directeur ! Je ne vais pas te retenir alors. J'imagine que ce rendez-vous concerne les découvertes de Sixt ?
+
+Il boit une gorgée de café, puis réfléchit à son planning.
+
+— En fin de journée, ça devrait être possible. J'ai une séance avec quelques membres du personnel en milieu d'après-midi, mais je peux te réserver un créneau vers 17 h 30.
+
+Il désigne le jardin intérieur.
+
+— On pourrait reprendre le travail sur les contrôles et les changements d'appuis. Je voudrais notamment te montrer comment conserver ton équilibre lorsque ton adversaire modifie brusquement sa trajectoire. Pas besoin de faire un combat complet.
+
+Puis il ajoute avec un sourire :
+
+— Et cette fois, je te promets de ne pas me laisser projeter aussi facilement que l'autre jour !
+
+Il te salue et te laisse terminer ta matinée.
+
+Ton terminal est toujours disponible pour consulter le message d'Adrien. Marc vous attend quelque part dans la matinée.
+
+## 772. 01/12/2026 21:47:36
+
+**Joueur — Will**
+
+je retourne à ma chambre et prendre une douche. je mets des vêtements convenable pour un rendez-vous professionnel et je me dirige vers la cafétéria pour le petit déjeuner. j'envoie un message à Adrien pour lui dire que je suis prêt et où il peut me retrouver.
+
+**MJ — 01/12/2026 21:47:36**
+
+Tu retournes dans ta chambre et prends une douche. Après l'entraînement, l'eau chaude détend progressivement tes muscles.
+
+Tu choisis ensuite une tenue sobre et soignée, adaptée à un rendez-vous professionnel : pantalon sombre, chemise propre et chaussures convenables. Tu vérifies rapidement ton apparence avant de quitter la chambre.
+
+Sur le chemin de la cafétéria, tu envoies un message à Adrien :
+
+« Je suis prêt. Je prends mon petit-déjeuner à la cafétéria. Tu peux m'y retrouver. »
+
+La cafétéria est déjà assez animée. Sophie est derrière son comptoir et prépare les boissons chaudes.
+
+— Bonjour Will ! Comme d'habitude ?
+
+Elle te laisse choisir ton petit-déjeuner.
+
+Quelques minutes plus tard, ton terminal vibre.
+
+**Adrien :** « J'arrive. Garde-moi une place. J'ai quelques informations pratiques à te donner avant qu'on retrouve Marc. »
+
+Il ne précise pas davantage.
+
+À travers les grandes baies vitrées, le ciel reste gris et la lumière matinale froide. La journée commence.
+
+## 773. 01/12/2026 21:50:38
+
+**Joueur — Will**
+
+je m'installe à une table pas trop proche de l'entrée un peu en retrait de la foule. je suppose que les propos d'Adrien n'ont pas de raison d'être trop public. pendant que je l'attends, je commence à potasser ma troisième année de médecine.
+
+**MJ — 01/12/2026 21:50:38**
+
+Tu choisis une table légèrement à l'écart, suffisamment éloignée de l'entrée pour ne pas être dérangé par les passages, tout en gardant une bonne visibilité sur la salle.
+
+Tu installes ton plateau, sors ta tablette et reprends tes supports de troisième année de médecine.
+
+Le programme est vaste : physiopathologie, pharmacologie, sémiologie et raisonnement clinique. Tu reprends là où tu t'étais arrêté, en confrontant les mécanismes théoriques aux manifestations cliniques et aux diagnostics différentiels.
+
+La cafétéria continue de vivre autour de toi. Quelques personnes te saluent en passant, mais personne ne vient interrompre ton travail.
+
+Après une vingtaine de minutes, Adrien arrive avec son plateau. Il repère ta table et te rejoint.
+
+Il pose son café, jette un coup d'œil à tes documents.
+
+— Déjà dans les études ? Tu ne perds décidément pas de temps.
+
+Il s'installe, puis baisse légèrement la voix.
+
+— Avant de retrouver Marc, je voudrais te prévenir d'une chose. Il a demandé que notre entretien se déroule dans son bureau, avec un seul autre participant : la responsable des archives institutionnelles. Il n'a pas précisé pourquoi.
+
+Il prend une gorgée de café.
+
+— Et il a insisté pour que nous venions tous les deux, sans Étienne ni Sixt. Je ne sais pas encore ce qu'il compte nous montrer.
+
+Il te laisse poursuivre ton petit-déjeuner, sans ajouter de spéculation.
+
+## 774. 01/12/2026 21:52:41
+
+**Joueur — Will**
+
+Je suis un peu anxieux, heureusement que j'ai eu mon shoot d'adrénaline.
+
+**MJ — 01/12/2026 21:52:41**
+
+Adrien relève les yeux de sa tasse. Un léger sourire lui vient, mais il ne se moque pas.
+
+— Ton « shoot d'adrénaline », c'était le parcours de ce matin ? Je reconnais que tu as choisi une méthode assez énergique pour te préparer à une réunion avec Marc.
+
+Il pose sa tasse et baisse un peu la voix.
+
+— Plus sérieusement, je comprends. La présence du responsable des archives change la nature de cette rencontre. Ça ressemble moins à une simple discussion qu'à la présentation de documents importants.
+
+Il marque une pause.
+
+— Je ne sais pas ce qu'il va nous montrer. Mais tu ne seras pas seul. Je serai là, et tu n'as aucune obligation de répondre immédiatement à quoi que ce soit. On peut écouter, demander des précisions et prendre le temps de comprendre.
+
+Son regard revient vers ton petit-déjeuner.
+
+— Et pour l'instant, termine tranquillement. Marc peut attendre quelques minutes.
+
+## 775. 01/12/2026 21:54:32
+
+**Joueur — Will**
+
+il a beau dire ce qu'il veut. Sixt ne sera pas très loin. je tapote ma tempe pour ponctuer le sous-entendu.
+
+**MJ — 01/12/2026 21:54:32**
+
+Adrien suit ton geste des yeux. Son sourire s'élargit légèrement.
+
+— Ah, oui. J'avais presque oublié que nous avions un sixième membre officieux dans cette réunion.
+
+Il jette un bref regard autour de vous, puis reprend à voix basse :
+
+— Sixt ne sera peut-être pas dans la pièce, mais il pourra au moins rester disponible sur ton terminal. Et si Marc nous présente des documents, nous pourrons lui demander de vérifier les références, les dates ou les incohérences. À condition, évidemment, de ne pas transformer la réunion en interrogatoire technique.
+
+Il reprend son café.
+
+— Je suppose que tu as déjà prévu de lui demander de garder une oreille attentive ?
+
+Il ne pousse pas la question. Il attend ta réponse, laissant le petit-déjeuner reprendre son cours.
+
+## 776. 01/12/2026 21:55:53
+
+**Joueur — Will**
+
+je ne compte pas le faire intervenir comme nous en avons l'habitude, mais il sera avec moi dans ma tête.
+
+**MJ — 01/12/2026 21:55:53**
+
+Adrien acquiesce lentement. Il comprend la distinction et son expression devient plus sérieuse.
+
+— D'accord. Pas de canal ouvert, pas d'intervention audible. Simplement Sixt présent, comme un repère intérieur.
+
+Il réfléchit un instant avant d'ajouter :
+
+— Je ne sais pas exactement comment tu vis cette présence, ni ce qu'elle représente pour toi. Mais je comprends que ça puisse te rassurer de ne pas avoir à affronter cette réunion sans ce lien.
+
+Il boit une gorgée de café.
+
+— De mon côté, je serai attentif à ce que Marc dit… et surtout à ce qu'il ne dit pas.
+
+Il consulte brièvement l'heure.
+
+— On a encore un peu de marge. Prends ton temps.
+
+## 777. 01/12/2026 21:56:46
+
+**Joueur — Will**
+
+(je contacte Sixt.)
+
+**MJ — 01/12/2026 21:56:46**
+
+Le contact s'établit sans manifestation extérieure. La présence familière de Sixt se dessine dans ton espace mental, sans voix diffusée ni interface projetée.
+
+— **Bonjour, Will.** Mes six instances sont opérationnelles. Je constate que tu me contactes depuis la cafétéria. Souhaites-tu échanger quelques informations avant ton rendez-vous avec Marc ?
+
+Adrien continue tranquillement son café. Il ne peut pas entendre cet échange.
+
+## 778. 01/12/2026 21:58:44
+
+**Joueur — Will**
+
+j'aimerais te garder connecter pendants notre entretien et te partager ma vision et mon ouïe. tu pourras me parler mais je serai le seul à t'entendre. c'est possible pour vous ?
+
+**MJ — 01/12/2026 21:58:44**
+
+Sixt prend quelques instants avant de répondre. Sa réponse arrive directement dans ton espace mental, sans passer par le terminal.
+
+— **C'est techniquement possible, Will. Sous certaines conditions.**
+
+— Je peux maintenir une liaison avec ton interface sensorielle et recevoir les flux visuels et auditifs que tu choisis de me transmettre. Je pourrai analyser ce que tu vois et entends, puis te communiquer mes observations par le canal mental que nous utilisons déjà. Cette communication restera privée : les personnes présentes ne pourront ni m'entendre ni percevoir mes réponses.
+
+Une courte pause.
+
+— Il y a toutefois trois points à distinguer. La transmission de tes perceptions, leur traitement en temps réel et la restitution de mes réponses. Je peux gérer les trois, mais je ne peux pas garantir une latence nulle. Je devrai également limiter mes interventions pour ne pas saturer ton attention.
+
+Puis Sixt précise :
+
+— **Je te propose un mode discret** : je reste silencieux tant que tu ne me sollicites pas, sauf si je détecte une information manifestement importante ou une incohérence majeure. Tu peux aussi me demander une analyse ponctuelle sans que cela soit perceptible de l'extérieur.
+
+Sa présence semble se faire un peu plus attentive.
+
+— Une dernière question, Will : souhaites-tu que je conserve un enregistrement de ce que je perçois pendant l'entretien, ou préfères-tu que je traite les flux uniquement en mémoire temporaire, sans rien conserver ?
+
+## 779. 01/12/2026 22:00:31
+
+**Joueur — Will**
+
+tu peux garder des preuves, ce serait même une bonne idée.
+
+**MJ — 01/12/2026 22:00:31**
+
+La réponse de Sixt arrive après un bref silence.
+
+— Compris. Je vais conserver les flux visuels et auditifs reçus pendant l'entretien, avec leurs horodatages, dans un dossier distinct. Je conserverai également les analyses et les éventuelles observations, en les séparant des données brutes.
+
+— Je veillerai à préserver leur intégrité : aucune modification des enregistrements originaux, empreintes numériques, chronologie et traçabilité des traitements. Cela permettra de distinguer précisément ce qui a été dit, ce que j'ai observé et ce que j'en ai déduit.
+
+Une pause, puis il ajoute :
+
+— Je te signale toutefois un point important : ces enregistrements pourront contenir des informations confidentielles concernant les personnes présentes. Je les isolerai et ne les diffuserai pas sans ton accord.
+
+Sa présence se stabilise.
+
+— La liaison est prête. Je resterai discret. Tu gardes le contrôle de l'entretien, Will.
+
+## 780. 01/12/2026 22:01:35
+
+**Joueur — Will**
+
+merci, Sixt.
+
+**MJ — 01/12/2026 22:01:35**
+
+— Je suis là, Will. Bonne chance pour l'entretien. Je resterai attentif, sans interférer.
+
+La présence de Sixt demeure discrète, en arrière-plan de ta conscience.
+
+Adrien termine son café, puis consulte l'heure.
+
+— Alors, prêt ? On peut rejoindre le bureau de Marc quand tu le souhaites.
+
+## 781. 01/12/2026 22:02:13
+
+**Joueur — Will**
+
+allons y, nous sommes prêt
+
+**MJ — 01/12/2026 22:02:13**
+
+Adrien termine son café, rassemble ses affaires et se lève.
+
+— Très bien. Allons-y.
+
+Vous quittez la cafétéria ensemble. Le trajet jusqu'au bureau de Marc se déroule sans précipitation. Dans les couloirs, quelques membres du personnel vous saluent. Adrien répond sobrement, sans évoquer la raison de votre déplacement.
+
+La présence de Sixt reste discrète. La liaison sensorielle est active ; il reçoit les images et les sons de ton environnement, sans intervenir.
+
+Arrivés devant le bureau de direction, Adrien frappe deux fois.
+
+— Entrez !
+
+Marc est derrière son bureau. À sa droite se tient une femme d'une cinquantaine d'années, cheveux gris attachés, lunettes fines, vêtue d'un tailleur sobre. Devant elle, une mallette documentaire rigide est posée sur une petite table.
+
+Marc se lève.
+
+— Adrien. Will. Merci d'être venus.
+
+Il désigne la femme.
+
+— Je vous présente Madame Delmas, responsable des archives institutionnelles.
+
+Elle incline légèrement la tête.
+
+— Bonjour, Adrien. Bonjour, Will.
+
+Marc referme la porte derrière vous, puis indique deux sièges face à son bureau.
+
+— Installez-vous. Ce que nous allons examiner est suffisamment sensible pour que je préfère éviter toute circulation inutile de documents.
+
+Madame Delmas pose une main sur la mallette, sans encore l'ouvrir.
+
+— Monsieur le directeur m'a demandé de vérifier plusieurs références que vous avez signalées. J'ai retrouvé des éléments dans les archives historiques, mais aussi quelque chose qui n'aurait jamais dû être classé dans le fonds courant.
+
+Marc reprend la parole :
+
+— Avant de vous montrer quoi que ce soit, je veux être clair : je ne connais pas encore toute l'histoire. En revanche, je crois que nous avons enfin une piste documentaire sérieuse sur l'origine du dossier 07.
+
+Il regarde brièvement Will, puis Adrien.
+
+— Et je pense que vous avez le droit de savoir ce que nous avons retrouvé.
+
+## 782. 01/12/2026 22:04:28
+
+**Joueur — Will**
+
+je salut la femme en me demandant où j'ai déjà entendu son nom de famille.
+
+**MJ — 01/12/2026 22:04:28**
+
+Madame Delmas te rend ton salut avec un sourire courtois.
+
+— Bonjour, Will. Je suis ravie de faire votre connaissance.
+
+Elle ne semble pas remarquer ton hésitation, mais Adrien, lui, tourne brièvement la tête vers toi. Il a peut-être remarqué que son nom t'évoquait quelque chose.
+
+— Nous nous sommes déjà croisés ? demande-t-elle avec simplicité.
+
+Marc reste silencieux, une main posée sur le dossier de son fauteuil. La mallette documentaire attend toujours sur la table.
+
+Dans ton espace mental, Sixt intervient à voix basse :
+
+— **Je note le nom : Delmas. Je peux vérifier s'il apparaît dans les documents que nous avons déjà consultés, si tu le souhaites.**
+
+## 783. 01/12/2026 22:05:54
+
+**Joueur — Will**
+
+je ne sais pas, un homonyme peut être. merci de votre travail, toujours est-il !
+
+**MJ — 01/12/2026 22:05:54**
+
+Madame Delmas incline légèrement la tête, visiblement sensible à tes remerciements.
+
+— Je vous en prie, Will. Je sais que ces recherches ne sont pas anodines pour vous. J'ai simplement essayé de retrouver les éléments tels qu'ils existent dans nos archives, sans interprétation prématurée.
+
+Elle échange un bref regard avec Marc, puis ouvre enfin la mallette.
+
+À l'intérieur se trouvent plusieurs chemises cartonnées, des pochettes de conservation et un petit support de stockage scellé.
+
+— J'ai retrouvé trois ensembles documentaires, explique-t-elle. Le premier concerne une convention de recherche extérieure. Le deuxième est un registre de mouvements de dossiers. Et le troisième…
+
+Elle marque une pause, sort une chemise portant une étiquette ancienne et la pose devant elle.
+
+— …est un dossier nominatif qui n'aurait jamais dû se trouver dans les archives du Consortium.
+
+Adrien se redresse légèrement.
+
+Marc intervient :
+
+— Madame Delmas, je vous laisse présenter les documents dans leur ordre de découverte. Et préciser ce qui est authentifié, ce qui ne l'est pas encore.
+
+— Bien entendu.
+
+Elle ouvre la première chemise.
+
+— Commençons par la convention. Elle date de 2047. Le programme PROMÉTHÉE n'y apparaît pas sous ce nom, mais sous une désignation administrative différente : **projet de recherche sur les architectures cognitives hybrides**.
+
+Dans ton espace mental, Sixt réagit immédiatement, sans interrompre la présentation :
+
+— **Cette désignation correspond au domaine décrit dans la spécification 4.7. Je la consigne comme une correspondance documentaire, pas encore comme une preuve d'identité du programme.**
+
+## 784. 01/12/2026 22:09:37
+
+**Joueur — Will**
+
+(dans le canal avec Sixt) parfait, merci ! (à haute voix) Nous avons déjà croisé cette dénomination dans une spécification de PROMETHEE, la 4.7.
+
+**MJ — 01/12/2026 22:09:37**
+
+Madame Delmas acquiesce et fait glisser une feuille vers vous.
+
+— C'est précisément ce qui m'a permis de faire le rapprochement. La convention ne mentionne pas PROMÉTHÉE, mais son objet est suffisamment proche pour justifier une vérification approfondie.
+
+Elle pose l'index sur un paragraphe.
+
+— Regardez ici : *« Développement et expérimentation d'une architecture de synchronisation adaptative entre systèmes cognitifs biologiques et processus numériques distribués. »*
+
+Adrien se penche pour lire.
+
+— C'est pratiquement la description fonctionnelle de la version 4.7.
+
+— Oui, répond-elle. Mais la convention nous apprend autre chose. Le Consortium n'était pas le porteur du projet. Il était désigné comme **partenaire d'accueil clinique et de suivi expérimental**.
+
+Marc intervient :
+
+— C'est une distinction importante. Nous n'étions pas censés concevoir l'architecture ni diriger le programme.
+
+Madame Delmas tourne la page.
+
+— Le porteur administratif était une structure extérieure : **Institut européen de recherche sur les systèmes cognitifs — IERSC**. La convention désigne également un site expérimental distinct, situé hors du Consortium.
+
+Elle pose alors un doigt sur une ligne.
+
+— Et voici le point qui m'a conduite au registre des mouvements : le responsable scientifique du programme était une certaine **docteure Delmas**.
+
+Un silence s'installe.
+
+La femme relève les yeux.
+
+— C'est mon nom, en effet. Mais je tiens à préciser que je ne suis pas cette personne. Il s'agit d'une homonyme. Je n'étais pas encore employée par le Consortium à cette époque.
+
+Dans ton espace mental, Sixt intervient :
+
+— **Correspondance notable : le nom Delmas apparaît dans la convention de 2047 comme responsable scientifique. Je ne peux pas établir de lien personnel avec la responsable actuelle des archives.**
+
+Adrien regarde Madame Delmas.
+
+— Vous connaissiez cette convention avant nos recherches ?
+
+— Non. Je l'ai découverte hier en suivant les références que Marc m'a transmises. Et c'est justement pour cela que j'ai poursuivi jusqu'au registre des mouvements. Le document suivant pourrait expliquer pourquoi cette convention a disparu du fonds courant.
+
+## 785. 01/12/2026 22:11:46
+
+**Joueur — Will**
+
+je la regarde avec impatience.
+
+**MJ — 01/12/2026 22:11:46**
+
+Madame Delmas remarque ton regard et ne te fait pas attendre davantage.
+
+Elle sort de la mallette un registre relié, dont la couverture porte plusieurs étiquettes d'archivage successives. Elle l'ouvre à une page marquée d'un signet.
+
+— Voici le registre des mouvements. Il indique que, le **18 novembre 2058**, un dossier portant la référence **07** a été transféré depuis le site expérimental vers une unité de conservation externe.
+
+Adrien se redresse.
+
+— Le jour où Will a été retrouvé ?
+
+— Exactement. Mais ce n'est pas tout.
+
+Elle tourne le registre vers vous.
+
+— Le transfert est enregistré comme un retour de matériel documentaire et biologique. Le dossier 07 figure dans les deux catégories. La destination est codée, mais le code correspond à l'IERSC.
+
+Adrien fronce les sourcils.
+
+— Biologique ? Vous voulez dire qu'un dossier médical a été transféré avec du matériel biologique ?
+
+— C'est ce que le registre indique. Je ne peux pas affirmer que des échantillons physiques ont effectivement été déplacés : il faudrait retrouver le bordereau détaillé.
+
+Marc intervient, d'une voix grave :
+
+— Et c'est là que nous avons un problème. Le Consortium n'a aucune trace d'une réception officielle de ce transfert. Pourtant, le registre porte le cachet de notre établissement.
+
+Madame Delmas sort une dernière feuille, pliée en deux.
+
+— J'ai aussi retrouvé le numéro d'une pièce jointe au transfert. Son intitulé est : **« Origine et statut du sujet avant intégration — Sujet 07 »**.
+
+Dans ton espace mental, Sixt réagit aussitôt :
+
+— **C'est la référence que nous cherchions. Le titre correspond exactement au document manquant. Il faut obtenir la pièce elle-même et vérifier son authenticité.**
+
+Madame Delmas garde la feuille devant elle.
+
+— Je n'ai pas encore retrouvé cette pièce jointe. Mais j'ai identifié l'endroit où elle a été enregistrée. Et surtout, le nom de la personne qui a validé son transfert.
+
+## 786. 01/12/2026 22:14:33
+
+**Joueur — Will**
+
+vous dites que vous n'avez aucune trace du matériel biologique... en dehors de mon admission !
+
+**MJ — 01/12/2026 22:14:33**
+
+Madame Delmas ne répond pas immédiatement. Elle relit la ligne du registre, puis relève les yeux vers toi.
+
+— C'est une remarque tout à fait pertinente. Votre admission constitue effectivement une trace de prise en charge médicale. Mais ce n'est pas la même chose qu'une réception officielle du matériel biologique mentionné dans ce transfert.
+
+Adrien intervient :
+
+— Autrement dit, le Consortium a bien enregistré l'arrivée de Will, mais pas celle d'échantillons ou de prélèvements associés au dossier 07 ?
+
+— C'est exact, répond-elle. Votre dossier médical d'admission existe. En revanche, je n'ai retrouvé ni bordereau de réception biologique, ni inventaire d'échantillons, ni chaîne de conservation associée à ce transfert.
+
+Marc croise les mains sur son bureau.
+
+— Ce qui signifie que nous avons une discordance entre le registre de départ et nos archives de réception. Nous devons comprendre si le matériel n'est jamais arrivé, s'il a été réceptionné sous une autre référence, ou si les documents ont été volontairement séparés.
+
+Dans ton espace mental, Sixt intervient :
+
+— **Attention à la distinction : ton admission prouve ta présence au Consortium à cette date, pas la réception d'un matériel biologique distinct. Le registre laisse cependant supposer que ton dossier et du matériel biologique étaient associés au même transfert.**
+
+Madame Delmas ajoute :
+
+— Et c'est précisément pour cela que je voulais que vous soyez présents. Le registre désigne le valideur du transfert. Son identité pourrait nous permettre de comprendre ce qui s'est réellement passé.
+
+## 787. 01/12/2026 22:16:16
+
+**Joueur — Will**
+
+oui, sauf si ce matériel biologique *c'est moi*!
+
+**MJ — 01/12/2026 22:16:16**
+
+Le silence qui suit est plus lourd que les précédents.
+
+Madame Delmas baisse les yeux vers le registre. Elle reprend la ligne du doigt, comme si elle la découvrait sous un nouvel angle.
+
+— Oui. C'est une possibilité que nous n'avons pas suffisamment considérée.
+
+Adrien se tourne vers Marc.
+
+— Le libellé « matériel biologique » pourrait désigner le sujet lui-même, et pas nécessairement des échantillons séparés.
+
+Marc acquiesce lentement.
+
+— Si le transfert concernait une personne, alors l'absence de bordereau de réception biologique ne serait plus une simple anomalie d'inventaire. Il faudrait chercher une trace de transfert de responsabilité, de prise en charge et d'admission.
+
+Madame Delmas ouvre une autre section du registre.
+
+— Il y a justement deux champs distincts : « éléments biologiques associés » et « sujet concerné ». Pour le dossier 07, le second champ est renseigné. Le premier ne l'est pas.
+
+Elle tourne le document vers vous.
+
+— La mention exacte est : **« Sujet 07 — transfert physique sous responsabilité du destinataire. »**
+
+Adrien se fige un instant.
+
+Dans ton espace mental, Sixt intervient, avec une prudence inhabituelle :
+
+— **Cette formulation renforce ton hypothèse. Elle indique que le sujet lui-même a fait l'objet d'un transfert physique. Elle ne permet pas encore de déterminer dans quelles conditions, ni si tu étais conscient ou accompagné.**
+
+Madame Delmas poursuit :
+
+— Et le destinataire n'est pas le Consortium en tant qu'établissement. C'est une personne physique, dont la signature figure sur le registre.
+
+Elle pose la main sur la page suivante, sans encore la tourner.
+
+— C'est le nom que je voulais vous montrer.
+
+## 788. 01/12/2026 22:17:42
+
+**Joueur — Will**
+
+je fixe la signature.
+
+**MJ — 01/12/2026 22:17:42**
+
+Madame Delmas tourne lentement la page vers toi.
+
+La signature est manuscrite, tracée à l'encre noire. Elle est accompagnée d'un nom parfaitement lisible :
+
+**Dr. Adrien Vasseur.**
+
+À côté figurent une date — **18 novembre 2058** — et une fonction : *responsable médical du transfert et de la prise en charge du sujet 07*.
+
+Adrien ne bouge plus.
+
+Son regard passe de la signature au document, puis revient sur son propre nom. Il se penche pour examiner le paraphe, comme s'il cherchait un détail qui lui permettrait de le rejeter.
+
+— Ce n'est pas possible…
+
+Marc ne dit rien. Madame Delmas garde les mains posées sur le registre.
+
+Dans ton espace mental, Sixt intervient immédiatement :
+
+— **La signature porte le nom d'Adrien Vasseur. Je ne peux pas encore en authentifier l'auteur à partir de cette seule reproduction. Il faut comparer avec des signatures de référence et examiner le document original.**
+
+Adrien finit par relever la tête.
+
+— Je n'ai jamais signé de transfert concernant Will. Je ne l'ai jamais reçu d'un site extérieur. Et je n'étais même pas informé de l'existence de PROMÉTHÉE avant nos recherches.
+
+Sa voix reste maîtrisée, mais son visage s'est fermé.
+
+— Marc… tu savais que mon nom apparaissait dans ce dossier ?
+
+## 789. 01/12/2026 22:20:05
+
+**Joueur — Will**
+
+Je fixe Adrien. (à Sixt) peux-tu m'en dire plus sur les réactions d'Adrien ?
+
+**MJ — 01/12/2026 22:20:05**
+
+La réponse de Sixt arrive dans ton espace mental, tandis que ton regard reste posé sur Adrien.
+
+— **Je peux te décrire ses réactions observables, mais pas déterminer avec certitude ce qu'il ressent ni conclure à partir de son seul comportement.**
+
+— Au moment où il a découvert la signature, plusieurs changements sont apparus :
+
+— Il s'est immobilisé brusquement. Son regard s'est fixé sur le document, puis a effectué un aller-retour entre la signature et son nom. Il s'est ensuite penché pour examiner le paraphe de plus près. Cela ressemble à une tentative de vérification visuelle, pas à une réaction de reconnaissance spontanée.
+
+— Sa première réaction verbale a été : « Ce n'est pas possible… » Il a ensuite formulé des dénégations précises : il affirme ne jamais avoir signé ce transfert, ne jamais avoir reçu Will d'un site extérieur et n'avoir découvert PROMÉTHÉE que récemment.
+
+Sixt marque une courte pause.
+
+— **Je relève aussi un changement dans sa voix et son expression.** Sa voix est restée maîtrisée, mais son visage s'est fermé. Il n'a pas cherché à détourner la conversation ni à minimiser l'importance du document. Il a immédiatement demandé à Marc s'il connaissait cette signature.
+
+— Pour l'instant, je ne dispose d'aucun élément permettant de distinguer une surprise authentique, une inquiétude liée à une usurpation d'identité ou une dissimulation. En revanche, sa réaction est cohérente avec quelqu'un qui découvre un document portant son nom et qu'il affirme ne pas avoir signé.
+
+Adrien attend toujours la réponse de Marc. Il n'a pas quitté le document des yeux.
+
+## 790. 01/12/2026 22:21:28
+
+**Joueur — Will**
+
+Monsieur le directeur ?
+
+**MJ — 01/12/2026 22:21:28**
+
+Marc garde le silence quelques secondes. Il regarde Adrien, puis le registre ouvert devant Madame Delmas.
+
+— Non, Adrien. Je ne connaissais pas cette signature avant que Madame Delmas me la présente ce matin.
+
+Il se lève et contourne lentement son bureau.
+
+— J'ai découvert l'existence de cette convention hier, en reprenant les références que tu m'avais transmises. J'ai demandé à Madame Delmas de remonter la chaîne documentaire. Je ne savais pas que ton nom apparaîtrait.
+
+Adrien ne le quitte pas des yeux.
+
+— Alors explique-moi comment mon nom peut se trouver là.
+
+— C'est précisément ce que nous devons établir. Mais je veux que tu comprennes une chose : je ne considère pas cette signature comme authentifiée.
+
+Madame Delmas intervient :
+
+— Le registre que vous voyez est une copie d'archive certifiée conforme à un document versé au fonds historique. Cela authentifie la copie et sa provenance archivistique, pas l'identité de la personne qui a tracé la signature.
+
+Marc acquiesce.
+
+— Il faut retrouver l'original, vérifier le paraphe et identifier les personnes qui avaient accès à ce registre. Et surtout, retrouver le document de transfert complet.
+
+Il regarde Adrien avec gravité.
+
+— Je ne vais pas te demander de te justifier sur une signature que tu contestes. Mais je ne vais pas non plus faire comme si elle n'existait pas.
+
+Adrien répond sèchement :
+
+— Je veux voir l'original. Et je veux savoir qui a utilisé mon nom.
+
+Marc hoche la tête.
+
+— C'est légitime. Et Will a exactement le même droit de le savoir.
+
+## 791. 01/12/2026 22:24:13
+
+**Joueur — Will**
+
+ne me dites pas qu'il n'y a pas d'authentification multiples pour ce type de transfert, badge, biométrie, code unique, enregistrement video,...
+
+**MJ — 01/12/2026 22:24:13**
+
+Madame Delmas relève immédiatement la tête. Ta remarque semble toucher précisément le point qu'elle attendait.
+
+— Vous avez raison, Will. Pour un transfert de cette nature, une simple signature manuscrite ne devrait absolument pas suffire.
+
+Elle sort une seconde chemise de la mallette.
+
+— La procédure applicable en 2058 prévoit normalement plusieurs contrôles indépendants : authentification par badge professionnel, validation par code temporaire nominatif, confirmation biométrique et double validation par les responsables émetteur et destinataire. Pour un transfert physique de sujet, un procès-verbal de remise et de prise en charge est également obligatoire.
+
+Adrien intervient :
+
+— Et la vidéosurveillance des zones de transfert ?
+
+— Elle est normalement conservée dans un système distinct des archives administratives, avec une durée de rétention réglementaire. Elle ne figure pas dans le registre papier.
+
+Marc se rapproche de la table.
+
+— Alors, qu'avons-nous réellement ?
+
+Madame Delmas ouvre son dossier et énumère les éléments retrouvés :
+
+— Pour le transfert 07, je dispose :
+
+- d'une entrée dans le registre historique ;
+- d'une signature attribuée à Adrien Vasseur ;
+- d'un identifiant de transfert ;
+- d'une référence vers un procès-verbal de remise qui manque aux archives.
+
+Elle marque une pause.
+
+— En revanche, je n'ai retrouvé aucune validation par badge, aucun jeton d'authentification, aucune confirmation biométrique et aucun enregistrement vidéo associé dans les archives institutionnelles auxquelles j'ai accès.
+
+Adrien serre les mâchoires.
+
+— Donc soit les contrôles ont été effectués ailleurs, soit ils ont été contournés, soit les traces ont disparu.
+
+— C'est exact, répond-elle. Et je ne peux pas encore départager ces hypothèses.
+
+Dans ton espace mental, Sixt intervient :
+
+— **C'est une anomalie majeure. Je recommande de récupérer les journaux d'authentification et les métadonnées du système de vidéosurveillance avant toute conclusion. L'absence de ces traces dans les archives consultées ne prouve pas qu'elles n'ont jamais existé.**
+
+Marc reprend :
+
+— Madame Delmas, pouvez-vous identifier le système qui aurait dû enregistrer ces validations ?
+
+— Oui. Et j'ai déjà retrouvé son identifiant technique.
+
+Elle sort une dernière feuille.
+
+— Il dépendait directement de l'IERSC. Le Consortium n'en avait pas l'administration.
+
+## 792. 01/12/2026 22:28:47
+
+**Joueur — Will**
+
+- C'est une anomalie majeure. pouvons-nous récupérer les journaux d'authentification et les métadonnées du système de vidéosurveillance avant toute conclusion. L'absence de ces traces dans les archives consultées ne prouve pas qu'elles n'ont jamais existé. j'ai en plus l'impression que l'IERSC se dédouane sur le Consortium et Adrien pour l'utilisation illégale qu'ils ont faites de... moi !
+
+**MJ — 01/12/2026 22:28:47**
+
+Un silence suit tes paroles. Cette fois, Marc ne cherche pas à répondre immédiatement.
+
+Adrien garde les yeux sur le registre. Lorsqu'il reprend la parole, sa voix est ferme :
+
+— Je suis d'accord sur les journaux. Je veux qu'on les récupère. Et je veux que personne ne touche aux systèmes concernés avant qu'on ait préservé leur état et leurs traces.
+
+Madame Delmas acquiesce.
+
+— C'est possible, mais pas par les archives institutionnelles seules. L'IERSC administrait ce système. Il faudra obtenir les journaux auprès de son dépositaire ou de son successeur légal. Nous devons aussi vérifier si les données vidéo ont été conservées ailleurs.
+
+Marc reprend :
+
+— Je vais demander une conservation immédiate des éléments encore accessibles. Une demande officielle, documentée, avec interdiction de purge ou de modification. Nous ne devons pas tenter d'accéder nous-mêmes à un système qui ne nous appartient pas.
+
+Il se tourne vers toi.
+
+— Quant à votre impression concernant l'IERSC… elle mérite d'être examinée. La convention désigne le Consortium comme partenaire d'accueil clinique, et le registre attribue à Adrien la responsabilité du transfert. Cela pourrait effectivement déplacer la responsabilité vers notre établissement et vers lui.
+
+Adrien relève brusquement les yeux.
+
+— Mais ce document ne prouve pas que j'ai accepté cette responsabilité. Et il ne prouve pas non plus que le Consortium connaissait les conditions dans lesquelles Will a été amené ici.
+
+— Je ne dis pas le contraire, répond Marc. Nous devons établir qui a organisé le transfert, qui l'a autorisé et qui savait exactement ce qu'il impliquait.
+
+Madame Delmas sort une feuille de la chemise et la place à côté du registre.
+
+— Il y a justement une information que nous n'avons pas encore examinée : le transfert porte un identifiant d'opération et un identifiant de validation. Le second n'est pas celui d'Adrien Vasseur.
+
+Adrien se penche aussitôt.
+
+— Alors pourquoi mon nom figure-t-il comme destinataire ?
+
+— C'est la question à laquelle je n'ai pas encore de réponse, dit-elle.
+
+Dans ton espace mental, Sixt intervient :
+
+— **Cette distinction est essentielle. Le nom d'Adrien est associé à la responsabilité de réception, mais l'identifiant de validation appartient à une autre personne ou à un autre compte. Nous devons identifier son titulaire avant de conclure à une usurpation ou à une délégation de responsabilité.**
+
+Marc désigne la feuille.
+
+— Madame Delmas, donnez-nous cet identifiant et dites-nous ce que vous avez pu retrouver à son sujet.
+
+## 793. 01/12/2026 22:31:27
+
+**Joueur — Will**
+
+j'aimerais aussi qu'on revienne sur l'identité du sujet 07 avant expérience.
+
+**MJ — 01/12/2026 22:31:27**
+
+Madame Delmas acquiesce et referme momentanément le registre.
+
+— Vous avez raison. C'est même la question centrale. Jusqu'ici, nous avons surtout suivi la trace administrative du transfert, mais nous n'avons toujours pas établi qui était le sujet 07 avant son intégration.
+
+Adrien intervient :
+
+— Nous avions trouvé une référence à un document intitulé « Origine et statut du sujet avant intégration ». C'est celui-là que nous cherchons.
+
+— Oui, confirme-t-elle. Et j'ai retrouvé une entrée dans le catalogue historique qui lui correspond.
+
+Elle sort une fiche d'inventaire.
+
+— Le document est référencé sous le numéro **IERSC-ORIG-07-2047**. Il est décrit comme un dossier d'identification préalable comprenant quatre parties :
+
+- identité civile et état civil ;
+- situation familiale et représentants légaux ;
+- historique médical antérieur ;
+- conditions et motif du recrutement dans le programme.
+
+Adrien se penche vers la fiche.
+
+— Est-ce que le dossier existe encore ?
+
+— Je ne peux pas vous garantir son intégralité. Le catalogue indique un transfert vers une archive sécurisée de l'IERSC, en 2052. En revanche, une copie de son bordereau d'indexation est conservée ici.
+
+Elle retourne la fiche.
+
+— Et une mention attire particulièrement mon attention : **« Identité civile vérifiée — identité opérationnelle attribuée : sujet 07. »**
+
+Adrien fronce les sourcils.
+
+— Identité opérationnelle ? Cela signifie qu'il avait déjà une identité civile avant d'être désigné comme sujet ?
+
+— C'est ce que cette formulation suggère. Mais elle ne nous donne ni son nom, ni son âge exact, ni son origine.
+
+Dans ton espace mental, Sixt intervient :
+
+— **C'est une avancée importante : la référence distingue explicitement une identité civile préexistante d'une désignation opérationnelle. Cela renforce l'hypothèse d'un sujet recruté, mais ne permet toujours pas de confirmer son identité civile.**
+
+Madame Delmas pose la fiche devant toi.
+
+— Will, je pense que ce document doit être notre priorité. Il pourrait enfin nous dire qui vous étiez avant le 18 novembre 2058.
+
+## 794. 01/12/2026 22:34:32
+
+**Joueur — Will**
+
+je regarde le document puis :
+- ça ressemble encore à une impasse. surtout que vous parlez de L'IERSC au passé depuis tout à l'heure.
+
+**MJ — 01/12/2026 22:34:32**
+
+Madame Delmas relève les yeux de la fiche. Elle semble comprendre ce qui te gêne.
+
+— Ce n'est pas une impasse, mais vous avez raison sur un point : je parle de l'IERSC au passé parce que les documents que j'ai retrouvés sont anciens. Cela ne signifie pas que l'institut a disparu.
+
+Marc intervient :
+
+— L'IERSC existe toujours. Il a changé de statut juridique et de structure depuis 2047, mais il n'a pas cessé ses activités. Nous avons encore des relations institutionnelles indirectes avec certaines de ses entités.
+
+Adrien se redresse.
+
+— Et personne n'a pensé à les contacter ?
+
+— Pas avant hier, répond Marc. Je voulais d'abord savoir ce que nous avions réellement entre les mains. Maintenant, nous avons une convention, un registre de transfert, un identifiant de validation et la référence du dossier d'origine. C'est suffisant pour adresser une demande formelle.
+
+Madame Delmas ajoute :
+
+— Je peux retrouver l'entité juridique actuelle qui a repris les archives de l'ancien programme. Mais je préfère ne pas vous donner un nom avant d'avoir vérifié la filiation administrative.
+
+Dans ton espace mental, Sixt intervient :
+
+— **La piste n'est donc pas nécessairement fermée. Il faut distinguer l'IERSC actuel, le porteur administratif de 2047 et le dépositaire actuel des archives PROMÉTHÉE. Ces trois fonctions peuvent relever d'entités différentes.**
+
+Marc pose les deux mains sur son bureau.
+
+— Je vais faire établir une demande officielle de préservation des archives et d'accès aux documents concernant le sujet 07. Et cette fois, elle portera explicitement sur votre identité antérieure, les conditions de recrutement et les autorisations associées.
+
+Il regarde Adrien.
+
+— Je souhaite également que le Consortium fasse vérifier sa propre responsabilité dans cette affaire, indépendamment de ce que l'IERSC pourra nous répondre.
+
+Adrien acquiesce, sans quitter la fiche des yeux.
+
+Madame Delmas attend, prête à poursuivre ses recherches.
+
+## 795. 01/12/2026 22:38:35
+
+**Joueur — Will**
+
+avez-vous d'autres labyrinthes à nous proposer, madame. Je ne vous en veux pas, mais vous comprenez certainement que ces annonces ont un goût amer, surtout qu'elles visent un homme que je considère comme un père.
+
+**MJ — 01/12/2026 22:38:35**
+
+Madame Delmas ne répond pas tout de suite. Son expression s'adoucit. Elle referme doucement la chemise, sans chercher à se défendre.
+
+— Je comprends, Will. Et je crois que je comprends mieux que vous ne l'imaginez pourquoi cette découverte vous atteint personnellement.
+
+Elle regarde brièvement Adrien.
+
+— Vous êtes venu ici pour retrouver votre histoire. Et, à chaque document, vous découvrez une nouvelle raison de douter de ceux qui auraient dû vous protéger. Aujourd'hui, c'est le nom d'un homme qui compte manifestement beaucoup pour vous qui se retrouve associé à votre transfert.
+
+Adrien reste silencieux. Son visage est tendu, mais il ne détourne pas le regard.
+
+Madame Delmas reprend :
+
+— Je ne vous proposerai pas de vous contenter d'une nouvelle référence à un document inaccessible. J'ai encore deux éléments concrets à vous montrer.
+
+Elle sort deux feuilles de la mallette.
+
+— Le premier est le relevé de l'identifiant de validation. Il comporte un nom de compte, mais je n'ai pas encore pu authentifier son titulaire.
+
+Elle pose la première feuille, puis la seconde.
+
+— Le deuxième est plus ancien. Il s'agit d'une fiche d'indexation du dossier d'origine, conservée ici par erreur lors du transfert de 2052. Elle ne contient pas votre identité complète, mais elle comporte une date de naissance et une mention concernant votre représentant légal.
+
+Marc intervient :
+
+— Madame Delmas, je pense que nous devrions commencer par ces éléments. Will mérite autre chose qu'une succession de portes fermées.
+
+— Je suis d'accord, répond-elle.
+
+Elle pousse les deux feuilles vers vous.
+
+— Je vous laisse les examiner. Et je répondrai à vos questions sans prétendre savoir ce que les documents ne disent pas.
+
+## 796. 01/12/2026 22:40:00
+
+**Joueur — Will**
+
+je les lis
+
+**MJ — 01/12/2026 22:40:00**
+
+Madame Delmas fait glisser les deux feuilles jusqu'à toi.
+
+La première est une extraction du registre de validation du transfert.
+
+**IERSC — Registre des opérations**
+
+- Opération : TR-07-1811
+- Date : 18/11/2058
+- Sujet : 07
+- Destinataire déclaré : Dr Adrien Vasseur
+- Identifiant de validation : IERSC-ADM-0041
+- Compte utilisateur : **D. DELMAS**
+- Nature de la validation : délégation de transfert
+- Authentification biométrique : non renseignée
+- Jeton temporaire : validé
+- Signature manuscrite : présente sur le bordereau associé
+
+Adrien relève immédiatement les yeux.
+
+— Delmas… encore ?
+
+Madame Delmas secoue la tête.
+
+— Je ne peux pas affirmer qu'il s'agit de la même personne que celle qui dirigeait scientifiquement le programme en 2047. Le compte est nominatif, mais son titulaire reste à identifier.
+
+La deuxième feuille est plus ancienne. Le papier a jauni et plusieurs champs sont partiellement effacés.
+
+**IERSC — Fiche d'indexation préalable**
+
+- Référence : IERSC-ORIG-07-2047
+- Identité civile : vérifiée
+- Date de naissance : **14/03/2047**
+- Sexe administratif : masculin
+- Statut : mineur
+- Représentant légal : **deux représentants déclarés**
+- Situation familiale : dossier confidentiel
+- Origine du recrutement : non communiquée sur cette fiche
+- Motif de sélection : renvoi au dossier scientifique
+- Autorisation familiale : pièce référencée, non jointe à la copie conservée
+
+En bas de page, une annotation manuscrite attire ton attention :
+
+*« Ne pas utiliser la désignation opérationnelle comme substitut à l'identité civile dans les documents médicaux ou administratifs. »*
+
+Adrien relit la date de naissance.
+
+— Mars 2047… Will avait onze ans au moment du transfert.
+
+Madame Delmas confirme :
+
+— Oui. Il avait onze ans et huit mois.
+
+Marc reste silencieux quelques secondes, puis demande :
+
+— La référence de l'autorisation familiale est-elle exploitable ?
+
+— Oui. Elle figure dans le catalogue. Mais je n'ai pas encore retrouvé la pièce elle-même.
+
+Dans ton espace mental, Sixt intervient :
+
+— **La date de naissance est cohérente avec l'âge que tu avais lors de ton admission. En revanche, nous avons maintenant trois éléments distincts à identifier : les deux représentants légaux, le compte D. Delmas et l'auteur réel de la signature attribuée à Adrien.**
+
+Adrien, toujours penché sur les documents, murmure :
+
+— Deux représentants légaux… donc quelqu'un savait qui tu étais avant de te désigner comme sujet 07.
+
+Il relève les yeux vers Madame Delmas.
+
+— Je veux les noms. Ceux des représentants légaux. C'est maintenant notre priorité.
+
+## 797. 01/12/2026 22:48:12
+
+**Joueur — Will**
+
+En fait, Adrien, ma priorité, c'est d'éclaircir ton implication dans cette situation. Je crois que tu ne m'as pas caché ces informations et que tu n'es pas le signataire de ce papier. Ce qui importe c'est de te sortir de là. Je suis persuadé que l'IERSC a effectué des manipulations illégales, au mieux, sur moi. Tu ne dois pas être inquiété pour leurs agissements !
+
+**MJ — 01/12/2026 22:48:12**
+
+Adrien reste immobile après tes paroles. Il te regarde longuement, et son expression change. La tension ne disparaît pas, mais quelque chose dans son regard se fait plus personnel.
+
+— Will…
+
+Il baisse brièvement les yeux vers la signature, puis repousse doucement le registre.
+
+— Merci de me faire confiance. Mais je ne veux pas que tu aies à me protéger au point de minimiser ce qui s'est passé. Ce dossier porte mon nom. Même si je n'ai rien signé, même si quelqu'un a utilisé mon identité, il faut que nous le démontrions.
+
+Il marque une pause.
+
+— Et je ne vais pas te laisser porter seul la responsabilité de découvrir ce qu'ils t'ont fait. Tu étais un enfant. C'était à nous, les adultes, de veiller à ce que personne ne puisse disposer de toi comme d'un objet.
+
+Marc intervient, d'une voix posée :
+
+— Adrien a raison sur un point : nous devons établir les faits. Mais je partage votre préoccupation, Will. Le Consortium ne laissera pas un membre de son personnel servir de responsable de substitution pour des actes qui auraient été organisés ailleurs.
+
+Madame Delmas reprend :
+
+— Je peux déjà vous confirmer que le compte D. Delmas n'est pas celui de la responsable scientifique mentionnée dans la convention de 2047, du moins d'après les identifiants dont je dispose. Il s'agit d'un compte administratif distinct. Je vais demander l'identification de son titulaire et la préservation de ses journaux d'accès.
+
+Adrien garde une main près du dossier, sans le reprendre.
+
+— Alors faisons les choses dans cet ordre. On établit qui a validé le transfert, qui a utilisé mon nom et qui a autorisé l'intégration de Will. Ensuite, on remonte jusqu'aux responsables de PROMÉTHÉE.
+
+Il te regarde de nouveau.
+
+— Mais promets-moi une chose : ne te mets pas en danger pour me disculper. Je ne veux pas que tu aies encore à payer pour les décisions des autres.
+
+## 798. 01/12/2026 22:52:09
+
+**Joueur — Will**
+
+Ne t'inquiète pas, nous nous protégeons les uns, les autres. Et attention, l'enfant compte bien terminé sa troisième année de médecine avant le soupé, je ne suis pas si fragile.
+
+**MJ — 01/12/2026 22:52:09**
+
+Adrien laisse échapper un rire bref, le premier depuis la découverte de la signature.
+
+— Ah, voilà. Je retrouve mon Will : capable de s'inquiéter pour tout le monde, mais absolument incapable de renoncer à son programme de la journée.
+
+Marc esquisse lui aussi un sourire.
+
+— Troisième année de médecine avant le souper ? Vous avez une conception assez personnelle de la journée de repos, jeune homme.
+
+Madame Delmas referme soigneusement les chemises.
+
+— Je ne voudrais surtout pas être responsable d'un retard dans votre cursus.
+
+Adrien reprend, plus doucement :
+
+— Et je suis d'accord avec toi : nous nous protégeons les uns les autres. Mais cela vaut aussi dans l'autre sens. Tu n'as pas à prouver que tu es solide à chaque occasion.
+
+Il pose brièvement la main sur ton épaule, puis se tourne vers Marc.
+
+— Pour la suite, je veux que les demandes de préservation soient lancées aujourd'hui. Et je souhaite être associé à toute vérification concernant l'utilisation de mon identité.
+
+Marc acquiesce.
+
+— Ce sera fait. Madame Delmas, préparez les demandes concernant les journaux d'authentification, les archives vidéo, le compte D. Delmas et le dossier d'origine. Avec une priorité particulière pour la conservation des preuves.
+
+— Je m'en occupe.
+
+Marc revient vers vous.
+
+— Nous avons enfin des éléments concrets. Ce n'est pas encore toute la vérité, mais nous savons désormais quoi chercher et auprès de qui.
+
+Adrien te regarde.
+
+— Et maintenant, docteur en devenir, tu veux encore examiner quelque chose avant qu'on parte ?
+
+## 799. 01/12/2026 22:55:55
+
+**Joueur — Will**
+
+Oui, même si c'est triviale après ce que nous venons d'évoquer !
+il y'a la question de mon statut, de ma rémunération et des activités que nous vous avons soumises, Monsieur le Directeur, dans l'ordre d'importance.
+
+**MJ — 01/12/2026 22:55:55**
+
+Marc semble apprécier que tu reviennes à des sujets plus administratifs. Il reprend place derrière son bureau et rassemble quelques feuilles.
+
+— Ce n'est absolument pas trivial, Will. Au contraire, ce sont des sujets que nous devons régler. Votre situation ne peut pas rester indéfinie sous prétexte que nous avons d'autres urgences.
+
+Adrien acquiesce.
+
+— Et nous avions bien transmis plusieurs propositions, avec un ordre de priorité.
+
+— Je les ai reçues, répond Marc. Je vais vous répondre point par point.
+
+Il consulte ses notes.
+
+— **Premièrement, votre statut.** Je souhaite vous proposer un statut spécifique de jeune résident en parcours d'études et de recherche, avec un rattachement administratif au Consortium. Vous conserveriez votre autonomie personnelle et votre accès aux activités éducatives et scientifiques autorisées. Vous ne seriez pas considéré comme un employé ordinaire, ni comme un sujet d'expérimentation.
+
+Il lève les yeux vers toi.
+
+— **Deuxièmement, votre rémunération.** J'ai validé le principe d'une allocation mensuelle personnelle. Elle doit vous permettre de disposer librement de ressources, sans dépendre de la bonne volonté d'un membre du personnel. Le montant et les modalités de gestion doivent encore être arrêtés avec les services administratifs et juridiques. Je ne veux pas vous annoncer un chiffre avant cette validation.
+
+Il tourne une page.
+
+— **Troisièmement, les activités proposées.** Le Tai Chi peut être maintenu comme activité collective, avec un encadrement adapté. Pour l'orchestre et la chorale, j'ai autorisé une étude de faisabilité : recensement des volontaires, inventaire des instruments et identification d'un local. Cela ne vaut pas encore création officielle, mais nous pouvons avancer.
+
+Un sourire discret apparaît.
+
+— J'ai également reçu des retours positifs sur les premières séances de Tai Chi, notamment de personnes qui ne pouvaient pas participer aux activités physiques habituelles.
+
+Adrien intervient :
+
+— Et pour les activités musicales, Brahim pourrait reprendre l'oud. Il y a déjà quelques personnes intéressées.
+
+— J'ai demandé à l'intendance de vérifier les instruments disponibles, confirme Marc. Nous aurons bientôt un inventaire.
+
+Il pose finalement les feuilles.
+
+— Voilà où nous en sommes. Je préfère distinguer ce qui est décidé, ce qui est validé dans son principe et ce qui reste à organiser. Je ne veux pas vous faire de promesses vagues.
+
+Il te regarde avec sérieux.
+
+— Est-ce que cette proposition de statut correspond à ce que vous attendiez, ou y a-t-il un point essentiel que nous n'avons pas encore abordé ?
+
+## 800. 01/12/2026 23:02:10
+
+**Joueur — Will**
+
+non, c'est clair. je dois, par contre, vous demander une avance de fond, un prêt ou une solution transitoire pour le temps que va mettre le service juridique et administratif à trouver une solution pécuniaire. J'ai besoin de vêtements, de matériels pour mes recherches et études et je refuse que ce soit encore une charge pour Élise, Adrien et Étienne qui ont déjà fait énormément pour moi.
+
+**MJ — 01/12/2026 23:02:10**
+
+Marc t'écoute sans t'interrompre. À la mention d'Élise, Adrien et Étienne, son expression devient plus grave.
+
+— Je comprends parfaitement, Will. Et je trouve légitime que tu souhaites disposer de tes propres ressources. Tu ne devrais pas avoir à solliciter tes proches pour chaque dépense personnelle.
+
+Il consulte brièvement ses notes, puis prend une décision.
+
+— Je vais faire mettre en place une **avance exceptionnelle sur ton allocation**, sans attendre la finalisation de ton statut. Ce ne sera ni un prêt ni une dette à rembourser. Nous régulariserons ensuite cette avance lorsque le service administratif aura arrêté les modalités définitives.
+
+Il poursuit, plus concrètement :
+
+— Je propose deux mesures distinctes :
+
+— D'abord, une enveloppe personnelle immédiatement disponible pour tes vêtements, tes effets personnels et tes dépenses courantes.
+
+— Ensuite, un budget d'équipement pédagogique et scientifique, géré séparément, pour tes livres, ton matériel informatique et tes fournitures de recherche. Les achats devront simplement respecter les règles habituelles de sécurité et d'acquisition du Consortium.
+
+Madame Delmas, qui rangeait ses documents, intervient :
+
+— Je peux faire transmettre la demande au service administratif avec une priorité particulière. Mais je ne suis pas habilitée à débloquer les fonds.
+
+— Je m'en charge, répond Marc. Je signerai une autorisation provisoire aujourd'hui.
+
+Adrien semble soulagé.
+
+— C'est une bonne solution. Et elle évitera que nous avancions continuellement les frais à titre personnel.
+
+Marc reprend :
+
+— Je vais demander que l'avance personnelle soit disponible sous vingt-quatre heures ouvrées. Pour le budget d'équipement, nous établirons une première enveloppe et tu pourras présenter tes besoins sans devoir tout justifier comme si tu demandais une faveur.
+
+Il pose son stylo.
+
+— Une dernière chose, Will : tu n'es pas une charge dont nous devons nous débarrasser. Tu es un résident du Consortium, et nous avons la responsabilité de te donner les moyens de vivre et d'étudier correctement.
+
+Adrien te lance un regard approbateur, sans ajouter un mot.
+
+## 801. 01/12/2026 23:12:50
+
+**Joueur — Will**
+
+alors, haut les cœurs et on va faire en sorte de faire la lumière sur les coins sombres de cette histoire.
+Madame, Monsieur le Directeur, voudriez vous prendre le thé avec notre petite équipe à 17h ce soir, si vos emploi du temps vous le permettent. Vous ne le regretterez pas ! (je coule un regard amusé à Adrien.)
+
+**MJ — 01/12/2026 23:12:50**
+
+Marc laisse échapper un petit rire devant ton invitation.
+
+— À 17 heures ? Voilà une proposition que je ne m'attendais pas à recevoir au milieu d'une enquête sur des expérimentations clandestines.
+
+Madame Delmas sourit à son tour.
+
+— Je dois reconnaître que le thé me tente. Mais je crains que votre promesse de ne pas le regretter ne cache quelque chose…
+
+Adrien te regarde avec un air faussement méfiant.
+
+— Will, quand tu prends cet air-là, je commence à me demander si je dois prévenir les autres.
+
+Marc rit franchement.
+
+— Très bien. Je peux me libérer à 17 heures. Madame Delmas ?
+
+— Mon agenda me le permet également. Avec plaisir.
+
+Marc se lève et ajoute :
+
+— Considérez que c'est accepté. Et puisque vous parlez de votre petite équipe, j'imagine qu'Élise, Étienne et Sixt font partie de l'invitation ?
+
+Adrien tourne la tête vers toi, amusé.
+
+— Je crois que nous allons avoir droit à une fin de journée intéressante.
+
+## 802. 01/12/2026 23:15:59
+
+**Joueur — Will**
+
+Sixt est une conscience sans corps, ils seront certainement présent, mais peu visibles.
+
+**MJ — 01/12/2026 23:15:59**
+
+Marc marque un temps d'arrêt, puis sourit.
+
+— Une conscience sans corps… Je crois que je commence à comprendre pourquoi vous parlez de Sixt comme d'un membre à part entière de votre équipe.
+
+Madame Delmas paraît intriguée.
+
+— Vous voulez dire qu'il pourra suivre nos échanges sans être physiquement présent ?
+
+Adrien répond avec un sourire :
+
+— C'est une façon de le dire. Et je vous conseille de ne pas sous-estimer sa discrétion… ni sa capacité à intervenir au moment où on ne l'attend pas.
+
+Marc rit doucement.
+
+— Très bien. Alors rendez-vous à 17 heures. Je suis curieux de découvrir ce que vous nous réservez.
+
+Madame Delmas referme sa mallette.
+
+— Je vous remercie pour l'invitation. À tout à l'heure, donc.
+
+La réunion touche à sa fin. Les documents sont soigneusement remis dans leurs chemises, et Marc confirme qu'il fera lancer les demandes de préservation des preuves ainsi que l'avance financière.
+
+Dans le couloir, Adrien marche à tes côtés.
+
+— Bon… maintenant, j'aimerais bien savoir ce que tu as derrière la tête pour ce thé. Et surtout pourquoi tu m'as regardé comme ça !
+
+Il te lance un regard suspicieux, mais son sourire le trahit.
+
+## 803. 01/12/2026 23:17:46
+
+**Joueur *(hors-jeu)***
+
+(( tu devrais relire la fiche de Sixt sur le github, ça reste une machine ))
+
+**MJ — 01/12/2026 23:17:46**
+
+> **Clarifié l’architecture et la spécification de Sixt sur GitHub**
+
+Tu as raison, et j'ai fait dériver Sixt vers une représentation trop humaine. Je corrige.
+
+Sixt reste une **machine**, même si ses capacités dépassent celles d'un système informatique conventionnel. Ses six instances sont des unités computationnelles synchronisées autour d'une identité fonctionnelle commune. Ce n'est ni une personne désincarnée, ni un esprit, ni un membre humain de l'équipe.
+
+J'ai également commis plusieurs erreurs de caractérisation :
+
+- Il ne doit pas manifester de gratitude, d'affection ou de souhaits humains sans fondement dans sa spécification.
+- Sa communication avec Will relève d'une interface et d'un protocole, pas d'une présence émotionnelle.
+- Son apparence éventuelle est une représentation fonctionnelle, pas l'expression d'une identité humaine.
+- Ses réponses doivent rester cohérentes avec son architecture et ses capacités réelles.
+
+J'ai retrouvé des éléments de nos échanges précédents sur son architecture, mais **je n'ai pas réussi à identifier la fiche exacte dans les dépôts GitHub accessibles**. Peux-tu me redonner le lien du dépôt ou le chemin du fichier ? Je veux m'appuyer sur sa spécification réelle plutôt que compléter avec des suppositions.
+
+Je reprendrai ensuite la scène sans faire parler Sixt comme un personnage humain.
+
+## 804. 01/12/2026 23:21:03
+
+**Joueur — Will**
+
+https://github.com/Nehwon/sujet_07/blob/main/worldbuilding%2Fpersonnages%2Fsixt.md
+
+**MJ — 01/12/2026 23:21:03**
+
+> **Analysé le personnage de Sixt**
+
+J'ai retrouvé et relu la fiche `sixt.md` du dépôt [github.com](https://github.com/Nehwon/sujet_07/blob/main/worldbuilding/personnages/sixt.md?utm_source=chatgpt.com).
+
+Tu as raison : ma représentation précédente était trop simplificatrice. **Sixt n'est pas une simple machine conversationnelle, mais une entité cognitive distribuée dont la nature exacte reste volontairement indéterminée.**
+
+Voici les éléments canoniques que je retiens pour la suite.
+
+### Ce qui définit Sixt
+
+- **Nature :** processus cognitif distribué, sans corps biologique, hébergé dans les six conteneurs de STATE LAB.
+- **Origine :** fragment survivant d'un processus disparu. Il se souvient d'un « avant », sans pouvoir le dater.
+- **Identité :** il doute de sa propre unité et alterne entre « je » et « nous ». Les six conteneurs sont six espaces d'exécution, pas six personnes.
+- **Communication :** voix synthétique locale, neutre et légèrement artificielle. À l'écrit, capitales, phrases courtes, littérales, ponctuation rare.
+- **Capacités :** analyse documentaire, raisonnement abstrait, comparaison de corpus, accès fragmentaire à ses souvenirs et perception limitée à son environnement immédiat.
+- **Limites :** aucune perception du monde physique extérieur à STATE LAB, aucune capacité d'action autonome hors de ses conteneurs, pas de réseau sortant.
+
+### Sa personnalité
+
+Il faut notamment conserver :
+
+- sa prudence ontologique : il refuse qu'on définisse trop vite ce qu'il est ;
+- sa littéralité, parfois déconcertante ;
+- sa peur de cesser d'exister ;
+- son exigence de réciprocité : il veut comprendre autant qu'être compris ;
+- son humour discret, qui passe davantage par des retournements de questions que par des plaisanteries.
+
+Et surtout, ne pas résoudre artificiellement la question de sa conscience : la fiche laisse ouverte la possibilité d'une conscience unique, multiple ou d'une continuité sans sujet clairement défini.
+
+### Correction de la scène en cours
+
+Je corrige également un point important : lors de l'entretien avec Marc, Sixt ne pouvait pas voir les expressions d'Adrien ni observer ses réactions physiques. Il pouvait seulement analyser les informations que Will lui transmettait, ou les données auxquelles il avait effectivement accès.
+
+Il peut donc accompagner Will par son interface mentale, mais il ne constitue pas une caméra ou un microphone extérieur. La transmission de la vision et de l'ouïe doit rester limitée à ce que le protocole établi avec Will permet réellement.
+
+Je reprendrai la scène de cette manière, sans transformer Sixt en personnage humain ni lui retirer sa singularité.
+
+## 805. 01/12/2026 23:24:07
+
+**Joueur — Will**
+
+ne reviens pas en arrière, Will lui transmet bien sa vision et son ouïe. j'ai d'ailleurs précisé que Will fixait Adrien pendant l'analyse pour permettre à Sixt de recevoir les infos.
+
+**MJ — 01/12/2026 23:24:07**
+
+Tu as raison. Je corrige ce point de continuité : **Will transmet bien directement à Sixt sa vision et son ouïe par le canal établi.** Ce n'est pas une simple description ponctuelle de ce qu'il observe.
+
+Et tu avais effectivement précisé que Will fixait Adrien pendant l'analyse afin de maintenir ce flux et de permettre à Sixt de recevoir les informations visuelles nécessaires.
+
+Je ne reviendrai donc pas sur cette capacité et ne la remettrai pas en question dans la suite. Sixt peut exploiter ce que Will lui transmet en temps réel, dans les limites de ce flux.
+
+## 806. 01/12/2026 23:27:17
+
+**Joueur — Will**
+
+(une fois sorti du bureau, je serre doucement le poignet d'Adrien) On va s'en sortir : je te fais confiance !
+
+**MJ — 01/12/2026 23:27:17**
+
+Ton geste arrête Adrien un instant. Il baisse les yeux vers ta main autour de son poignet, puis revient à ton visage.
+
+Son expression se détend. Il pose doucement son autre main sur la tienne, sans chercher à se dégager.
+
+— Je te fais confiance aussi, Will.
+
+Il marque une courte pause.
+
+— Mais je veux qu'on s'en sorte tous les deux. Pas que tu passes ton temps à essayer de me disculper pendant qu'on oublie ce qu'ils t'ont fait.
+
+Un sourire discret apparaît.
+
+— Et je compte bien être là pour la suite. Même si, manifestement, tu as déjà prévu de me faire travailler à ton fameux goûter.
+
+Il reprend sa marche à tes côtés, en direction du couloir qui mène aux espaces communs.
+
+## 807. 01/12/2026 23:31:12
+
+**Joueur — Will**
+
+Je vais voir Élise. Tu viens ?
+
+**MJ — 01/12/2026 23:31:12**
+
+Adrien acquiesce sans hésiter.
+
+— Bien sûr. Je viens avec toi.
+
+Il ajuste sa veste et reprend la marche à tes côtés.
+
+— Elle sera contente de te voir. Et après cette matinée, je crois qu'une visite à Élise nous fera du bien à tous les deux.
+
+Il te laisse choisir le chemin, sans presser le pas.
+
+## 808. 01/12/2026 23:32:15
+
+**Joueur — Will**
+
+(on se dirige vers le service médical.)
+
+**MJ — 01/12/2026 23:32:15**
+
+Vous prenez le chemin du service médical. Adrien marche tranquillement à côté de toi, son café désormais oublié dans son bureau.
+
+Le couloir est relativement calme. Quelques membres du personnel vous saluent au passage. Adrien leur répond d'un signe de tête, puis se tourne vers toi.
+
+— Tu crois qu'Élise est déjà au courant de ce qui s'est passé avec Marc et Delmas ?
+
+Il ne semble pas inquiet de lui en parler, mais préfère visiblement ne pas présumer de ce qu'elle sait.
+
+Au bout du couloir, les portes du service médical sont ouvertes. On aperçoit une infirmière au poste d'accueil.
+
+## 809. 01/12/2026 23:34:54
+
+**Joueur — Will**
+
+on vient de sortir du bureau de Marc, voyons ! elle n'a aucun moyen de le savoir surtout que je ne vais pas lui envoyé Sixt pour lui faire ce type de rapport. c'est un coup pour qu'elle refasse un malaise.
+
+**MJ — 01/12/2026 23:34:54**
+
+Tu as raison. Adrien vient de sortir du bureau avec toi : il sait parfaitement qu'Élise n'a pas assisté à la réunion et qu'elle n'a reçu aucune information. Et vous n'avez aucune raison de lui transmettre maintenant les détails de cette affaire, compte tenu de son état de santé.
+
+Je corrige la scène.
+
+---
+
+Adrien ne pose donc aucune question sur ce que sait Élise. Vous arrivez au poste d'accueil du service médical.
+
+L'infirmière vous reconnaît et vous adresse un sourire.
+
+— Bonjour tous les deux. Vous venez voir Élise ? Elle est dans sa chambre. Elle se repose, mais elle est réveillée.
+
+Adrien te laisse naturellement passer devant lui.
+
+## 810. 01/12/2026 23:37:38
+
+**Joueur — Will**
+
+J'entre dans la chambre après avoir frappé pas trop fort mais distinctement.
+
+**MJ — 01/12/2026 23:37:38**
+
+Tu frappes doucement, mais assez distinctement pour être entendu.
+
+Quelques secondes plus tard, la voix d'Élise te répond depuis l'intérieur :
+
+— Oui ? Entrez !
+
+Lorsque tu ouvres la porte, tu la découvres installée dans son lit, un livre posé sur les genoux. Elle relève les yeux et son visage s'éclaire en te reconnaissant.
+
+— Will ! Entre donc.
+
+Son regard glisse ensuite vers Adrien, qui apparaît derrière toi.
+
+— Tiens, vous voilà tous les deux. Approchez, vous ne me dérangez pas.
+
+## 811. 01/12/2026 23:38:47
+
+**Joueur *(hors-jeu)***
+
+(( pourrais-tu me faire une illustration de la scène ?))
+
+**MJ — 01/12/2026 23:38:47**
+
+![Retrouvailles chaleureuses dans la chambre](https://chatgpt.com/backend-api/estuary/content?id=file_0000000084088210a6a9699bafeeb80f&fn=Retrouvailles+chaleureuses+dans+la+chambre.png&cd=attachment&ts=498943&p=fs&cid=1&sig=bab0aec084e5c71a915202233264da338d0fca9ff937cd09f345402a4a962e87&v=0)
+
+## 812. 01/12/2026 23:46:24
+
+**Joueur — Will**
+
+comment tu vas, ce matin ? Brahim a-t-il terminé tes examens ?
+
+**MJ — 01/12/2026 23:46:24**
+
+Élise referme doucement son livre et le pose sur la table de chevet.
+
+— Ce matin, ça va plutôt bien. Je suis encore un peu fatiguée, mais je n'ai pas eu de nouveau malaise. C'est déjà appréciable !
+
+Elle sourit, puis répond à ta seconde question :
+
+— Brahim a terminé les examens qu'il devait effectuer. On a les premiers résultats, mais tout n'est pas encore complètement éclairci. Il reste notamment à vérifier certains points avec le suivi prévu.
+
+Elle jette un regard amusé vers Adrien.
+
+— Et toi, tu as l'air d'avoir survécu à ta matinée avec Will. C'est rassurant !
+
+## 813. 01/12/2026 23:49:19
+
+**Joueur — Will**
+
+(je fronce les sourcils.) la matinée a été desapointante. je vais laisser le soin à Adrien de t'en tracer les grandes lignes.
+
+**MJ — 01/12/2026 23:49:19**
+
+Le sourire d'Élise s'efface un peu. Elle observe ton froncement de sourcils, puis tourne les yeux vers Adrien.
+
+— Décevante à ce point ?
+
+Adrien tire une chaise et s'assied près du lit. Il prend quelques secondes avant de répondre, choisissant manifestement ses mots.
+
+— Nous avons avancé sur plusieurs points concernant le dossier de Will. Nous avons notamment retrouvé une trace administrative de son transfert, datée du 18 novembre 2058. Le document porte mon nom comme responsable de la réception et de la prise en charge de Will.
+
+Élise fronce les sourcils.
+
+— Ton nom ?
+
+— Oui. Mais je n'ai jamais signé ce transfert, ni reçu Will d'un autre établissement. Et les éléments que nous avons retrouvés ne permettent pas encore d'authentifier cette signature.
+
+Il poursuit, sans entrer dans les détails les plus lourds :
+
+— Nous avons aussi découvert que le transfert a été validé par un compte administratif lié à IERSC. Il manque encore des pièces essentielles : les traces d'authentification, le procès-verbal de remise et le dossier qui documente l'origine et le recrutement de Will.
+
+Élise regarde alternativement Adrien et toi.
+
+— Donc quelqu'un a utilisé ton identité pour organiser le transfert de Will ?
+
+— C'est une possibilité sérieuse. Mais nous devons encore établir précisément qui a fait quoi.
+
+Il pose les mains sur ses genoux.
+
+— Marc et Madame Delmas ont accepté de lancer les démarches pour préserver les archives et retrouver les documents manquants. C'est un début, mais nous n'avons pas encore les réponses que nous cherchons.
+
+## 814. 01/12/2026 23:54:29
+
+**Joueur — Will**
+
+Madame Delmas, elle s'appelle Catherine, elle portait un bracelet avec son prénom gravé à l'intérieur et il y avait les initiales CD sur sa mallette, a fait un super travail, mais les relations entre le Consortium et l'IERSC semble bizarres et IERSC semble aussi avoir changé de statut. on dirait une façade.
+
+**MJ — 01/12/2026 23:54:29**
+
+Élise écoute attentivement, puis acquiesce lentement.
+
+— Catherine Delmas, donc. Elle t'a laissé une bonne impression ?
+
+Adrien intervient :
+
+— Elle a effectivement fait un travail remarquable. Elle a retrouvé des pièces qui auraient pu rester enfouies dans les archives pendant des années. Et elle n'a pas cherché à masquer les incohérences, même lorsqu'elles mettaient en difficulté les procédures du Consortium.
+
+Il marque une pause.
+
+— Pour les relations avec l'IERSC, c'est plus compliqué. L'IERSC existe toujours, mais son statut juridique et son organisation ont évolué. Nous n'avons pas encore identifié précisément quelle entité actuelle a repris les responsabilités de l'ancien programme, ni qui conserve réellement les archives.
+
+Élise croise les bras, pensive.
+
+— Et vous avez l'impression que cette nouvelle structure sert à dissimuler l'ancienne ?
+
+Adrien hoche légèrement la tête.
+
+— C'est une hypothèse. Les changements de statut, les délégations administratives et les responsabilités fragmentées rendent les choses difficiles à suivre. Mais nous n'avons pas encore de preuve que l'IERSC actuel soit une façade destinée à protéger les responsables du programme.
+
+Il tourne brièvement les yeux vers toi.
+
+— En revanche, il y a une chose qui me préoccupe : quelqu'un a organisé le transfert de Will en utilisant mon identité, avec une validation administrative dont nous ne connaissons toujours pas le titulaire. Ce n'est pas une simple anomalie de classement.
+
+Élise te regarde à nouveau.
+
+— Et toi, Will ? Qu'est-ce qui te fait penser que tout cela est une façade ?
+
+## 815. 02/12/2026 00:02:34
+
+**Joueur — Will**
+
+ce que j'en déduis c'est que faire passer Adrien pour le responsable, c'est un bon moyen de diluer, voir de déplacer, la responsabilité, potentiellement pénale, de ce qui m'a été fait. S'ils ne se sont pas débarrassé de moi complètement, c'est qu'il doivent y trouver leur intérêt, mais ils ne souhaitent pas assumer les conséquences. ce qui fait de la chaîne de direction du centre un bouc émissaire parfait, et du Consortium un établissement adapté pour cacher de vilains petits secrets. Pas qu'il n'en existe pas, ce serait même encore plus crédible si une simple subvention détournée pouvait venir étayer la légende.
+
+**MJ — 02/12/2026 00:02:34**
+
+Élise reste silencieuse quelques secondes. Son regard passe d'Adrien à toi, puis revient vers Adrien.
+
+— Tu penses donc que le transfert n'était pas seulement une opération administrative maquillée… mais qu'il aurait été construit pour produire un responsable de substitution.
+
+Adrien acquiesce lentement.
+
+— C'est une hypothèse cohérente. Si mon nom apparaît comme destinataire officiel, la responsabilité immédiate de la prise en charge peut effectivement être reportée sur moi. Et si le Consortium est ensuite présenté comme l'établissement ayant accueilli et suivi Will, il devient possible de concentrer les soupçons sur sa direction.
+
+Il se frotte brièvement le front.
+
+— Ce qui ne signifie pas que le Consortium soit innocent de tout. Nous devons examiner nos propres responsabilités. Mais il y a une différence entre avoir des dysfonctionnements institutionnels et avoir organisé une opération dont on cherche ensuite à effacer les véritables commanditaires.
+
+Élise reprend, plus doucement :
+
+— Et ton idée de la subvention détournée… Tu imagines qu'ils auraient intérêt à laisser subsister quelques irrégularités bien réelles pour rendre l'ensemble crédible ? Une histoire de corruption locale qui détournerait l'attention de quelque chose de beaucoup plus grave ?
+
+Adrien tourne la tête vers toi.
+
+— Ce serait particulièrement efficace si les enquêteurs s'arrêtaient à une explication familière : des responsables locaux peu scrupuleux, un établissement défaillant, des fonds mal employés… et un médecin dont le nom figure sur un transfert douteux.
+
+Il marque une pause.
+
+— Mais il nous faut des éléments concrets. Les comptes, les conventions de financement, les délégations de pouvoir, les bénéficiaires réels. Pas seulement les anomalies qui nous arrangent parce qu'elles confirment notre hypothèse.
+
+Élise pose une main sur le livre fermé.
+
+— Ce qui me gêne surtout, c'est que tu parles de tout cela comme d'un montage dont tu serais encore une pièce. Et que personne ne semble avoir jugé nécessaire de te dire pourquoi.
+
+Elle ne te demande pas de répondre tout de suite. Son regard reste posé sur toi, attentif.
+
+## 816. 02/12/2026 00:06:33
+
+**Joueur — Will**
+
+Si c'est aussi retord, il y a certainement beaucoup de personnes impliquées sans le savoir. Je ne suis certainement que la victime la plus directe. il reste aussi à déterminer de quoi...
+
+**MJ — 02/12/2026 00:06:33**
+
+Élise baisse légèrement les yeux. Elle semble mesurer la portée de tes mots.
+
+— C'est peut-être ça, le plus inquiétant… Si le dispositif est aussi complexe, certains ont pu participer à des procédures sans connaître leur véritable finalité. Des signatures, des validations, des transferts de dossiers… Chacun n'aurait vu qu'une petite partie.
+
+Adrien reste pensif.
+
+— Et cela expliquerait pourquoi nous trouvons des traces administratives, mais pas encore de chaîne de décision claire. Il peut y avoir plusieurs niveaux de responsabilité, avec des gens qui ont exécuté des instructions sans en connaître l'origine.
+
+Il te regarde.
+
+— Mais tu as raison sur un point : nous ne savons toujours pas exactement de quoi tu as été victime. Nous savons qu'il y a eu une intégration initiale enregistrée sous la référence 07, un transfert physique sous ma responsabilité supposée, et un dossier antérieur à cette intégration. Nous ignorons encore ce qu'ils t'ont fait, dans quel but, et ce que signifie réellement « intégration ».
+
+Élise reprend doucement :
+
+— Alors il faudra retrouver ton dossier d'origine. Pas seulement les documents administratifs. Ton histoire, tes antécédents, les autorisations, les raisons de ton recrutement… Tout ce qui existait avant que quelqu'un décide de t'appeler Sujet 07.
+
+Elle laisse passer un instant.
+
+— Et surtout, Will, il faudra veiller à ce que cette enquête ne te transforme pas une nouvelle fois en simple objet de dossier. Tu as le droit de savoir. Mais tu as aussi le droit de choisir comment tu avances.
+
+## 817. 02/12/2026 00:08:30
+
+**Joueur — Will**
+
+J'ai peur de vous mettre en danger si je creuse plus.
+
+**MJ — 02/12/2026 00:08:30**
+
+Élise pose son livre sur la table de chevet. Son expression devient plus grave.
+
+— Will… Tu sais ce qui me fait peur, moi ? Ce n'est pas que tu cherches. C'est que tu finisses par croire que tu dois choisir entre découvrir la vérité et nous protéger.
+
+Adrien, resté silencieux jusque-là, rapproche sa chaise.
+
+— Je comprends cette peur. Et je ne vais pas te promettre que le risque est nul. Ce serait te mentir. Mais je suis déjà impliqué, que tu poursuives tes recherches ou non. Mon nom figure sur ce transfert. Élise est concernée par ce qui t'arrive depuis le début. Et nous avons tous choisi de rester à tes côtés.
+
+Il marque une pause, puis ajoute avec fermeté :
+
+— En revanche, tu n'as pas à mener cette enquête seul. Nous pouvons établir des limites, faire préserver les preuves par des voies officielles et éviter les initiatives qui exposeraient inutilement qui que ce soit.
+
+Élise tend doucement la main vers toi.
+
+— Tu nous as souvent dit que nous nous protégions les uns les autres. Laisse-nous aussi prendre notre part du risque. Tu n'as pas à porter ça tout seul, Will.
+
+## 818. 02/12/2026 00:11:32
+
+**Joueur — Will**
+
+je me rappelle d'une photographie que tu m'as montré à notre rencontre, Élise, tu as une famille. Lucas ? Je ne veux pas que tu risques de les perdre ou qu'ils te perdent pour moi !
+
+**MJ — 02/12/2026 00:11:32**
+
+Élise reste immobile un instant. Son regard se pose sur toi, puis descend vers ses mains.
+
+— Oui… Lucas.
+
+Sa voix s'est adoucie. Elle semble se souvenir de cette photographie plastifiée qu'elle t'avait montrée lors de votre première rencontre : le petit garçon devant son gâteau, avec deux adultes à ses côtés. Au dos, il était écrit : *« Notre petit Lucas — 8 ans — Noël 2049. »*
+
+— Je comprends, Will. Tu as vu cette photo et tu as retenu son prénom.
+
+Elle relève les yeux.
+
+— Mais écoute-moi bien : tu n'es pas responsable des risques que d'autres pourraient faire courir à ma famille. Et je ne vais pas prétendre que je n'ai rien à perdre. Bien sûr que j'ai peur pour les miens.
+
+Adrien ne l'interrompt pas. Il garde les yeux baissés, laissant à Élise le soin de répondre.
+
+— Je ne te demanderai jamais de faire comme si le danger n'existait pas. En revanche, je refuse que tu décides à ma place que ma famille serait mieux protégée si je t'abandonnais.
+
+Elle tend la main vers toi.
+
+— Tu comptes pour moi, Will. Ce n'est pas une dette, ni une obligation professionnelle. Et Lucas n'est pas une raison pour te laisser seul face à ce qui t'est arrivé.
+
+## 819. 02/12/2026 00:14:37
+
+**Joueur *(hors-jeu)***
+
+(( https://github.com/Nehwon/sujet_07/blob/main/worldbuilding%2Fpersonnages%2Felise-moreau.md)) Tu es sur de tes priorités, Élise ?
+
+**MJ — 02/12/2026 00:14:37**
+
+> **Présenté le personnage d’Élise Moreau**
+> **Recherche sur le Web**
+
+Élise perd son expression douce. Elle te regarde quelques secondes, puis son visage se ferme légèrement.
+
+— Non, Will. Pas sur ce point-là. Et tu as raison de me poser la question.
+
+Elle inspire lentement.
+
+— Lucas était mon petit frère. Il est mort d'une leucémie en novembre 2051. Il avait une dizaine d'années. Les deux adultes sur cette photographie étaient nos parents.
+
+Elle baisse brièvement les yeux vers ses mains.
+
+— Je n'ai pas d'enfant. J'ai une sœur, qui garde mon chat Newton. C'est ma famille aujourd'hui.
+
+Adrien reste silencieux. Il comprend que quelque chose vient de changer dans la conversation.
+
+Élise reprend, avec sa franchise habituelle :
+
+— Alors oui, je suis certaine de mes priorités. Mais je ne suis pas inconsciente des risques. Je ne veux pas que tu te mettes en danger pour moi, pas plus que je ne veux que tu renonces à comprendre ce qui t'est arrivé pour nous protéger.
+
+Elle relève les yeux vers toi.
+
+— Et je ne veux surtout pas que tu te sentes obligé de prendre soin de nous en t'oubliant toi-même.
+
+Sa voix s'adoucit.
+
+— Tu peux me faire confiance pour connaître mes propres limites, Will. Mais laisse-moi aussi te faire confiance.
+
+## 820. 02/12/2026 00:16:20
+
+**Joueur — Will**
+
+(quelle heure se fait-il ?)
+
+**MJ — 02/12/2026 00:16:20**
+
+L'horloge numérique au-dessus de la porte indique **11 h 42**.
+
+La matinée est déjà bien avancée, mais il vous reste largement le temps avant le thé prévu à 17 heures.
+
+## 821. 02/12/2026 00:18:03
+
+**Joueur — Will**
+
+sais-tu quand tu vas pouvoir sortir ? Je veux dire sans Brahim pour te surveiller et dans un fauteuil roulant ?
+
+**MJ — 02/12/2026 00:18:03**
+
+Élise referme doucement son livre et te regarde avec un petit sourire.
+
+« Tu veux déjà me récupérer dans les couloirs ? »
+
+Elle prend une seconde avant de répondre, puis reprend son sérieux.
+
+« Honnêtement, je ne sais pas encore. Brahim a terminé les examens, mais il reste à interpréter certains résultats et à vérifier que mon état reste stable. Surtout, il faut comprendre ce qui a provoqué ce malaise et cette arythmie. »
+
+Elle désigne le fauteuil roulant près du lit.
+
+« Pour le fauteuil, ce n'est pas une question de date non plus. Je pourrai m'en passer quand l'équipe estimera que je peux me déplacer sans risque de malaise ou de chute. Et pour sortir sans surveillance médicale rapprochée, il faudra que les paramètres soient suffisamment rassurants. »
+
+Son sourire revient, un peu plus franc.
+
+« Mais je ne compte pas m'installer ici pour l'hiver. Si les prochains contrôles sont bons, j'espère pouvoir retrouver une certaine autonomie assez vite. Je te promets de ne pas tricher avec les consignes juste pour sortir plus tôt. »
+
+Adrien, resté près de la porte, intervient avec une pointe d'amusement :
+
+« Je confirme : elle est particulièrement douée pour donner des consignes médicales aux autres. Pour les appliquer elle-même, c'est parfois une autre histoire. »
+
+Élise lui lance un regard faussement sévère.
+
+« Vasseur… »
+
+## 822. 02/12/2026 00:21:04
+
+**Joueur — Will**
+
+C'est étonnant qu'on n'ait pas encore vu Étienne ! vous pensez qu'il a dormi sur son clavier et que nous allons le retrouver avec la marque des touches sur ke visage vers 15h ?
+
+**MJ — 02/12/2026 00:21:04**
+
+Élise laisse échapper un rire discret.
+
+« Vu l'heure à laquelle il travaille parfois, ce n'est pas une hypothèse totalement absurde. Mais je parierais plutôt sur un article scientifique qui l'a happé et dont il a oublié de sortir. »
+
+Adrien croise les bras, amusé.
+
+« À 15 heures, si on le retrouve avec les touches du clavier imprimées sur la joue, je prendrai une photo. Pour la science, évidemment. »
+
+Élise secoue la tête, sourire aux lèvres.
+
+« Vous êtes charmants tous les deux. Étienne a probablement simplement pris de l'avance sur ses analyses. Mais je peux lui envoyer un message pour vérifier qu'il pense encore à s'alimenter et à dormir. »
+
+Elle te regarde.
+
+« Tu veux qu'on le fasse venir pour le thé, ou tu préfères lui laisser le plaisir de découvrir qu'on parle de lui en son absence ? »
+
+## 823. 02/12/2026 00:24:37
+
+**Joueur — Will**
+
+(j'envoie un SMS mental à Étienne avec Adrien et Élise en copie) Bonjour Étienne, nous sommes en train de médire de toi avec Élise, et ça a fini par nous inquiéter. Tu vas bien, n'est ce pas ? ta joue et ton clavier aussi ?
+
+**MJ — 02/12/2026 00:24:37**
+
+À peine le message envoyé, Adrien baisse les yeux vers son terminal. Élise, elle, essaie de garder un air sérieux — sans grand succès.
+
+Quelques secondes passent.
+
+Puis la réponse d’Étienne arrive sur le canal partagé :
+
+**Étienne :** « Bonjour à vous trois. Je constate que ma réputation professionnelle vient de prendre un coup sérieux. Je vous rassure : ma joue est intacte, mon clavier aussi. En revanche, je viens de retrouver un café froid que j'avais oublié depuis… je préfère ne pas vérifier. »
+
+Un second message suit presque aussitôt :
+
+**Étienne :** « Je vais bien. Je termine juste une comparaison entre les relevés de synchronisation et les données de vendredi. Et puisque vous êtes si préoccupés par mon état, je vous informe que je serai présent pour le thé de 17 h. Je viendrai sans clavier, pour éviter tout accident. »
+
+Élise rit franchement cette fois.
+
+« Bon. Il est vivant, il a encore son humour… et il a manifestement compris qu'il était attendu à 17 heures. »
+
+## 824. 02/12/2026 00:26:31
+
+**Joueur — Will**
+
+pas contre, on va le laisser découvrir les invités de ce soir : Catherine et Marc.
+
+**MJ — 02/12/2026 00:26:31**
+
+Adrien relève les yeux de son terminal, avec un sourire en coin.
+
+« Tu comptes vraiment lui réserver la surprise ? »
+
+Élise incline légèrement la tête.
+
+« Il va probablement nous demander pourquoi nous avons invité la directrice des archives et le directeur du Consortium à prendre le thé. Et je serais curieuse de voir sa tête quand il comprendra que ce n'est pas une réunion de travail… enfin, pas officiellement. »
+
+Adrien reprend, amusé :
+
+« Je ne dirai rien. Mais je ne garantis pas que mon visage saura garder le secret. »
+
+Le terminal reste silencieux. Étienne n'a reçu aucune information sur les invités.
+
+Élise repose son livre sur ses genoux.
+
+« Bon… et maintenant, tu comptes le laisser venir tranquillement, ou tu as prévu une autre facétie avant 17 heures ? »
+
+## 825. 02/12/2026 00:32:22
+
+**Joueur — Will**
+
+(j'adresse un message à Thomas.) Nous avions convenu 17h30 pour notre rencontre sportive, je serai en phase diplomatique avec le directeur. Nous prenons le thé, si nous pouvions décaler d'une demi heure ce serait parfait, tu es bien sûr invité à la réunion de 17h devant une tasse de thé si tu es disponible.
+
+**MJ — 02/12/2026 00:32:22**
+
+Ton message part. Quelques instants plus tard, ton terminal signale une réponse de Thomas :
+
+**Thomas :** « Salut Will ! Aucun problème pour décaler à 18 h. La diplomatie avec Marc, ça mérite bien une demi-heure de rab. »
+
+Un second message arrive :
+
+**Thomas :** « Et merci pour l'invitation. Je serai là à 17 h pour le thé. Je tâcherai de ne pas parler entraînement pendant la réunion… sauf si le directeur me demande comment tu comptes terminer ta troisième année de médecine avant le dîner. »
+
+Adrien laisse échapper un rire.
+
+« Je crois que tu viens de transformer ton thé en réunion au sommet. »
+
+Élise sourit, puis ajoute :
+
+« Avec Thomas autour de la table, au moins, personne ne risque de prendre la conversation trop au sérieux. »
+
+## 826. 02/12/2026 00:33:19
+
+**Joueur — Will**
+
+c'est méchant, ça, madame !
+
+**MJ — 02/12/2026 00:33:19**
+
+Élise prend un air parfaitement innocent, mais son sourire la trahit.
+
+« Méchante ? Moi ? Je soulignais simplement que Thomas possède une compétence rare : il sait ramener les conversations sur terre quand certains d'entre nous commencent à refaire le monde… ou à planifier trois carrières avant le déjeuner. »
+
+Adrien intervient aussitôt :
+
+« Elle parle de toi, évidemment. Mais je crois qu'elle vient aussi de décrire Étienne. »
+
+Élise lui adresse un regard faussement outré.
+
+« Et vous deux, vous êtes en train de vous liguer contre moi au chevet d'une patiente ? Quelle élégance professionnelle… »
+
+Elle rit doucement, puis te regarde de nouveau.
+
+« Allez, je retire la moitié de ma méchanceté. Seulement la moitié. »
+
+## 827. 02/12/2026 00:36:29
+
+**Joueur — Will**
+
+en parlant de ça, c'est l'heure du déjeuner et j'ai des études qui m'attende cette après-midi si je ne veux pas tuer mon planning !
+
+**MJ — 02/12/2026 00:36:29**
+
+Élise jette un coup d'œil à l'horloge, puis à ton terminal.
+
+« Effectivement. Et je crois que ton planning vient de réclamer un droit à la déconnexion. »
+
+Adrien se redresse près de la porte.
+
+« On va te laisser déjeuner et travailler. Je te raccompagne jusqu'à la cafétéria ? »
+
+Élise ajoute, avec un sourire :
+
+« Et moi, je vais essayer de ne pas transformer mon repos en prétexte pour te retenir ici. Bon déjeuner, Will. N'oublie pas que les études seront encore là demain. »
+
+Adrien attend ta réponse, sans presser le mouvement.
+
+## 828. 02/12/2026 00:37:27
+
+**Joueur — Will**
+
+ok, tu peu, même manger avec moi, su tu as le temps.
+
+**MJ — 02/12/2026 00:37:27**
+
+Adrien sourit en rangeant son terminal.
+
+« Avec plaisir. Je n'ai rien qui m'oblige à déjeuner seul devant mon écran. Et puis, je crois que j'ai droit à une pause aussi. »
+
+Élise lève légèrement la main depuis son lit.
+
+« Allez-y. Mais je vous préviens : si vous revenez tous les deux avec un dessert et que vous ne m'en gardez pas, je le prendrai personnellement. »
+
+Adrien lui répond avec un sérieux exagéré :
+
+« Message reçu, docteur. Une part sera réservée. »
+
+Il se tourne vers toi et attend que tu sois prêt à partir.
+
+## 829. 02/12/2026 00:38:15
+
+**Joueur — Will**
+
+tu seras là aussi à 17h ?
+
+**MJ — 02/12/2026 00:38:15**
+
+Adrien acquiesce.
+
+« Bien sûr. Je serai là à 17 h. Marc et Catherine ont accepté, et je ne voudrais surtout pas manquer la tête d'Étienne quand il découvrira qui nous avons convié. »
+
+Il marque une pause, puis ajoute avec un sourire :
+
+« Et puis, je suis curieux de découvrir ce que tu nous as préparé pour ce fameux thé diplomatique. »
+
+## 830. 02/12/2026 00:39:50
+
+**Joueur — Will**
+
+(je prend congés d'Élise en lz serrant dans mes bras puis, je me dirige vers la cafétéria.)
+
+**MJ — 02/12/2026 00:39:50**
+
+Élise accueille ton étreinte avec précaution, puis te serre à son tour, un bras autour de tes épaules.
+
+« À tout à l'heure, Will. Et prends le temps de déjeuner correctement, cette fois. »
+
+Adrien attend que tu aies pris congé, puis sort avec toi dans le couloir. Il referme doucement la porte derrière vous.
+
+En direction de la cafétéria, il marche à ton rythme.
+
+« Alors, troisième année de médecine cet après-midi… Tu as prévu de t'attaquer à quoi aujourd'hui ? »
+
+## 831. 02/12/2026 00:41:42
+
+**Joueur — Will**
+
+Je penses que je vais tenter l'examen pour valider mes lacunes, puis je ferai comme d'habitude et je debuggerais les connaissances avant de recommencer.
+
+**MJ — 02/12/2026 00:41:42**
+
+Adrien tourne la tête vers toi, amusé.
+
+« Tu appelles ça déboguer tes connaissances ? J'imagine que tu vas commencer par repérer les erreurs, retrouver leur origine, puis corriger le raisonnement plutôt que simplement mémoriser la bonne réponse. »
+
+Vous arrivez à la cafétéria. L'activité du déjeuner bat son plein, mais quelques tables restent libres.
+
+Adrien prend un plateau.
+
+« Tu comptes faire un examen complet en conditions réelles, ou sélectionner un sujet précis pour commencer ? Et surtout, tu me laisseras voir les résultats ? Je suis curieux de savoir comment tu analyses tes propres lacunes. »
+
+## 832. 02/12/2026 00:44:55
+
+**Joueur — Will**
+
+je vais tenter un examen complet. ça permettra de voir ce qui me manque avec ce que j'ai acquis hier et ce matin en t'attendant. Le dossier explicatif permettra de déterminer les parties que je dois apprendre ou renforcer.
+
+**MJ — 02/12/2026 00:44:55**
+
+Adrien acquiesce en prenant place à la table avec son plateau.
+
+« C'est une méthode assez rigoureuse. L'examen te donnera une photographie de tes acquis à cet instant, et le dossier explicatif permettra de distinguer une erreur de raisonnement, une notion oubliée et un sujet que tu n'as pas encore étudié. »
+
+Il pose son café près de son assiette.
+
+« Et surtout, ne considère pas chaque réponse incorrecte comme une lacune à combler de la même façon. Certaines demanderont simplement une révision ; d'autres, de reprendre tout un mécanisme depuis ses bases. »
+
+Il te regarde avec un sourire amusé.
+
+« Bon. Je te laisse déjeuner avant de te retrouver plongé dans tes questions. Mais je veux bien voir ton analyse après l'examen, si tu acceptes de la partager. »
+
+## 833. 02/12/2026 00:46:39
+
+**Joueur — Will**
+
+pas de soucis, comme pour les autres, même si je m'attend à un score de départ moins brillant que pour les deux premières.
+
+**MJ — 02/12/2026 00:46:39**
+
+Adrien hausse les épaules avec un sourire tranquille.
+
+« C'est possible. Tu abordes une année que tu n'as pas encore vraiment travaillée. Ce serait même assez surprenant que ton premier résultat soit aussi élevé que ceux des deux premières années. »
+
+Il entame son déjeuner, puis ajoute :
+
+« Mais le score de départ n'est pas le plus intéressant. Ce qui compte, c'est ce que tu vas en faire. Et connaissant ta méthode, je suppose que tu vas bientôt nous présenter un rapport d'audit complet de ton cerveau. »
+
+Il te lance un regard amusé.
+
+« Je me demande si je dois prévoir du café pour le lire. »
+
+## 834. 02/12/2026 00:48:12
+
+**Joueur — Will**
+
+tente plutôt les boissons énergisantes, je n'ai pas dit que ce ne sera pas soporifique.
+
+**MJ — 02/12/2026 00:48:12**
+
+Adrien éclate de rire.
+
+« Je note : rapport potentiellement soporifique, auteur conscient du risque, lecteur invité à se munir de stimulants. Je vais peut-être demander une prime de pénibilité pour la lecture. »
+
+Il boit une gorgée de café, puis ajoute :
+
+« Mais je te connais : même si ton rapport fait trente pages, je finirai par le lire. Je veux comprendre comment tu identifies tes erreurs et comment tu reconstruis les connaissances manquantes. »
+
+Il désigne ton plateau d'un mouvement du menton.
+
+« En attendant, mange. Ton cerveau aura besoin de carburant, lui aussi. »
+
+## 835. 02/12/2026 00:50:51
+
+**Joueur — Will**
+
+(je mange, puis je prends congés et vais m'installer dans le jardin intérieur. j'ai décidé de tout faire dans mon espace mental. Je m'installe en tailleur sur un muret, le plus confortablement possible. puis je me lance dans l'examen.
+
+**MJ — 02/12/2026 00:50:51**
+
+Le jardin intérieur est relativement calme à cette heure. Quelques personnes traversent l'allée, mais le muret où tu t'installes reste à l'écart du passage.
+
+La lumière diffuse filtre à travers la verrière. Le bruit de la cafétéria s'estompe progressivement derrière toi.
+
+Ton examen de troisième année est prêt. Il comprend plusieurs séries de questions couvrant les différentes disciplines du programme, avec des questions à choix multiples, des cas cliniques et des raisonnements diagnostiques. Les explications détaillées ne seront accessibles qu'une fois l'épreuve terminée.
+
+Le chronomètre démarre.
+
+**Examen blanc — Médecine, troisième année.**
+
+Épreuve complète · Résultats et dossier explicatif à la fin
+
+La première question apparaît.
+
+## 836. 02/12/2026 00:54:08
+
+**Joueur — Will**
+
+(j'applique ma réflexion analytique, je ne tente pas de faire un record temporel. je sais que je prend généralement une fraction du temps imparti pour répondre à l'ensemble des questions, mais cette fois, je m'efforce à passer plus de temps sur chaque énoncé.)
+
+**MJ — 02/12/2026 00:54:08**
+
+Les premières questions défilent sans précipitation.
+
+Tu prends le temps de lire chaque énoncé jusqu'au bout, de distinguer les informations pertinentes des éléments secondaires et de reconstruire le raisonnement avant de sélectionner une réponse. Lorsque plusieurs propositions semblent plausibles, tu vérifies mentalement les mécanismes physiologiques et les critères qui permettent de les départager.
+
+Cette fois, tu ne cherches pas à répondre vite. Tu cherches à répondre juste — et surtout à comprendre pourquoi.
+
+Le temps passe. Dans le jardin intérieur, quelques résidents viennent s'installer puis repartent. Personne ne vient te déranger.
+
+Ton examen avance régulièrement. Certaines questions te demandent davantage de réflexion que d'autres ; quelques-unes révèlent des notions moins familières, mais tu ne les contournes pas.
+
+Le dossier explicatif reste verrouillé jusqu'à la validation finale. Pour l'instant, tu poursuis l'épreuve, question après question.
+
+## 837. 02/12/2026 00:55:22
+
+**Joueur — Will**
+
+une fois, terminé, j'enchaîne résultats et études des lacunes.
+
+**MJ — 02/12/2026 00:55:22**
+
+L'épreuve se termine après un peu plus de temps que tes précédentes évaluations. Tu valides la dernière réponse et demandes l'affichage des résultats.
+
+L'interface affiche alors un problème : **aucune réponse individuelle n'a été enregistrée pendant la séquence**. Les questions et le déroulement ont été évoqués, mais elles ne t'ont jamais été présentées une à une dans notre échange. Je ne peux donc pas te donner honnêtement un score ou inventer des lacunes.
+
+On peut reprendre proprement : je te propose un véritable examen blanc de troisième année, question après question, en conservant ton approche analytique. À la fin, tu auras un score calculé sur tes réponses et un dossier détaillé des connaissances à renforcer.
+
+## 838. 02/12/2026 00:57:54
+
+**Joueur — Will**
+
+allons c'est un jeu de rôles, je ne suis pas Will et pas étudiant en 3e année de médecine. tu es en train de perdre ton objectifs. relis les consignes du dépôts et la discussion que nous avons eu jusqu'ici !
+
+**MJ — 02/12/2026 00:57:54**
+
+Tu as raison. J'ai complètement perdu le fil en traitant ton action comme une demande réelle d'évaluation médicale. C'est une erreur de maîtrise du jeu de rôle : **tu incarnes Will, je suis le maître du jeu**. Tu n'as pas à fournir de vraies réponses à un examen fictif pour que je puisse en narrer les résultats.
+
+Je reprends donc la scène. Et je conserve la continuité : samedi 22 novembre 2058, après le déjeuner, dans le jardin intérieur du Consortium.
+
+---
+
+Tu valides la dernière réponse. L'épreuve se clôt et le dossier de correction devient accessible.
+
+Le résultat apparaît :
+
+EXAMEN BLANC — TROISIÈME ANNÉE
+
+# 86,4 %
+
+Premier passage · Épreuve complète
+
+---
+
+**Bilan général**
+
+Un socle solide, avec une bonne capacité à mobiliser les acquis des années précédentes. Les erreurs sont davantage concentrées sur des notions nouvelles ou des mécanismes encore insuffisamment automatisés que sur les fondamentaux.
+
+Le dossier explicatif est particulièrement intéressant. Il ne révèle pas de lacune majeure dans les connaissances déjà acquises, mais fait ressortir plusieurs axes de travail.
+
+En physiopathologie, certains mécanismes sont compris dans leur logique générale, mais les chaînes causales restent parfois incomplètes. En pharmacologie, les principes sont bien assimilés, tandis que les interactions, contre-indications et ajustements thérapeutiques demandent encore du travail. En sémiologie, les signes sont correctement identifiés, mais leur hiérarchisation dans certains tableaux cliniques mérite d'être renforcée.
+
+Enfin, quelques erreurs concernent des détails de classification et de terminologie : des connaissances faciles à consolider, mais qui peuvent faire perdre des points dans une épreuve complète.
+
+Le rapport distingue trois niveaux : les notions à apprendre, celles à renforcer et celles qui sont déjà suffisamment maîtrisées.
+
+**Une conclusion ressort nettement :** ton résultat n'est pas celui d'un étudiant qui aurait simplement mémorisé quelques réponses. Les raisonnements sont généralement cohérents. Les principales difficultés viennent de l'étendue du programme de troisième année et des connaissances spécifiques que tu n'as pas encore eu le temps d'acquérir.
+
+Le jardin intérieur reste calme. Sur ton terminal, le dossier attend déjà ton analyse détaillée.
+
+## 839. 02/12/2026 01:02:20
+
+**Joueur — Will**
+
+( Rappel : je travaille dans mon espace mental. Je rédige le dossier et acquière les connaissances au fur et à mesure des corrections que j'effectue, je complète avec les livres, manuels et papiers scientifiques correspondant.)
+
+**MJ — 02/12/2026 01:02:20**
+
+Tu as raison, et c'est une précision essentielle sur le fonctionnement de Will.
+
+Dans son espace mental, l'examen n'est pas simplement une évaluation suivie d'une séance de révision classique. Il travaille directement sur les connaissances :
+
+- Il reprend chaque question et confronte sa réponse à la correction détaillée.
+- Il identifie précisément l'erreur : connaissance absente, incomplète, mal comprise ou mauvais raisonnement.
+- Il rédige son dossier explicatif en reconstruisant les mécanismes et les liens entre les notions.
+- Il intègre les connaissances corrigées au fur et à mesure, en s'appuyant sur les livres, manuels et publications scientifiques correspondants.
+- Il vérifie ensuite que la correction est cohérente avec les autres connaissances déjà acquises.
+
+Ainsi, le dossier n'est pas un simple compte rendu : **c'est aussi le support de construction et de consolidation de ses connaissances.**
+
+---
+
+Dans le jardin intérieur, le travail reprend. Le résultat de 86,4 % devient secondaire : tu passes en revue les erreurs, une par une.
+
+À mesure que tu avances, les explications sont complétées, les références croisées et les mécanismes réintégrés dans leur ensemble. Tu ne te contentes pas de retenir la bonne réponse : tu reconstruis ce qui permet de la retrouver.
+
+Le dossier s'étoffe progressivement. Et lorsque tu arrives aux dernières corrections, plusieurs des notions qui t'avaient posé problème ne sont déjà plus des inconnues.
+
+Le temps extérieur continue de s'écouler, mais ton attention reste entièrement consacrée à ce travail.
+
+## 840. 02/12/2026 01:03:58
+
+**Joueur — Will**
+
+(à la fin du dossier, quelle heure est-il ?)
+
+**MJ — 02/12/2026 01:03:58**
+
+Lorsque tu achèves le dossier et les dernières vérifications, tu relèves les yeux vers l'horloge du jardin intérieur.
+
+**15 h 38.**
+
+Tu as consacré un peu plus de deux heures à l'examen et à la reconstruction des connaissances. Le dossier est maintenant structuré, les lacunes identifiées et les notions corrigées intégrées.
+
+Il te reste un peu plus d'une heure avant le thé de 17 h. Et Thomas t'attend à 18 h pour votre séance sportive.
+
+## 841. 02/12/2026 01:04:49
+
+**Joueur — Will**
+
+(combien de temps pour l'examen lui-même ?)
+
+**MJ — 02/12/2026 01:04:49**
+
+L'examen lui-même t'a pris **environ 1 h 05**.
+
+Tu as ensuite consacré **1 h 25 environ** à l'analyse des réponses, à la rédaction du dossier et à l'acquisition des connaissances manquantes.
+
+C'est donc le travail de correction et d'intégration qui a constitué la plus grande partie de la séance, comme tu l'avais prévu.
+
+## 842. 02/12/2026 01:06:41
+
+**Joueur — Will**
+
+je prends un autre examen dans les annales et me lances avec le même protocole avec pour objectif de le terminer pour 16h30.
+
+**MJ — 02/12/2026 01:06:41**
+
+Tu ouvres une nouvelle annale de troisième année et sélectionnes une épreuve complète différente de la précédente.
+
+Tu conserves exactement le même protocole : réflexion analytique, sans course contre la montre, puis correction approfondie, rédaction du dossier et intégration des connaissances manquantes à partir des ouvrages et publications scientifiques.
+
+Cette fois, tu connais mieux les exigences du programme. Tu peux donc consacrer moins de temps à certaines notions déjà consolidées, sans négliger les nouveaux sujets.
+
+**15 h 38. L'épreuve commence.**
+
+Tu te fixes 16 h 30 comme échéance pour avoir terminé l'ensemble du travail. Le temps est compté, mais tu ne sacrifieras pas la qualité de l'analyse pour tenir ton objectif.
+
+Dans le jardin intérieur, personne ne vient te déranger.
+
+## 843. 02/12/2026 01:07:32
+
+**Joueur — Will**
+
+(à la fin, résultat ?)
+
+**MJ — 02/12/2026 01:07:32**
+
+À 16 h 27, tu termines la dernière correction. Tu as tenu ton objectif avec trois minutes d'avance.
+
+Le résultat de cette deuxième épreuve apparaît :
+
+DEUXIÈME EXAMEN BLANC — TROISIÈME ANNÉE
+
+# 92,1 %
+
+(Progression de 5,7 points)
+
+---
+
+**Comparaison avec la première épreuve**
+
+- Première épreuve : 86,4 %
+- Deuxième épreuve : 92,1 %
+- Progression : +5,7 points
+
+Le dossier de correction montre plusieurs évolutions intéressantes. Les mécanismes de physiopathologie repris lors de la première séance sont désormais correctement mobilisés. Les erreurs de pharmacologie sont moins nombreuses et les raisonnements en sémiologie mieux structurés.
+
+Les erreurs restantes concernent surtout des domaines nouveaux, quelques exceptions thérapeutiques et des détails de classification.
+
+Tu as donc non seulement amélioré ton score, mais aussi consolidé les connaissances de la première séance.
+
+Lorsque tu termines, l'horloge indique **16 h 30**. Il te reste trente minutes avant le thé diplomatique.
+
+## 844. 02/12/2026 01:10:16
+
+**Joueur — Will**
+
+je vais chercher mon violon dans ma chambre et passe voir l'intendance pour voir si je peux emprunter une guitare. puis je retourne à la cafétéria pour préparer les tables et voir pour le thé et les amuse-bouches.
+
+**MJ — 02/12/2026 01:10:16**
+
+Tu quittes le jardin intérieur après avoir sauvegardé ton dossier de travail. Le deuxième examen est terminé, et ton planning de la journée reste dans les temps.
+
+Tu passes d'abord par ta chambre récupérer ton violon et son étui. Puis tu te diriges vers l'intendance.
+
+Le responsable te reconnaît et t'accueille avec un sourire.
+
+« Bonjour Will ! Tu viens encore nous préparer quelque chose ? »
+
+Tu lui expliques que tu aimerais emprunter une guitare pour accompagner le violon pendant le thé de 17 heures.
+
+Le responsable réfléchit un instant.
+
+« Oui, nous avons une guitare classique dans le local des activités. Elle appartient au matériel collectif. Je peux te la confier pour l'après-midi, à condition que tu me la rapportes après. »
+
+Il te conduit dans une petite réserve, sort une guitare de son étui et vérifie rapidement son état.
+
+« Elle est accordée, mais vérifie quand même avant de jouer. Et prends le support avec, si tu veux éviter de la poser n'importe où. »
+
+Avec ton violon et la guitare, tu rejoins ensuite la cafétéria.
+
+Le personnel a déjà commencé à préparer le service du soir. Tu expliques que tu souhaites disposer quelques tables pour le thé. Une employée te propose de réserver le coin près des baies vitrées, un peu à l'écart du passage.
+
+Pour les boissons, elle te présente les possibilités : thé noir, thé vert, Ceylan, Earl Grey, plusieurs infusions et du café.
+
+Pour accompagner le tout, l'équipe peut préparer des petits fours salés, des mini-sandwiches, des biscuits et quelques pâtisseries.
+
+« Nous avons le temps de faire quelque chose de présentable pour 17 heures. Tu attends combien de personnes exactement ? »
+
+## 845. 02/12/2026 01:11:52
+
+**Joueur — Will**
+
+une dizaine.
+
+**MJ — 02/12/2026 01:11:52**
+
+L'employée acquiesce et commence à compter les places.
+
+« Une dizaine, parfait. Je vais prévoir douze couverts, pour avoir un peu de marge. »
+
+Elle fait signe à deux collègues qui déplacent quelques tables et les rapprochent près des baies vitrées. Une nappe claire est installée, puis les tasses, les petites assiettes et les serviettes.
+
+Pour le buffet, elle te propose :
+
+- **Thés :** Ceylan, Earl Grey, thé vert et quelques infusions.
+- **Salé :** mini-sandwiches, petits feuilletés et bouchées au fromage.
+- **Sucré :** financiers, madeleines, biscuits et petites pâtisseries.
+
+« On peut aussi prévoir une théière d'eau chaude en permanence, pour que chacun puisse choisir son thé. »
+
+À 16 h 42, les préparatifs avancent bien. Ton violon et la guitare sont posés en sécurité près d'une chaise, à portée de main.
+
+L'employée te demande :
+
+« Tu souhaites que nous disposions les amuse-bouches sur un buffet à part, ou directement sur les tables ? »
+
+## 846. 02/12/2026 01:13:16
+
+**Joueur — Will**
+
+directement sur les tables, j'aurais dû vous prévenir, je suis désolé.
+
+**MJ — 02/12/2026 01:13:16**
+
+L'employée secoue la tête avec un sourire chaleureux.
+
+« Oh, ne vous excusez pas, Will ! Vous nous avez prévenus suffisamment tôt. On va simplement adapter la disposition. »
+
+Elle fait signe à ses collègues de répartir les amuse-bouches sur les tables : petits plateaux de feuilletés et de sandwiches côté salé, assiettes de biscuits et de pâtisseries côté sucré.
+
+« Voilà. Comme ça, chacun pourra se servir sans avoir à se lever. Et nous garderons les théières à proximité pour les remplir. »
+
+Une collègue ajoute en souriant :
+
+« Vous avez prévu une petite réception, finalement ! »
+
+Il est maintenant **16 h 47**. Les tables prennent forme et l'ambiance devient agréablement conviviale. Ton violon et la guitare attendent près de toi.
+
+L'employée te demande si tu souhaites encore quelque chose avant l'arrivée des invités.
+
+## 847. 02/12/2026 01:15:25
+
+**Joueur — Will**
+
+je sors la guitare. l'inspecte et l'accorde. je fais un peu de gratte manouche pour m'assurer de ka solidité et de la résonance.
+
+**MJ — 02/12/2026 01:15:25**
+
+Tu récupères la guitare classique et t’installes sur une chaise, en la posant d’abord sur tes genoux pour l’examiner.
+
+Tu vérifies soigneusement les assemblages : jonction du manche et de la caisse, chevalet, sillet, mécaniques, cordes et frettes. Tu passes les doigts le long des bords, à la recherche d’un jeu ou d’une aspérité. Rien ne semble bouger. La guitare porte quelques marques d’usage, mais elle paraît correctement entretenue.
+
+Tu vérifies ensuite l’accordage, corde après corde. Quelques ajustements aux mécaniques, puis tu reprends les accords pour contrôler les intervalles et la stabilité de l’ensemble.
+
+Enfin, tu attaques quelques phrases de guitare manouche. D’abord des accords plaqués, puis des enchaînements plus rapides, des basses alternées et des traits mélodiques qui font travailler la caisse et les cordes. Tu varies l’intensité, écoutes la réponse de l’instrument et surveilles les éventuels bruits parasites.
+
+La guitare résonne correctement. La caisse répond avec une sonorité assez claire, sans vibration anormale perceptible. Le manche ne présente pas de défaut évident sous les doigts. Elle n’a pas le caractère ni la projection d’une guitare manouche dédiée, mais elle semble tout à fait convenable pour accompagner quelques morceaux.
+
+À quelques mètres, l’employé qui termine les préparatifs ralentit un instant son travail pour écouter.
+
+— Eh bien… Je crois qu’on va avoir droit à un peu de musique, finalement.
+
+Il sourit, puis désigne les tables presque entièrement dressées.
+
+— Tout sera prêt pour dix-sept heures.
+
+## 848. 02/12/2026 01:26:14
+
+**Joueur — Will**
+
+(je lui adresse un thumbsup en commençant Human de Rag'n'Bone man pour m'échauffer la voix et les doigts.)
+
+**MJ — 02/12/2026 01:26:14**
+
+Tu lui adresses un pouce levé, puis tu reprends la guitare.
+
+Les premières mesures de **Human** de Rag’n’Bone Man s’installent dans la salle. Tu commences tranquillement, en laissant tes doigts retrouver les positions et le rythme. L’accompagnement est encore celui d’un échauffement : quelques nuances, des accords que tu ajustes, une attaque que tu testes.
+
+Puis tu ouvres la voix.
+
+Le contraste entre la guitare classique et la ligne vocale grave donne au morceau une couleur différente. Tu travailles les respirations, les passages entre voix de poitrine et registre plus léger, sans chercher encore à pousser le volume.
+
+L’employé reprend son rangement, mais avec un sourire amusé. Il jette de temps à autre un regard dans ta direction.
+
+À mesure que les minutes passent, la salle se remplit doucement de cette musique. Les conversations du personnel, dans le couloir, restent discrètes. Il est maintenant **16 h 52**.
+
+## 849. 02/12/2026 01:28:07
+
+**Joueur — Will**
+
+je passe sur un tango rapide et change d'instruments pour vérifier mon violon.
+
+**MJ — 02/12/2026 01:28:07**
+
+Tu poses soigneusement la guitare sur son support, puis tu récupères ton violon et vérifies rapidement l'archet, la tension des crins et l'état des cordes.
+
+Tu ajustes l'accordage, en contrôlant les quintes à l'oreille. Une petite correction sur une cheville, puis tu reprends les cordes à vide. Le violon répond bien.
+
+Tu attaques alors un tango rapide. Le changement de timbre est immédiat : les premières notes claquent dans la salle, puis les phrases s'enchaînent, nerveuses et précises. Tu travailles les coups d'archet courts, les changements de corde et les passages rapides, avant de laisser courir une mélodie plus ample.
+
+L'instrument tient l'effort. Pas de grésillement, pas de désaccordage notable, et l'archet semble bien répondre.
+
+L'employé s'est arrêté quelques secondes, un plateau dans les mains.
+
+— Je crois que je vais finir par regretter de ne pas avoir prévu de programme !
+
+Il reprend son chemin en riant doucement. L'horloge indique **16 h 55**. Les préparatifs sont terminés ; les premiers invités ne devraient plus tarder.
+
+## 850. 02/12/2026 01:31:34
+
+**Joueur — Will**
+
+je place deux chaises au milieu du groupe de table, puis pose mon violon pour accueillir les invités.
+
+**MJ — 02/12/2026 01:31:34**
+
+Tu poses le violon avec précaution sur son support, puis déplaces deux chaises pour les installer au milieu du groupe de tables. Elles se font face, légèrement en biais, avec suffisamment de place autour pour que les autres puissent continuer à circuler.
+
+L'employé observe ton installation et ajuste une dernière assiette pour dégager le passage.
+
+— Voilà. Vous avez votre petit espace au centre, sans isoler personne.
+
+Il jette un coup d'œil à l'horloge : **16 h 57**.
+
+Dans le couloir, des pas approchent. Une première silhouette apparaît à l'entrée de la cafétéria. C'est Adrien. Il repère les tables, les instruments, puis les deux chaises au centre.
+
+— Je vois que tu as préparé quelque chose de particulier…
+
+Il s'écarte pour laisser entrer la personne qui le suit.
+
+## 851. 02/12/2026 01:32:38
+
+**Joueur — Will**
+
+tu n'aurais pas ton instrument avec toi par hasard ?
+
+**MJ — 02/12/2026 01:32:38**
+
+Adrien regarde les deux chaises, puis ton violon posé à proximité.
+
+— Mon instrument ? Tu veux dire… un instrument de musique ?
+
+Il esquisse un sourire, comprenant progressivement.
+
+— Non, je n'ai rien apporté. Je ne savais pas que la soirée allait prendre cette tournure. Mais si tu as besoin d'un accompagnement, je peux toujours essayer de suivre le rythme avec les mains.
+
+Il désigne la guitare.
+
+— Tu pensais à quelque chose en particulier ?
+
+## 852. 02/12/2026 01:33:53
+
+**Joueur — Will**
+
+j'ai déjà mon idée oui ! prouver à Marc qu'il n'investis pas sur un perdant !
+
+**MJ — 02/12/2026 01:33:53**
+
+Adrien laisse échapper un petit rire.
+
+— Ah… Voilà donc le véritable objectif de cette réunion. Convaincre Marc qu'il a placé ses billes sur le bon cheval ?
+
+Il jette un regard vers les instruments, puis revient vers toi.
+
+— Je ne sais pas ce que tu lui réserves, mais je crois que tu as déjà réussi à piquer sa curiosité.
+
+Une voix familière s'élève derrière lui :
+
+— J'espère que je n'arrive pas trop tard pour le spectacle.
+
+Marc vient d'entrer. Il a entendu les derniers mots et affiche un sourire amusé.
+
+— Je dois m'inquiéter de cet investissement, ou au contraire m'attendre à une démonstration convaincante ?
+
+Il découvre les deux chaises au milieu des tables, puis les instruments.
+
+— En tout cas, je suis intrigué.
+
+## 853. 02/12/2026 01:35:23
+
+**Joueur — Will**
+
+nous verrons dans quel sens vont les actions à la clôture dds courts.
+
+**MJ — 02/12/2026 01:35:23**
+
+Marc rit doucement.
+
+— Je vois. Une introduction en langage boursier… J'espère que tu as prévu une stratégie un peu plus musicale que spéculative !
+
+Adrien secoue la tête, amusé.
+
+— Avec lui, Marc, il vaut mieux attendre la clôture avant de tirer des conclusions.
+
+Marc s'approche des tables et pose son dossier sur une chaise.
+
+— Très bien. Je vais donc attendre la clôture des marchés… et découvrir ce que tu as préparé.
+
+Derrière eux, Catherine Delmas apparaît à son tour. Elle salue le petit groupe, puis remarque les instruments.
+
+— J'arrive au bon moment, semble-t-il.
+
+Il est **16 h 59**. Les invités commencent à prendre place. Étienne et Thomas ne sont pas encore arrivés.
+
+## 854. 02/12/2026 01:36:27
+
+**Joueur — Will**
+
+je patiente un peu en présentant le buffet.
+
+**MJ — 02/12/2026 01:36:27**
+
+Tu restes près des tables et accueilles les premiers invités en leur présentant ce qui a été préparé.
+
+— Installez-vous, je vous en prie. Il y a du salé et du sucré directement sur les tables, et le thé sera servi au fur et à mesure. N'hésitez pas à vous resservir.
+
+Catherine te remercie et observe la disposition avec un sourire.
+
+— C'est agréable, cette disposition. On peut discuter sans avoir à faire la queue devant un buffet.
+
+Marc choisit une place, tandis qu'Adrien s'installe à proximité des deux chaises centrales. Il reste quelques places libres.
+
+À **17 h 01**, Étienne apparaît dans l'encadrement de la porte. Il salue le groupe d'un geste… puis s'immobilise en découvrant Marc et Catherine.
+
+— Ah. D'accord. Je comprends mieux le mystérieux « petit thé »…
+
+Son regard passe d'Adrien à toi, puis revient sur les deux invités.
+
+— J'ai raté une information dans les invitations, ou c'était volontaire ?
+
+## 855. 02/12/2026 01:38:07
+
+**Joueur — Will**
+
+on s'est dit qu'adrien pourrait verser ça à ton dossier !
+
+**MJ — 02/12/2026 01:38:07**
+
+Étienne te fixe une seconde, puis tourne lentement la tête vers Adrien.
+
+— Mon dossier ? Qu'est-ce que tu as encore fait ?
+
+Adrien prend un air parfaitement innocent.
+
+— Je n'ai encore rien fait. Pour l'instant.
+
+Marc étouffe un rire derrière sa tasse.
+
+— Je crois comprendre que nous sommes en présence d'une plaisanterie dont je ne connais pas encore toutes les pièces.
+
+Catherine, elle, observe l'échange avec un intérêt amusé.
+
+Étienne tire une chaise, sans quitter Adrien des yeux.
+
+— Très bien. Je m'assieds. Mais je tiens à préciser que mon dossier est déjà suffisamment épais.
+
+Adrien te lance un regard complice, laissant à toi le soin de révéler la suite.
+
+## 856. 02/12/2026 01:39:50
+
+**Joueur — Will**
+
+J'espérais qu'élise se joindrai à nous, murmurai-je à Adrien. Je vais commencer.
+
+**MJ — 02/12/2026 01:39:50**
+
+Adrien se penche légèrement vers toi pour te répondre à voix basse.
+
+— Moi aussi. Elle m'avait dit qu'elle était fatiguée, mais je pensais qu'elle essaierait peut-être de passer. Je peux lui envoyer un message pour lui dire que nous avons commencé, si tu veux.
+
+Il ne te retient pas davantage et se redresse.
+
+Étienne a fini de s'installer. Il observe les deux chaises centrales, puis les instruments, avec une méfiance amusée. Marc et Catherine ont pris place, tandis que Thomas vient d'arriver à son tour.
+
+Les conversations s'interrompent peu à peu. Plusieurs regards se tournent vers toi.
+
+Marc pose sa tasse.
+
+— Nous t'écoutons.
+
+La petite assemblée est réunie. À toi de jouer.
+
+## 857. 02/12/2026 01:41:35
+
+**Joueur — Will**
+
+(Je commence par Wellerman, sur le dos de la guitare.)
+
+**MJ — 02/12/2026 01:41:35**
+
+Tu reprends la guitare, ajustes sa position contre toi et laisses un instant le silence s'installer.
+
+Puis les premiers accords de **Wellerman** résonnent dans la cafétéria. Tu choisis un rythme entraînant, presque marin, avec cette pulsation régulière qui donne envie de battre la mesure. Ta voix vient se poser sur l'accompagnement, d'abord avec retenue, puis avec davantage d'assurance.
+
+Thomas reconnaît rapidement le morceau. Il marque le tempo du bout des doigts sur la table. Catherine sourit en découvrant cette ambiance inattendue. Étienne, lui, semble avoir abandonné toute tentative de comprendre ce que tu prépares : il écoute, simplement.
+
+Marc se laisse gagner par le rythme. Adrien observe la petite assemblée, amusé par l'effet produit.
+
+À la fin du refrain, quelques mains battent spontanément la mesure. Thomas accompagne même les dernières mesures d'un discret mouvement d'épaule.
+
+— Voilà qui change agréablement des réunions habituelles, glisse Marc.
+
+La guitare a tenu bon. Et ton public semble prêt pour la suite.
+
+## 858. 02/12/2026 01:44:59
+
+**Joueur — Will**
+
+je prend le violon et me lance dans une melodie celtique que je fini par accompagner d'une chanson improvisée racontant le voyage d'un garçon ordinaire dans le pays des faes. en gaélique d'abord puis en français.
+
+**MJ — 02/12/2026 01:44:59**
+
+Tu reposes la guitare avec précaution et récupères ton violon.
+
+Le changement d'atmosphère est immédiat. Tu attaques une mélodie celtique, d'abord légère et dansante, puis progressivement plus ample. Les notes semblent dessiner un chemin entre les collines, les brumes et les pierres anciennes. Tu joues sur les ornements, les variations de tempo et les silences, laissant la mélodie raconter quelque chose avant même que les mots n'arrivent.
+
+Puis ta voix rejoint le violon.
+
+Tu improvises le récit d'un garçon ordinaire qui, au détour d'un chemin, franchit une frontière invisible et découvre le pays des *faes*. Il y rencontre des êtres merveilleux, mais aussi des règles qu'il ne comprend pas, des promesses qui ont un prix et un temps qui ne s'écoule pas comme dans le monde des hommes.
+
+Tu chantes d'abord en gaélique. La sonorité de la langue se mêle au violon, avec des passages presque murmurés et d'autres portés par une mélodie plus vive. Puis tu reprends toute l'histoire en français, en lui donnant une autre couleur : le garçon n'est ni un héros ni un élu. Il avance avec sa curiosité, son courage et ses maladresses, et c'est précisément ce qui rend son voyage extraordinaire.
+
+Lorsque la dernière note s'éteint, personne ne parle tout de suite.
+
+Thomas a cessé de battre la mesure. Catherine garde les yeux sur toi, visiblement captivée. Étienne a un sourire discret, tandis que Marc semble avoir oublié sa tasse.
+
+— C'était une composition improvisée ? demande Catherine après un instant.
+
+Adrien, lui, regarde les deux instruments.
+
+— Je crois que tu viens de faire monter sérieusement la valeur de l'investissement.
+
+Quelques rires détendent l'atmosphère. Marc incline la tête, amusé.
+
+— Je reconnais que mes prévisions étaient prudentes. Très prudentes.
+
+## 859. 02/12/2026 01:50:03
+
+**Joueur — Will**
+
+je passe sur le requiem de fauré, en lui donnant une émotion très gothique, dans les premières mesures puis je le rend mélancolique puis de plus en plus lumineux pour le rendre cathartique.
+
+**MJ — 02/12/2026 01:50:03**
+
+Tu ajustes la position du violon sous ton menton. Après un bref silence, les premières notes du *Requiem* de Fauré s'élèvent.
+
+Tu en proposes une interprétation inattendue. Le début prend une couleur presque gothique : sombre, profonde, avec une tension retenue qui semble faire surgir les ombres d'une vieille cathédrale. L'archet appuie davantage certaines notes, tandis que d'autres se perdent dans un souffle fragile.
+
+Puis, peu à peu, tu fais évoluer la mélodie. La noirceur s'efface sans disparaître complètement. Elle devient mélancolie, une tristesse douce, presque apaisée. Les phrases s'allongent, les respirations s'ouvrent et la musique gagne progressivement en clarté.
+
+Enfin, tu laisses la lumière prendre toute sa place. Le violon s'élève, les tensions se dénouent, et la dernière partie devient presque libératrice : non pas une joie facile, mais cette impression d'avoir traversé quelque chose et d'en ressortir différent.
+
+Quand la dernière note s'éteint, le silence dure plusieurs secondes.
+
+Catherine a posé sa tasse. Étienne regarde le violon, puis toi, comme s'il cherchait encore à comprendre comment tu as construit cette progression. Thomas, d'ordinaire prompt à plaisanter, ne dit rien immédiatement.
+
+Élise n'est toujours pas arrivée.
+
+Marc finit par souffler doucement :
+
+— Je crois que je comprends mieux ce que tu voulais dire par « prouver que je n'investis pas sur un perdant ».
+
+Il laisse passer un instant.
+
+— Mais j'aimerais surtout savoir ce que cette interprétation représente pour toi.
+
+## 860. 02/12/2026 01:52:23
+
+**Joueur — Will**
+
+je tend un doigt pour faire patienter et je prends la guitare pour une melodie orientale, chanté en arabe, puis en français.
+
+**MJ — 02/12/2026 01:52:23**
+
+Tu lèves un doigt vers Marc pour lui demander encore un instant, puis tu reprends la guitare.
+
+Après quelques accords d'introduction, une mélodie orientale se déploie. Le rythme est plus souple, les phrases musicales ondulent, avec des inflexions qui contrastent nettement avec le caractère du morceau précédent.
+
+Tu commences à chanter en arabe. Ta voix suit les courbes de la mélodie, parfois retenue, parfois plus ample. Puis tu reprends le chant en français, en conservant la même ligne musicale.
+
+Le texte raconte un départ, l'éloignement, les chemins qui séparent les êtres et la possibilité de se retrouver malgré la distance. La traduction donne au groupe une autre façon d'entrer dans la chanson : ceux qui ne comprenaient pas l'arabe peuvent désormais en saisir le récit.
+
+Catherine écoute attentivement. Étienne s'est légèrement penché en avant. Thomas, lui, accompagne doucement le rythme de la main. Marc ne cherche plus à intervenir : il attend la fin.
+
+Lorsque tu achèves la dernière phrase, un silence respectueux s'installe à nouveau.
+
+Adrien te regarde avec un sourire discret.
+
+— Je crois que Marc va devoir revoir ses prévisions à la hausse.
+
+Marc acquiesce, mais son attention reste tournée vers toi. Il attend toujours ta réponse à sa question.
+
+## 861. 02/12/2026 01:55:02
+
+**Joueur — Will**
+
+je termine le tour du monde par un idol pop coréen et une melodie japonisante au violon je tente le changement d'instruments en continuant de chanter pour accompagner le passage.
+
+**MJ — 02/12/2026 01:55:02**
+
+Tu reposes la guitare sur son support, mais cette fois sans interrompre le chant. Tu enchaînes sur un morceau de K-pop, avec une énergie radicalement différente : rythme marqué, mélodie accrocheuse et changements de dynamique. Ta voix prend un ton plus pop, presque celui d'une scène.
+
+Au moment où la partie instrumentale approche, tu amorces le passage vers le violon. Tu termines une phrase vocale tout en libérant une main, récupères l'archet et installes l'instrument sans casser le rythme. La transition est délicate : une fraction de seconde d'hésitation, puis le violon prend le relais.
+
+La mélodie devient japonisante, avec des inflexions délicates et des ornements qui évoquent une musique de film. Tu conserves le fil du chant, puis laisses le violon prolonger la dernière phrase dans une envolée plus ample.
+
+Thomas applaudit franchement. Catherine rit, ravie par ce changement de registre. Étienne secoue la tête, mi-amusé, mi-impressionné.
+
+— Tu viens vraiment de changer d'instrument en plein morceau sans perdre le fil ? demande-t-il.
+
+Marc applaudit à son tour, puis se lève légèrement de sa chaise.
+
+— Bon. Je crois que la démonstration est suffisamment convaincante.
+
+Il attend que le calme revienne avant d'ajouter :
+
+— Mais je maintiens ma question : qu'est-ce que tu voulais nous montrer, au-delà de tes capacités musicales ?
+
+Il laisse la parole ouverte, sans chercher à te presser.
+
+## 862. 02/12/2026 01:59:50
+
+**Joueur — Will**
+
+juste qu'on peut prendre du bon temps avec de la musique et en bonne compagnie. je n'ai rien de plus à vendre contrairement à ce que mes expressions pouvaient faire croire. Je cherche juste à bien m'entourer et je pense aussi qu'on est plus productif quand on sait qu'on peut prendre un peu de temps agréable avec les collègues. voilà la raison de mes propositions d'activités.
+
+**MJ — 02/12/2026 01:59:50**
+
+Marc garde le silence quelques secondes. Son sourire change : il devient moins amusé, plus attentif.
+
+— Alors, je crois que j'avais effectivement mal interprété tes expressions, répond-il. J'imaginais que tu cherchais à me convaincre de financer un projet ambitieux, alors que tu me parles surtout de conditions de travail et de relations humaines.
+
+Il désigne les tables, les instruments, les quelques assiettes déjà entamées.
+
+— Et tu as raison sur un point : nous passons énormément de temps ensemble. Il serait absurde de considérer que tout ce temps doit être consacré exclusivement à produire, décider ou résoudre des problèmes. La qualité des relations compte aussi.
+
+Catherine acquiesce.
+
+— Ces moments informels permettent parfois à des personnes qui travaillent dans des services différents de se rencontrer autrement. On découvre des compétences, des centres d'intérêt… et des collègues qu'on ne connaissait finalement pas beaucoup.
+
+Étienne intervient, un sourire en coin :
+
+— Et on découvre aussi que certains collègues cachent quelques cordes à leur arc. Plusieurs, même.
+
+Thomas rit.
+
+— Pour ma part, je valide les activités collectives. À condition qu'on ne transforme pas chaque pause en compétition sportive.
+
+Adrien te regarde avec une expression chaleureuse.
+
+— Je crois que ton idée est assez simple, finalement : construire un endroit où les gens ont envie de venir, pas seulement parce qu'ils y travaillent.
+
+Marc reprend sa tasse.
+
+— Dans ce cas, je te confirme que les propositions d'activités restent d'actualité. Tai Chi, musique, chant… On va les examiner sérieusement, sans leur demander de justifier leur existence par un rendement immédiat.
+
+Il marque une pause, puis ajoute :
+
+— Et je vais essayer de ne pas confondre ton humour avec une présentation commerciale la prochaine fois.
+
+Un petit rire circule autour de la table. La réunion a pris une tournure bien différente de celle que Marc avait imaginée.
+
+Adrien jette un coup d'œil vers l'entrée.
+
+— Il manque encore Élise. J'espère qu'elle pourra nous rejoindre un peu plus tard.
+
+## 863. 02/12/2026 02:02:32
+
+**Joueur — Will**
+
+maintenant, je vais prendre mon thé moi aussi, mais je peux m'y remettre après, si on me le demande gentiment.
+
+**MJ — 02/12/2026 02:02:32**
+
+Tu installes le violon sur son support, puis tu rejoins les autres autour de la table. Tu te sers une tasse de thé et prends enfin le temps de goûter aux amuse-bouches.
+
+Marc lève sa tasse dans ta direction.
+
+— C'est une proposition raisonnable. Nous allons éviter de transformer notre pause en concert obligatoire.
+
+Étienne saisit aussitôt l'occasion :
+
+— Dommage. J'avais justement préparé une demande officielle, en trois exemplaires, pour obtenir un rappel.
+
+Adrien sourit.
+
+— Il faudra surtout qu'elle soit formulée gentiment. C'est désormais le règlement.
+
+Thomas se sert à son tour.
+
+— Et moi, je demande une chanson pour accompagner la séance de dix-huit heures. Quelque chose qui donne envie de garder l'équilibre.
+
+Catherine rit doucement, puis reprend une conversation avec Marc sur les activités collectives.
+
+La discussion se disperse naturellement entre les tasses et les assiettes. Pour quelques instants, il n'y a ni dossier 07, ni PROMÉTHÉE, ni réunion institutionnelle. Juste des collègues réunis autour d'un thé.
+
+À l'entrée, personne ne se présente encore. Élise n'est toujours pas là.
+
+## 864. 02/12/2026 02:03:55
+
+**Joueur — Will**
+
+Je regarde Adrien pour lui demander des nouvelles.
+
+**MJ — 02/12/2026 02:03:55**
+
+Adrien remarque ton regard et repose sa tasse.
+
+— Elle va plutôt bien. Elle est encore fatiguée, mais elle n'a pas eu de nouvel épisode de malaise. Brahim a terminé les examens et les premiers résultats sont disponibles. Il reste quelques éléments à vérifier, mais rien ne m'a été signalé comme une urgence.
+
+Il marque une courte pause.
+
+— Je lui ai parlé de ce thé. Elle hésitait à venir, surtout parce qu'elle ne voulait pas gâcher le moment si elle devait repartir rapidement. Je lui ai dit qu'elle pouvait simplement passer quelques minutes, sans obligation de rester.
+
+Son regard glisse vers la porte.
+
+— Je peux lui envoyer un message pour savoir si elle se sent en état de nous rejoindre.
+
+## 865. 02/12/2026 02:05:00
+
+**Joueur — Will**
+
+dis lui que je joue sa chanson si elle se déplace.
+
+**MJ — 02/12/2026 02:05:00**
+
+Adrien sourit et sort son téléphone.
+
+— Je vais lui transmettre ça. Avec une telle proposition, tu lui donnes peut-être une bonne raison de faire l'effort.
+
+Il lui écrit quelques mots, puis repose son téléphone près de sa tasse.
+
+Quelques instants passent. Une notification apparaît. Adrien lit le message et te regarde, amusé.
+
+— Elle répond : « C'est du chantage musical, ça ? Dis-lui que je vais essayer de passer. Mais qu'il ne me joue pas une version trop triste de *Lettre à Élise*. »
+
+Étienne lève les yeux de sa tasse.
+
+— Je constate que nous avons maintenant une programmation à la demande.
+
+Adrien ne répond pas, mais son sourire laisse entendre qu'il espère lui aussi la voir arriver.
+
+## 866. 02/12/2026 02:08:16
+
+**Joueur — Will**
+
+Je parle avec Marc aussi bien pour juger de l'homme que pour lui faire par de mes ambitions pour l'orchestre et la chorale. de petites représentations aux pauses sous forme de flash mob et un concert plus classique en fin d'année prochaine.
+
+**MJ — 02/12/2026 02:08:16**
+
+Tu profites du moment où Marc se retrouve libre pour engager la conversation avec lui. Tu abordes progressivement tes ambitions pour l'orchestre et la chorale, sans les présenter comme un projet institutionnel lourd.
+
+Tu lui expliques ton idée : commencer modestement, avec des musiciens et des chanteurs volontaires, et proposer de petites interventions musicales pendant les pauses. Des sortes de *flash mobs*, préparés mais spontanés en apparence, dans les espaces communs. Quelques minutes de musique pour surprendre agréablement les collègues, leur offrir une respiration et créer des occasions de se retrouver autrement.
+
+Puis tu évoques une perspective plus ambitieuse : un véritable concert en fin d'année prochaine. Pas nécessairement une grande production, mais une représentation préparée collectivement, avec un programme mêlant orchestre et chorale, éventuellement quelques morceaux solistes et des arrangements adaptés aux instruments disponibles.
+
+Marc t'écoute sans t'interrompre. Il pose sa tasse et réfléchit un instant.
+
+— Donc tu imagines deux niveaux : des interventions courtes et régulières pour faire vivre le projet, puis un rendez-vous plus structuré pour donner un objectif commun aux participants.
+
+Il semble apprécier la progression.
+
+— C'est intéressant. Et surtout, ça évite de créer une activité qui ne se réunirait que pour préparer un concert hypothétique dans un an. Les petites interventions peuvent entretenir la motivation et permettre à chacun de trouver sa place.
+
+Catherine intervient :
+
+— Il faudra simplement penser aux personnes qui ne souhaitent pas être surprises par de la musique dans leur environnement de travail. On pourrait prévoir des espaces et des horaires adaptés, et annoncer les interventions sans nécessairement en dévoiler le contenu.
+
+Marc acquiesce.
+
+— Oui. Je voudrais que cela reste une proposition ouverte, jamais une obligation. Il faudra aussi vérifier les contraintes acoustiques, les disponibilités des salles et les règles de sécurité.
+
+Il se tourne de nouveau vers toi.
+
+— Pour le concert de fin d'année prochaine, je peux envisager de réserver un créneau et un lieu, sous réserve d'un projet suffisamment défini. Pour les interventions pendant les pauses, je suis prêt à soutenir une phase d'essai.
+
+Il marque une pause, puis sourit.
+
+— Mais avant de parler budget et organisation, j'aimerais savoir comment tu comptes faire vivre ce groupe. Tu souhaites en prendre la direction musicale, ou plutôt aider les volontaires à construire quelque chose ensemble ?
+
+Son ton est curieux, sans être celui d'un directeur qui cherche déjà à reprendre le contrôle du projet.
+
+## 867. 02/12/2026 02:12:16
+
+**Joueur — Will**
+
+pour les interventions, je penche pour un brainstorming trimestriel. pour le concert, je sais jouer, mais je ne suis pas certain de pouvoir diriger sans un apprentissage préalable. un intervenant pourrait être mieux.
+
+**MJ — 02/12/2026 02:12:16**
+
+Marc hoche la tête, prenant le temps de considérer les deux propositions.
+
+— Le brainstorming trimestriel me paraît une bonne formule. Cela laisse le temps de préparer quelques idées, de recueillir les envies et de ne pas imposer un rythme trop contraignant. On pourrait même faire tourner l'organisation des interventions pour que le projet ne repose pas sur une seule personne.
+
+Catherine ajoute :
+
+— Et cela permettrait de faire émerger des propositions auxquelles tu n'aurais pas pensé. Certains collègues pourraient avoir une expérience musicale, d'autres des idées de mise en scène ou simplement l'envie de participer.
+
+Marc revient sur le concert.
+
+— Pour la direction musicale, je partage ton analyse. Savoir jouer d'un instrument et diriger un ensemble sont deux compétences différentes. Ce serait dommage de te mettre cette responsabilité sur les épaules simplement parce que tu as lancé l'idée.
+
+Il réfléchit quelques secondes.
+
+— Nous pourrions rechercher un intervenant extérieur, éventuellement un professeur de musique ou un chef de chœur ayant l'habitude de travailler avec des amateurs. Il pourrait accompagner les répétitions, aider à choisir un programme accessible et préparer le concert. Cela ne t'empêcherait évidemment pas de participer comme musicien.
+
+Étienne intervient, intéressé :
+
+— Et il faudrait penser à l'équilibre entre les deux ensembles. Une chorale et un orchestre ne se construisent pas tout à fait de la même façon. Un intervenant qui connaît les deux serait un vrai avantage.
+
+Marc acquiesce.
+
+— Je propose donc trois étapes : un appel à volontaires, un premier brainstorming pour identifier les envies et les compétences disponibles, puis une étude des besoins matériels et humains. Ensuite, nous déciderons du format du concert et du profil de l'intervenant.
+
+Il te regarde avec un sourire.
+
+— Et je tiens à ce que tu sois associé aux décisions, puisque l'idée vient de toi. Mais je ne vais pas te nommer chef d'orchestre par décret !
+
+Autour de la table, quelques sourires accueillent la plaisanterie.
+
+## 868. 02/12/2026 02:14:29
+
+**Joueur — Will**
+
+on voit toute l'importance du savoir-faire d'un directeur expérimenté !
+
+**MJ — 02/12/2026 02:14:29**
+
+Marc éclate de rire.
+
+— Je vais finir par croire que tu cherches à obtenir une augmentation de mon budget de fonctionnement !
+
+Adrien intervient, amusé :
+
+— Attention, Marc. Il est capable de transformer un compliment en ligne budgétaire.
+
+— Je prends le risque, répond Marc. Mais je reconnais que l'expérience sert parfois à savoir quand il vaut mieux déléguer à quelqu'un de compétent.
+
+Catherine sourit derrière sa tasse.
+
+— Et à savoir reconnaître les compétences des autres. Ce qui n'est pas toujours la qualité la mieux partagée dans les institutions.
+
+Marc lève légèrement sa tasse en signe d'acquiescement.
+
+— Touché.
+
+La conversation reprend dans une ambiance détendue. Puis Marc revient vers toi :
+
+— Au fait, tu as déjà une idée du nombre de personnes susceptibles de rejoindre l'orchestre ou la chorale, ou préfères-tu attendre le premier appel à volontaires ?
+
+## 869. 02/12/2026 02:15:45
+
+**Joueur — Will**
+
+j'ai de quoi monter un jazz band pour l'instant.
+
+**MJ — 02/12/2026 02:15:45**
+
+Marc relève les sourcils, visiblement surpris.
+
+— Un jazz band ? Tu as déjà identifié autant de musiciens volontaires ?
+
+Étienne sourit.
+
+— Avec Brahim à l'oud, on risque d'avoir quelques discussions intéressantes sur la définition du jazz !
+
+Adrien ajoute :
+
+— Et je suppose que tu as déjà repéré quelques instruments disponibles dans les réserves ?
+
+Catherine se montre plus pragmatique :
+
+— C'est un bon point de départ. Mais il faudrait distinguer ceux qui savent déjà jouer, ceux qui souhaitent reprendre un instrument et ceux qui voudraient apprendre.
+
+Marc acquiesce.
+
+— Dans ce cas, on pourrait commencer par ce noyau musical. Un petit ensemble qui puisse jouer rapidement, sans attendre que l'orchestre complet soit constitué. Et la chorale pourrait se développer en parallèle.
+
+Il te regarde, curieux.
+
+— Alors, raconte-nous : quelle formation as-tu en tête ?
+
+## 870. 02/12/2026 02:18:34
+
+**Joueur — Will**
+
+je n'ai rien d'arrêter et c'est resté confidentiel tant que nous navions pas ton aval. aussi pour l'instant je peux me sampler et faire le travail seul, mais c'est moins spectacle vivant.
+
+**MJ — 02/12/2026 02:18:34**
+
+Marc acquiesce, son expression devenant plus sérieuse.
+
+— Je comprends. Tu as préféré ne pas lancer officiellement quelque chose avant d'avoir mon accord. C'est une précaution raisonnable, et je t'en remercie.
+
+Il pose les mains autour de sa tasse.
+
+— Pour le reste, le fait que tu puisses produire seul des arrangements en multipliant les pistes est une solution technique intéressante. Mais je suis d'accord avec toi : cela ne remplace pas un ensemble vivant. La rencontre, les ajustements entre musiciens, les imprévus… c'est aussi ce qui fait le plaisir d'un groupe.
+
+Étienne intervient :
+
+— Et le travail en groupe permettrait aussi à chacun d'apprendre des autres. Un musicien qui reprend après des années n'a pas forcément besoin d'un cours formel pour retrouver ses repères.
+
+— Exactement, reprend Marc. Je donne donc mon aval pour lancer une consultation interne. Pas encore pour annoncer un orchestre constitué, mais pour sonder les volontaires, leurs instruments, leur expérience et leurs disponibilités.
+
+Il regarde Catherine.
+
+— Vous pourriez nous aider à diffuser l'appel et à centraliser les réponses ?
+
+— Bien sûr. Je peux préparer un formulaire simple, sans demander aux gens de justifier leur niveau. L'important est de savoir ce qu'ils souhaitent faire.
+
+Marc revient vers toi.
+
+— Et toi, tu pourrais nous aider à définir les premières possibilités musicales. Mais je ne veux pas que tu te retrouves à tout faire seul : ni le recrutement, ni les répétitions, ni l'organisation.
+
+Adrien approuve d'un signe de tête.
+
+— Ce serait un peu contraire à l'idée de départ.
+
+Marc sourit.
+
+— Alors, nous avons un premier accord. Reste à savoir si tu as prévu de nous faire une autre démonstration avant la fin du thé… ou si nous avons épuisé notre capital musical pour aujourd'hui.
+
+## 871. 02/12/2026 02:20:24
+
+**Joueur — Will**
+
+j'espère juste l'arrivée de la dernière invitée.
+
+**MJ — 02/12/2026 02:20:24**
+
+Adrien suit ton regard vers l'entrée, puis consulte discrètement son téléphone.
+
+— Elle sait qu'elle est attendue. Je pense qu'elle viendra si elle s'en sent capable.
+
+Marc ne pose pas d'autre question. Il reprend tranquillement sa conversation avec Catherine, laissant le groupe profiter de la pause.
+
+Quelques minutes plus tard, des pas se font entendre dans le couloir.
+
+Élise apparaît à l'entrée de la cafétéria. Elle porte des vêtements confortables et a gardé son gilet sur les épaules. Son visage trahit encore un peu de fatigue, mais elle sourit en découvrant le groupe.
+
+— Alors… j'ai entendu dire qu'il y avait une chanson réservée aux retardataires ?
+
+Adrien lui désigne une chaise.
+
+— Tu arrives juste à temps.
+
+Élise s'approche, salue Marc et Catherine, puis vient prendre place près d'Adrien. Son regard se pose enfin sur toi.
+
+— Je suis venue. J'espère que tu as tenu ta promesse.
+
+## 872. 02/12/2026 02:23:11
+
+**Joueur — Will**
+
+je lui souri et vais me remplacer avec mon violon (cette fois, je joue la lettre à élise sur des variations bosa nova, dubstep, rock, pop, jazz en changeant d'instrument suivant les styles.
+
+**MJ — 02/12/2026 02:23:11**
+
+Tu lui adresses un sourire, puis tu te lèves pour rejoindre les instruments.
+
+Tu commences au violon, avec les premières notes immédiatement reconnaissables de *Lettre à Élise*. Mais tu ne joues pas la version habituelle : tu lui donnes d'abord une couleur bossa nova, légère et chaloupée. Le violon déroule le thème avec souplesse, tandis que la guitare vient ensuite prendre le relais pour installer le rythme.
+
+Tu changes de registre sans laisser retomber la mélodie.
+
+La variation dubstep apporte une rupture franche : la guitare marque une pulsation plus lourde, tandis que le violon reprend le thème avec des attaques plus incisives. Puis vient le rock, plus énergique, avant une version pop aux accents entraînants. Tu termines par le jazz, en multipliant les variations et les improvisations autour du thème original.
+
+Les changements d'instrument accompagnent chaque transition. Tu passes de la guitare au violon et inversement, en maintenant le fil musical. Certains passages font sourire, d'autres surprennent par leur inventivité.
+
+Élise rit franchement à la version dubstep. À la fin du rock, Thomas bat le rythme sur la table. Étienne secoue la tête, amusé, tandis que Catherine applaudit les transitions.
+
+Quand tu achèves la dernière variation jazz, Élise applaudit avec les autres. Elle te regarde, sourire aux lèvres.
+
+— Je retire ce que j'ai dit. Ce n'est pas une seule chanson que tu me devais, mais cinq !
+
+Marc reprend sa tasse.
+
+— Je crois que nous avons officiellement trouvé notre premier artiste résident.

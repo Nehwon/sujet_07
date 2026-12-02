@@ -31,14 +31,14 @@ Un badge de sécurité standard de l'établissement, porté à la ceinture ou à
 
 À la cafétéria, le Sujet 07 observe Julien Morel, responsable de l'administration des systèmes du consortium, retirer son badge et le poser près de son plateau. Le Sujet 07 demande à Adrien son téléphone, configure une lecture NFC et approche l'appareil du badge. Le badge n'est pas cloné et aucun accès n'est tenté : la démonstration vise à montrer qu'une simple lecture peut révéler des informations (t. 198–199).
 
-Julien reprend ensuite son badge, sans se douter de l'expérience.
+Julien Morel reprend ensuite son badge, sans se douter de l'expérience.
 
 ## Pouvoir narratif
 
 - **Preuve de vulnérabilité** : les accès physiques reposent sur des objets faciles à perdre, prêter ou copier.
-- **Fausse piste** : le badge de Julien n'est pas la cause des anomalies ; il détourne un instant l'enquête vers une compromission humaine banale.
+- **Fausse piste** : le badge de Julien Morel n'est pas la cause des anomalies ; il détourne un instant l'enquête vers une compromission humaine banale.
 - **Journaux indépendants** : les lecteurs gardent leurs propres traces, ce qui permet de confronter les logs centraux aux réalités locales.
-- **Confiance** : Julien est vexé, puis intrigué ; l'incident crée une relation.
+- **Confiance** : Julien Morel est vexé, puis intrigué ; l'incident crée une relation.
 
 ## Relations
 

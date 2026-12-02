@@ -29,7 +29,7 @@ worldbuilding/
 | [Sixt](personnages/sixt.md) | Entité distribuée de STATE LAB | Actif |
 | [Dr Brahim Malime](personnages/brahim-malime.md) | Médecin, praticien d'Élise | Actif |
 
-Voir aussi le [casting secondaire](personnages/README.md#casting-secondaire) : Thomas Renaud, Julien Morel, Sophie Favre, Laurent Paccard, Lucas Favre, E. Kallistratos, Camille, Julien, Newton et Anaïs.
+Voir aussi le [casting secondaire](personnages/README.md#casting-secondaire) : Thomas Renaud, Julien Morel, Sophie Favre, Laurent Paccard, Lucas Favre, E. Kallistratos, Camille Lefèvre, Nicolas Aubry, Newton et Anaïs Perrin.
 
 ### Lieux
 
@@ -37,11 +37,11 @@ Index et fiches : [lieux/README.md](lieux/README.md). 21 lieux documentés (éta
 
 ### Artefacts
 
-Index et fiches : [artefacts/README.md](artefacts/README.md). 26 artefacts documentés (objets personnels, infrastructure, documents, logiciels, instruments de musique).
+Index et fiches : [artefacts/README.md](artefacts/README.md). 28 artefacts documentés (objets personnels, infrastructure, documents, logiciels, instruments de musique).
 
 ### Concepts
 
-Index et fiches : [concepts/README.md](concepts/README.md). 26 concepts documentés (programmes, supports, phénomènes, organisations, événements, droit, cognition).
+Index et fiches : [concepts/README.md](concepts/README.md). 30 concepts documentés (programmes, supports, phénomènes, organisations, événements, droit, cognition).
 
 ## Conventions
 

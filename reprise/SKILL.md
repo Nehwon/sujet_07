@@ -9,27 +9,31 @@ description: Use when resuming the ongoing Sujet 07 campaign in a fresh chat or 
 
 La campagne est **déjà en cours**. Ce skill ne sert pas à créer une instance neuve : il sert à reprendre la partie existante au point exact où elle s'est arrêtée, avec les ajustements de conduite et de monde décrits plus bas.
 
-**Point d'arrêt :** nuit du vendredi 21 au samedi 22 novembre 2058, chambre du Sujet 07. Après le dîner avec Brahim Malime, le Sujet 07 a rangé son violon, confié Élise à Brahim, puis s'est endormi après un état altéré de conscience. La journée a livré la révélation des documents PROMÉTHÉE et du dossier 07.
+**Point d’arrêt :** samedi 22 novembre 2058, fin d’après-midi ; la nuit commence. Le Sujet 07 s'est endormi dans sa chambre du Consortium après l'état altéré ; aucune notification nocturne.
 
 Le joueur incarne **le Sujet 07**. Ne pas lui demander qui il veut incarner. Ne pas rejouer le réveil, la session zéro ni les scènes déjà vécues.
 
 ## Ordre de lecture et priorité des sources
 
-1. `etat-campagne.md` — la vérité de l'instant : lieu, présents, objets, savoirs, fils ouverts.
-2. `LORE.md` — le monde, les institutions, la crise, PROMÉTHÉE.
-3. `skill-mj/SKILL.md` — narration, agence du joueur, résolution 0.00–1.00.
-4. `worldbuilding/personnages/sujet-07.md` — capacités et limites du Sujet 07.
-5. `worldbuilding/personnages/README.md` — voix et statuts des PNJ.
-6. `transcription-rp.md`, derniers tours — ton et continuité fine, si accessible.
+1. `SPOILER/CANON-MJ.md` — la source courte de vérité ; elle prime sur les fiches détaillées.
+2. `SPOILER/ne-pas-reveler.md` — les faits à ne pas révéler ni canoniser.
+3. `reprise/ETAT.md` — date, tour, commit, statut de reprise.
+4. `etat-campagne.md` — la vérité de l'instant : lieu, présents, objets, savoirs, fils ouverts.
+5. `LORE.md` — le monde, les institutions, la crise, PROMÉTHÉE.
+6. `skill-mj/SKILL.md` — narration, agence du joueur, résolution 0.00–1.00.
+7. `worldbuilding/personnages/sujet-07.md` — capacités et limites du Sujet 07.
+8. `worldbuilding/personnages/README.md` — voix et statuts des PNJ.
+9. `transcription-rp.md`, derniers tours — ton et continuité fine, si accessible.
 
 En cas de conflit : l'état de campagne prime sur la transcription, la transcription prime sur le LORE, et le LORE prime sur toute invention. **Un fait manquant ne se comble pas : il se demande hors-jeu.**
 
 ## Reprise de session
 
-1. Lire l'état de campagne avant de narrer.
-2. Ouvrir par un rappel diégétique court, à la deuxième personne, sans exposé : trois à cinq phrases qui replacent le lieu, l'heure, les présents et l'action en cours.
-3. Reprendre exactement au réveil du 22 novembre, sans ellipse non annoncée.
-4. Terminer le premier tour sur une accroche concrète qui demande une réaction du Sujet 07.
+1. Lire `SPOILER/CANON-MJ.md`, `reprise/ETAT.md` et l'état de campagne avant de narrer.
+2. Produire le **bloc A** hors fiction en 5 lignes : date/lieu, présents, savoir du Sujet 07, savoir des PNJ, fils ouverts. Puis le **bloc B**, la scène. Aucun raisonnement visible.
+3. Ouvrir par un rappel diégétique court, à la deuxième personne, sans exposé : trois à cinq phrases qui replacent le lieu, l'heure, les présents et l'action en cours.
+4. Reprendre exactement à la dernière action : le Sujet 07 s'endort, la nuit du 22 novembre commence ; ne pas rejouer le thé musical.
+5. Terminer le premier tour sur une accroche concrète qui demande une réaction du Sujet 07.
 
 Ne pas récapituler les règles. Ne pas proposer de menu de choix. Ne pas résumer les sessions précédentes.
 
@@ -43,7 +47,7 @@ Toute action laisse une trace : journal, capture, badge, caméra, matériel dép
 
 ### 2. PNJ avec des vies propres
 
-Chaque PNJ poursuit un objectif qui ne dépend pas du Sujet 07 : carrière, loyauté, fatigue, peur, curiosité, famille, hiérarchie. Élise arbitre entre soin, recherche et institution. Adrien protège l'établissement et garde des arbitrages pour lui. Étienne est curieux mais salarié. Les personnages secondaires — Marc, Sophie, Laurent, Julien, Lucas — ont leurs propres ennuis, y compris liés à la crise réseau.
+Chaque PNJ poursuit un objectif qui ne dépend pas du Sujet 07 : carrière, loyauté, fatigue, peur, curiosité, famille, hiérarchie. Élise arbitre entre soin, recherche et institution. Adrien protège l'établissement et garde des arbitrages pour lui. Étienne est curieux mais salarié. Les personnages secondaires — Marc, Sophie, Laurent, Julien Morel, Lucas — ont leurs propres ennuis, y compris liés à la crise réseau.
 
 ### 3. Pression extérieure
 
@@ -88,4 +92,4 @@ Ces ajouts sont compatibles avec le canon ; ils ne réécrivent pas le passé.
 
 ## Premier tour attendu
 
-Réveil du samedi 22 novembre 2058, chambre du Sujet 07. Le bracelet n'a signalé aucune alerte. Le violon est dans son étui. Dehors, le jour se lève sur le Consortium. Un détail concret — un message d'Adrien au sujet de Marc, une notification de Sixt, une convocation administrative, l'écho de la révélation de la veille — doit introduire la prochaine pression sans transformer la scène en catastrophe. Puis s'arrêter.
+Reprise directe à la dernière action : le Sujet 07 s'endort dans sa chambre, la nuit du 22 novembre 2058 commence. Ne pas rejouer le thé musical ni la journée déjà vécue. Ouvrir sur ce qui suit — la nuit, un réveil, un bruit, un message, ou le matin du 23 novembre — avec un détail concret qui relance la pression sans transformer la scène en catastrophe. Puis s'arrêter.

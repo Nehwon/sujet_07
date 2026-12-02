@@ -1,11 +1,20 @@
-# État de campagne — 21 novembre 2058, nuit
+<!--
+date_in_game: 2058-11-22, fin d'après-midi ; la nuit commence
+dernier_tour: 872
+commit: 07c9d99
+sources_vérifiées: reprise/etat-campagne.md@07c9d99 ; SPOILER/CANON-MJ.md@local
+statut: à jour
+prochaine_pression: réponse de l'IERSC ; expertise de la signature ; identité des parents ; réaction de Marc au message confidentiel
+-->
 
-> Fiche de reprise. Vérité au dernier tour joué (**tour 766**). À relire avant toute narration.
+# État de campagne — 22 novembre 2058, fin d'après-midi
+
+> Fiche de reprise. Vérité au dernier tour joué (**tour 872**). À relire avant toute narration.
 > Ce qui n'est pas établi ici ne doit pas être inventé : le demander hors-jeu.
 
 ## Instant
 
-- **Date in-game :** nuit du vendredi 21 au samedi 22 novembre 2058.
+- **Date in-game :** samedi 22 novembre 2058, en fin d’après-midi (tour 872).
 - **Lieu :** établissement du Consortium, Saint-Laurent-de-Mure (Rhône), chambre du Sujet 07.
 - **Dernière action :** après avoir rangé le violon et confié Élise à Brahim Malime, le Sujet 07 s'est douché, a laissé venir l'état altéré de conscience (réorganisation des éléments de la journée), puis s'est endormi. Aucune notification nocturne.
 - **Dernière réplique du MJ :** la nuit commence, sans incident.
@@ -102,9 +111,19 @@
 
 ## Règles de reprise
 
-1. Reprendre au réveil du 22 novembre, sans ellipse non annoncée.
+1. Reprendre à la dernière action : le Sujet 07 s'endort dans sa chambre, la nuit du 22 novembre commence, sans ellipse non annoncée.
 2. Ne pas décider des pensées, paroles ou actions du Sujet 07.
 3. Chaque PNJ n'agit que sur ce qu'il sait.
 4. Action incertaine : annoncer compétence, difficulté, poids de réussite, tirer, assumer.
 5. Terminer sur une accroche concrète.
 6. Ne pas résoudre les fils ouverts sans indice joué ; toute révélation doit ouvrir une question.
+
+## Mise à jour — tour 872 (22/11/2058, fin d'après-midi)
+
+- **Lieu** : cafétéria du Consortium, thé musical avec Marc Delmas, Catherine Delmas, Adrien, Étienne, Thomas, Élise et Brahim.
+- **Acquis du matin** : l'IERSC est le porteur du projet (convention 2047) ; le Consortium n'est que partenaire d'accueil ; registre du 18/11/2058 signé « Dr Adrien Vasseur » sans authentification secondaire ; compte D. DELMAS / IERSC-ADM-0041 ; fiche IERSC-ORIG-07-2047 (naissance 14/03/2047, mineur, deux représentants légaux, autorisation familiale non jointe).
+- **Décisions de Marc** : préservation des archives, vérification interne de responsabilité, rendez-vous avec l'entité juridique de l'IERSC ; proposition de statut de jeune résident, allocation et avance.
+- **Relation avec Adrien** : il est accusé par une pièce qu'il nie avoir signée ; le Sujet 07 le soutient et parle de bouc émissaire.
+- **Élise** : grossesse confirmée (β-hCG 1 860 UI/L), arythmie inexpliquée ; Lucas est son petit frère, mort en 2051, pas son enfant.
+- **Sixt** : canal mental utilisé pendant l'entretien, enregistrements conservés.
+- **Prochaines pressions possibles** : réponse de l'IERSC, expertise de la signature, identité des parents, réaction de Marc au message confidentiel, mise en place du statut.

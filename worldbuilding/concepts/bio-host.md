@@ -68,3 +68,9 @@ tags: [programme, bio-host, biologie, promethee]
 - La rubrique **« Autorisation familiale »** du dossier 07 est **vide dans la copie disponible** ; on ignore s'il en était ainsi dans l'original (t. 738).
 - Le dossier 07 renvoie à un **site expérimental extérieur** au Consortium (t. 735-739). Voir [Site expérimental](site-experimental.md) et [Dossier 07](dossier-07.md).
 - Questions ouvertes : qui a fourni le réceptacle, à quelle date, et avec quel consentement.
+
+## Mise à jour — 22 novembre 2058
+
+- Le transfert du 18/11/2058 est enregistré comme « retour de matériel documentaire et biologique » vers l'IERSC, avec la mention « Sujet 07 — transfert physique sous responsabilité du destinataire » (t. 783-790).
+- Le champ « éléments biologiques associés » est vide : Will en déduit que le matériel biologique, c'est lui (t. 790).
+- La fiche d'indexation confirme une identité civile antérieure, une naissance le 14/03/2047 et deux représentants légaux (t. 796).

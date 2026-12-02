@@ -33,6 +33,19 @@ Non décrite à ce stade. Élise le présente comme un enseignant expérimenté,
 - **Indépendant.** Élise ne lui a communiqué ni les résultats des examens ni les hypothèses sur les capacités du Sujet 07, pour préserver la neutralité de son regard (t. 230).
 - **Ouvert.** Il confirme rapidement sa disponibilité et accepte que le Sujet 07 interrompe l'évaluation à tout moment (t. 232).
 
+## Savoir
+
+- **Sait** : l'évaluation martiale, le taï-chi et la biomécanique ; le niveau d'anticipation du Sujet 07 ; son lien professionnel avec Élise.
+- **Ignore** : le dossier médical et les résultats d'examens (Élise ne les lui a pas communiqués) ; PROMÉTHÉE ; les secrets du Consortium.
+- **Veut** : évaluer sans conclure, protéger l'intégrité du Sujet 07, transmettre une pratique sûre.
+- **Craint** : le blesser, surinterpréter une séance, une intégration trop rapide aux systèmes du Consortium.
+- **Ment sur** : rien d'établi.
+
+## Voix
+
+- **Tics** : décompose le mouvement ; propose des variantes debout/assis/fauteuil ; refuse de conclure sur une seule séance.
+- **Tabou** : la douleur comme passage obligé.
+
 ## Capacités
 
 - Karaté pratiqué et enseigné depuis une vingtaine d'années (t. 230).

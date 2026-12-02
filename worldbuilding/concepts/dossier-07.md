@@ -49,3 +49,10 @@ tags: [promethee, dossier, sujet-07, enquete, preuve]
 
 - Révélation : t. 735-738.
 - Cadre juridique : t. 737, 743.
+
+## Mise à jour — 22 novembre 2058
+
+- Le **registre des mouvements** enregistre le transfert du dossier 07 le **18/11/2058** du site expérimental vers une unité de conservation externe, motif « retour de matériel documentaire et biologique », destination **IERSC** ; champ « éléments biologiques associés » vide, « sujet concerné » renseigné (t. 783-790).
+- La **fiche `IERSC-ORIG-07-2047`** donne la date de naissance **14/03/2047**, un statut de mineur, deux représentants légaux et une autorisation familiale référencée mais non jointe (t. 796).
+- Une **signature « Dr Adrien Vasseur »** figure au registre, sans authentification secondaire ; compte de validation **D. DELMAS**, identifiant **IERSC-ADM-0041** (t. 787-796).
+- Le document « Origine et statut du sujet avant intégration » reste manquant.

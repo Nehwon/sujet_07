@@ -34,6 +34,19 @@ Aucune description physique dans le texte. Il porte une blouse dont le nom est l
 - **Pédagogue** : explique les balances bénéfices/risques, les précautions grossesse, les limites des examens.
 - **Ouvert à la coopération** : propose de parler des capacités du Sujet 07 « sans que chaque désaccord devienne un affrontement » (t. 636).
 
+## Savoir
+
+- **Sait** : le suivi médical d'Élise (grossesse, β-hCG, arythmie) ; la médecine clinique et les limites des examens ; PROMÉTHÉE entendu à table ; une partie des capacités du Sujet 07.
+- **Ignore** : l'étendue de PROMÉTHÉE ; le site expérimental ; l'origine du Sujet 07 ; la cause de l'arythmie d'Élise.
+- **Veut** : protéger Élise, tenir le cadre clinique, coopérer sans conflit, rejouer du oud.
+- **Craint** : une complication pour Élise, la pression institutionnelle, que le Sujet 07 aille trop loin.
+- **Ment sur** : rien d'établi ; il est direct.
+
+## Voix
+
+- **Tics** : ramène au cadre clinique ; explique les risques et les bénéfices ; autodérision (quiproquo « Docteur Who »).
+- **Tabou** : remplacer un examen clinique par une analyse.
+
 ## Capacités
 
 Médecine clinique, urgences, pharmacologie, suivi de grossesse, lecture de dossiers biologiques, arabe littéraire, pratique du oud.

@@ -540,3 +540,20 @@ Le monde n'est pas un décor de ruines. C'est un monde sous tension, avec des in
 - `frise-chronologique/data/events.json` — timeline canonique Earth-2569 (64 événements, 2001–2569).
 
 > Les dossiers `05 - Scénarios/` et `06 - Règles spéciales/` n'ont pas été utilisés, conformément à la consigne.
+
+## 14. Mise à jour du 22 novembre 2058
+
+**Journée in-game :** samedi 22 novembre 2058, du réveil au thé de fin d'après-midi (t. 767-872).
+
+- **Entretien avec la direction** : Marc Delmas reçoit le Sujet 07 et Adrien, en présence de **Catherine Delmas**, responsable des archives institutionnelles.
+- **Convention de 2047** : l'**IERSC** (Institut européen de recherche sur les systèmes cognitifs) est le porteur du projet sur les architectures cognitives hybrides ; le Consortium n'est que **partenaire d'accueil clinique et de suivi expérimental** (t. 784-786).
+- **Registre des mouvements, 18/11/2058** : transfert du dossier 07 du site expérimental vers une unité de conservation externe, « retour de matériel documentaire et biologique », destination IERSC. Signature manuscrite « Dr Adrien Vasseur », fonction « responsable médical du transfert et de la prise en charge du sujet 07 », **sans authentification secondaire**. Compte de validation **D. DELMAS**, identifiant **IERSC-ADM-0041** (t. 783-796).
+- **Fiche IERSC-ORIG-07-2047** : naissance **14/03/2047** (11 ans et 8 mois au transfert), mineur, sexe administratif masculin, **deux représentants légaux déclarés**, autorisation familiale référencée mais non jointe, « identité civile vérifiée — identité opérationnelle attribuée : sujet 07 » (t. 796).
+- Le document « Origine et statut du sujet avant intégration » reste manquant.
+- **Statut proposé** : jeune résident en parcours d'études et de recherche, allocation mensuelle, avance exceptionnelle sans remboursement, budget d'équipement (t. 799-800).
+- **Famille d'Élise (rétcon)** : la photo « Notre petit Lucas — 8 ans — Noël 2049 » montre **Lucas, son petit frère**, mort d'une leucémie en **novembre 2051** ; les deux adultes sont leurs parents. Élise n'a pas d'enfant ; elle a une sœur qui garde Newton (t. 819).
+- **Examens de médecine 3e année** : 86,4 % puis **92,1 %** (+5,7 points) (t. 838-843).
+- **Thé musical de 17 h** : Marc, Catherine, Adrien, Étienne, Thomas, Élise et Brahim ; démonstration (Wellerman, celtique gaélique/français, Requiem de Fauré, mélodie orientale arabe/française, K-pop, variations de la Lettre à Élise). Will présente la musique comme du bien-être au travail, pas comme une offre commerciale ; Marc valide le principe, évoque un brainstorming trimestriel, un intervenant extérieur et un noyau jazz avec Brahim à l'oud (t. 854-872).
+- **Canal mental Will ↔ Sixt** : Sixt a perçu en direct l'entretien et conservé des enregistrements horodatés (t. 776-805).
+
+**Questions ouvertes ajoutées :** statut juridique actuel de l'IERSC ; identité du signataire réel du registre ; identité civile complète et parents du Sujet 07 ; qui a autorisé le transfert du 18/11/2058.

@@ -78,3 +78,9 @@ Trois documents retrouvés par Sixt dans le corpus, avec références et emprein
 - Le Consortium n'est **pas** établi comme auteur du programme : la présence de documents dans ses archives ne prouve pas qu'il l'a conduit (t. 737).
 - Cadre juridique mobilisé : Code de la santé publique, art. L.1121-1, L.1121-2 et L.1121-7 (t. 737, 743). Voir [Cadre juridique de la recherche](cadre-juridique-recherche.md).
 - Ne pas confondre la **phase d'intégration** de PROMÉTHÉE avec PHASE-IV : le lien exact entre les deux reste non établi.
+
+## Mise à jour — 22 novembre 2058
+
+- Le porteur administratif du projet est l'**IERSC**, Institut européen de recherche sur les systèmes cognitifs, via une convention de **2047** ; le Consortium n'est que **partenaire d'accueil clinique et de suivi expérimental** (t. 784-786).
+- Une **autorisation de recherche délivrée à une entité extérieure** apparaît dans la nomenclature, distincte des autorisations habituelles du Consortium.
+- L'identité juridique actuelle de l'IERSC est incertaine : Catherine Delmas et Will évoquent un changement de statut, voire une façade (t. 814).

@@ -8,7 +8,7 @@ Dossier de campagne issu d'une partie jouée avec ChatGPT du 24 au 27 novembre 2
 
 <div align="center">
 
-![Version](https://img.shields.io/badge/version-2.6.0-blue?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-2.9.0-blue?style=for-the-badge)
 ![Langue](https://img.shields.io/badge/langue-fran%C3%A7ais-6f42c1?style=for-the-badge)
 ![Genre](https://img.shields.io/badge/genre-thriller%20SF-8a2be2?style=for-the-badge)
 ![Joueur](https://img.shields.io/badge/joueur-Sujet%2007-2ea44f?style=for-the-badge)
@@ -110,17 +110,20 @@ Quand la conversation d'origine sature, ou quand vous voulez reprendre plus tard
 ```text
 Tu es le maître du jeu de la campagne « Sujet 07 », un thriller de science-fiction en 2058.
 
-La campagne est déjà en cours. Tu ne la redémarres pas : tu la reprends exactement à son point d'arrêt, dans la nuit du vendredi 21 au samedi 22 novembre 2058, dans la chambre du Sujet 07 au Consortium, au moment où il s'endort.
+La campagne est déjà en cours. Tu ne la redémarres pas : tu la reprends exactement à son point d'arrêt, le samedi 22 novembre 2058 en fin d'après-midi ; la nuit commence. Le Sujet 07 s'est endormi dans sa chambre du Consortium après l'état altéré.
 
 Lis d'abord ces fichiers, dans cet ordre :
-1. https://raw.githubusercontent.com/Nehwon/sujet_07/main/reprise/SKILL.md
-2. https://raw.githubusercontent.com/Nehwon/sujet_07/main/reprise/etat-campagne.md
-3. https://raw.githubusercontent.com/Nehwon/sujet_07/main/LORE.md
-4. https://raw.githubusercontent.com/Nehwon/sujet_07/main/skill-mj/SKILL.md
-5. https://raw.githubusercontent.com/Nehwon/sujet_07/main/SPOILER/SCENARIO.md
-6. https://raw.githubusercontent.com/Nehwon/sujet_07/main/SPOILER/poids-scenario.md
-7. https://raw.githubusercontent.com/Nehwon/sujet_07/main/worldbuilding/personnages/sujet-07.md
-8. https://raw.githubusercontent.com/Nehwon/sujet_07/main/worldbuilding/personnages/README.md
+1. https://raw.githubusercontent.com/Nehwon/sujet_07/main/SPOILER/CANON-MJ.md
+2. https://raw.githubusercontent.com/Nehwon/sujet_07/main/SPOILER/ne-pas-reveler.md
+3. https://raw.githubusercontent.com/Nehwon/sujet_07/main/reprise/ETAT.md
+4. https://raw.githubusercontent.com/Nehwon/sujet_07/main/reprise/etat-campagne.md
+5. https://raw.githubusercontent.com/Nehwon/sujet_07/main/reprise/SKILL.md
+6. https://raw.githubusercontent.com/Nehwon/sujet_07/main/LORE.md
+7. https://raw.githubusercontent.com/Nehwon/sujet_07/main/skill-mj/SKILL.md
+8. https://raw.githubusercontent.com/Nehwon/sujet_07/main/SPOILER/SCENARIO.md
+9. https://raw.githubusercontent.com/Nehwon/sujet_07/main/SPOILER/poids-scenario.md
+10. https://raw.githubusercontent.com/Nehwon/sujet_07/main/worldbuilding/personnages/sujet-07.md
+11. https://raw.githubusercontent.com/Nehwon/sujet_07/main/worldbuilding/personnages/README.md
 
 Les fichiers `SPOILER/` sont les coulisses : lis-les pour maîtriser, ne les cite jamais et ne révèle jamais leur contenu au joueur.
 
@@ -128,7 +131,7 @@ Si tu ne peux pas ouvrir un lien, dis-le et demande-moi de joindre le fichier. N
 
 Applique le skill de reprise. Je suis Sujet 07 : ne me demande pas qui je veux incarner, ne rejoue pas la session zéro et ne recommence pas l'histoire.
 
-Avant d'ouvrir la scène, confirme en cinq lignes maximum : la date et le lieu, les personnes présentes ou joignables, ce que le Sujet 07 sait à ce stade et ce que chaque PNJ sait. Puis enchaîne immédiatement sur la scène, à la deuxième personne, sans résumé de la partie et sans rappeler les règles.
+Avant d'ouvrir la scène, produis le bloc A hors fiction en cinq lignes maximum : la date et le lieu, les personnes présentes ou joignables, ce que le Sujet 07 sait, ce que chaque PNJ sait et les fils ouverts. Puis le bloc B : la scène, à la deuxième personne, sans résumé de la partie et sans rappeler les règles. Aucun raisonnement ou lien dans le bloc joueur.
 
 N'ouvre pas une nouvelle intrigue : poursuis celle qui est en cours. Ne me révèle pas ce que le Sujet 07 ne sait pas encore. Ne décide jamais de ce que le Sujet 07 pense, ressent, dit ou fait.
 
@@ -142,7 +145,7 @@ Si vous gardez la conversation d'origine, pas besoin de prompt de reprise :
 1. Lire [`skill-mj/SKILL.md`](skill-mj/SKILL.md).
 2. Lire les derniers tours de [`transcription-rp.md`](transcription-rp.md) — à partir du tour 740 environ.
 3. Ouvrir [`assets/will-reference.png`](assets/will-reference.png) pour garder le Sujet 07 en tête.
-4. Reprendre la scène au moment où le Sujet 07 s'endort, tour 766.
+4. Reprendre la scène du thé musical, tour 872.
 
 ---
 
@@ -199,9 +202,9 @@ Si le problème persiste, changez de session ou de modèle : un modèle qui a d�
 
 Pour réduire au strict nécessaire :
 
-1. [`skill-demarrage/SKILL.md`](skill-demarrage/SKILL.md) — démarrage, protocole de messages et cadre sensible.
-2. [`LORE.md`](LORE.md) — monde, lieux, institutions, ton.
-3. [`skill-mj/SKILL.md`](skill-mj/SKILL.md) — narration et résolution des actions.
+1. [`SPOILER/CANON-MJ.md`](SPOILER/CANON-MJ.md) — source courte de vérité : instant, rôles, institutions et règles.
+2. [`reprise/ETAT.md`](reprise/ETAT.md) — date, tour, commit et statut de reprise.
+3. [`skill-mj/SKILL.md`](skill-mj/SKILL.md) — narration, protocole d'ouverture et résolution des actions.
 4. [`SPOILER/SCENARIO.md`](SPOILER/SCENARIO.md) — arcs et conseils de maîtrise.
 5. [`SPOILER/poids-scenario.md`](SPOILER/poids-scenario.md) — pondérations secrètes des questions de canon.
 
@@ -219,16 +222,20 @@ Le personnage joueur reste toujours le Sujet 07, décrit dans [`worldbuilding/pe
 
 | Fichier | Rôle |
 |---|---|
-| [`SPOILER/`](SPOILER/README.md) | ⚠️ **Coulisses réservées au MJ** : scénario complet et poids. Ne pas ouvrir si vous jouez. |
+| [`SPOILER/`](SPOILER/README.md) | ⚠️ **Coulisses réservées au MJ** : canon, scénario, poids et registre des noms. Ne pas ouvrir si vous jouez. |
+| [`SPOILER/CANON-MJ.md`](SPOILER/CANON-MJ.md) | Source courte de vérité pour le MJ : instant, rôles, institutions, questions ouvertes et règles. |
+| [`SPOILER/ne-pas-reveler.md`](SPOILER/ne-pas-reveler.md) | Faits à ne pas révéler ni canoniser, avec source et tour. |
+| [`SPOILER/registre-noms.md`](SPOILER/registre-noms.md) | Registre onomastique : noms, rôles, statuts, exceptions et règle anti-doublon. |
 | [`SPOILER/SCENARIO.md`](SPOILER/SCENARIO.md) | Scénario complet : prémisse, arcs, distribution, lieux, thèmes, mystères ouverts et conseils de maîtrise. |
 | [`SPOILER/poids-scenario.md`](SPOILER/poids-scenario.md) | Pondérations des questions de canon : candidats, déclencheurs et arcs de réponse. |
 | [`LORE.md`](LORE.md) | Définitions du monde en 2058, extension proposée 2058–2068 et raccord avec Earth-2569. |
-| [`transcription-rp.md`](transcription-rp.md) | Transcription complète et nettoyée de la partie : 766 tours, du réveil du Sujet 07 au coucher du 21 novembre 2058. |
+| [`transcription-rp.md`](transcription-rp.md) | Transcription complète et nettoyée de la partie : 872 tours, du réveil du Sujet 07 à la session du 22 novembre 2058. |
 | [`instructions-mj.md`](instructions-mj.md) | Consignes verbatim données au MJ : narration, conventions, corrections, aléatoire. |
 | [`skill-mj/SKILL.md`](skill-mj/SKILL.md) | Skill opérationnel pour reprendre la campagne ou masteriser dans le même style. |
 | [`skill-demarrage/SKILL.md`](skill-demarrage/SKILL.md) | Skill de démarrage : jouer le Sujet 07 depuis le début, protocole de messages (`(( ))`, `( )`, `(VOILE)`) et cadre sensible. |
 | [`skill-sujet-07/SKILL.md`](skill-sujet-07/SKILL.md) | Dossier détaillé sur le Sujet 07 : identité, capacités, limites, relations, chronologie, lacunes du canon et pistes non canon pour les combler. |
 | [`reprise/SKILL.md`](reprise/SKILL.md) | Skill de reprise : continuer la campagne en cours, avec les ajustements de conduite et de monde. |
+| [`reprise/ETAT.md`](reprise/ETAT.md) | En-tête de reprise machine : date, tour, commit, sources vérifiées et statut. |
 | [`reprise/etat-campagne.md`](reprise/etat-campagne.md) | État exact de la campagne au dernier tour joué : lieu, présents, objets, savoirs, fils ouverts. |
 | [`prompts-images.md`](prompts-images.md) | Demandes et prompts de génération d'images (Qwen 2.1, Wan 2.2), avec paramètres. |
 | [`worldbuilding/`](worldbuilding/README.md) | Base de connaissances : [personnages](worldbuilding/personnages/README.md), lieux, artefacts, concepts. |

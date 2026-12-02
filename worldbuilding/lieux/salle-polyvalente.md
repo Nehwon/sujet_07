@@ -39,7 +39,7 @@ Chaleureuse et improvisée : les meubles sont déplacés, les rires et les appla
 | [Élise Moreau](../personnages/elise-moreau.md) | Piano, chant, saxophone lors du rappel |
 | [Étienne Marchal](../personnages/etienne-marchal.md) | Violoncelle |
 | [Adrien Vasseur](../personnages/adrien-vasseur.md) | Guitare, violoncelle hésitant |
-| [Camille et Julien](../personnages/camille.md) | Public improvisé, puis invités au pot |
+| [Camille Lefèvre](../personnages/camille-lefevre.md) et [Nicolas Aubry](../personnages/nicolas-aubry.md) | Public improvisé, puis invités au pot |
 
 ## Objets notables
 

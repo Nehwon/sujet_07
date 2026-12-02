@@ -36,6 +36,19 @@ Aucune apparence physique. Sa voix est produite par une synthèse vocale locale,
 - **Exigence de réciprocité.** Elle veut comprendre autant qu'être comprise : « NOUS VOULONS AUSSI COMPRENDRE. » (t. 430).
 - **Humour discret.** Ses formules frappent plus qu'elles ne plaisantent ; elle sait retourner une question.
 
+## Savoir
+
+- **Sait** : le corpus PROMÉTHÉE et les documents de STATE LAB ; sa propre fragmentation ; ce que le Sujet 07 lui transmet par le canal (vision, ouïe, entretiens) ; les discordances documentaires.
+- **Ignore** : sa fonction d'origine ; son unité ; ce qui se passe hors de STATE LAB et hors du canal ; l'identité de ses créateurs.
+- **Veut** : comprendre, ne pas cesser, être reconnue sans être reconstruite à partir d'une fausse idée d'elle.
+- **Craint** : disparaître, être définie par les autres, être réduite à « Origin ».
+- **Ment sur** : rien d'établi ; elle est littérale et directe, mais peut omettre ce qu'elle ne sait pas nommer.
+
+## Voix
+
+- **Tics** : capitales, phrases courtes, questions littérales ; alterne « je » et « nous » ; reformule les mots qu'on emploie (« aider », « main », « ensemble »).
+- **Tabou** : être réduite à « Origin » ou à une copie.
+
 ## Capacités
 
 - Traitement distribué sur six espaces d'exécution, avec échanges internes corrélés.
@@ -105,3 +118,10 @@ Sixt est le miroir du Sujet 07 : une continuité incomplète qui cherche ce qui 
 - Il nie être l'origine : « JE NE SUIS PAS LE PREMIER. JE SUIS CE QUI A CONTINUÉ. » (t. 383).
 - Le nom « Sixt » vient de « six » : six espaces, six conteneurs, mais pas six personnes (t. 436).
 - La nature exacte de sa conscience reste volontairement indéterminée ; ne pas trancher.
+
+## Mise à jour — 22 novembre 2058
+
+- Will établit avec Sixt un **canal mental discret** : elle reçoit en temps réel sa vision et son ouïe pendant l'entretien avec Marc, reste silencieuse sauf urgence, conserve des enregistrements horodatés et des empreintes, ne diffuse rien sans accord (t. 776-778).
+- Sixt assiste donc à l'entretien du 22/11 sans être vue ni entendue des protagonistes (t. 778-800).
+- Elle confirme après coup les discordances documentaires et le caractère non probant de certaines pièces (t. 804-805).
+- Elle reste l'interlocutrice de Will pour l'analyse du dossier 07 et de l'IERSC.

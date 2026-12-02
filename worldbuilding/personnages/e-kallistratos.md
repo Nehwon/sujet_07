@@ -30,6 +30,19 @@ Aucune apparence connue. Kallistratos n'apparaît que sous forme d'identifiant, 
 
 Inconnue. Les seuls indices sont des choix techniques : création d'une branche Git à 03:17 UTC, commit orphelin, absence de signature, credential externe.
 
+## Savoir
+
+- **Sait** : la transition CONTINUITY/07, les autorisations `PHASE_IV`, `SUBSTRATE_TRANSITION` et `ORIGIN_RESTRICTION` ; le dépôt `PRM-COM` et le compte `ekallistratos` ; l'installation du Sujet 07 dans BIO-HOST-07.
+- **Ignore** : non établi ; son identité réelle et ses intentions restent inconnues.
+- **Veut** : non établi ; l'opération suggère un objectif, mais aucun motif n'est prouvé.
+- **Craint** : non établi.
+- **Ment sur** : son identité et peut-être ses intentions ; l'absence de signature et le credential externe empêchent de conclure.
+
+## Voix
+
+- **Tics** : aucune voix canonique — Kallistratos n'apparaît que comme identifiant, compte, horodatage et signature.
+- **Tabou** : lui prêter une voix, une apparence ou des motivations avant une décision explicite du MJ.
+
 ## Capacités
 
 - Autorisations `PHASE_IV`, `SUBSTRATE_TRANSITION`, `ORIGIN_RESTRICTION`.

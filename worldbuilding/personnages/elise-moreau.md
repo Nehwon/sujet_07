@@ -47,6 +47,19 @@ Femme d'environ quarante ans, cheveux bruns attachés, blouse blanche, tablette 
 
 Élise conserve la photo et l'utilise comme support de **reconnaissance émotionnelle** : elle observe la réaction du Sujet 07 à une scène de famille, un anniversaire, une fête — pas sa capacité à se souvenir. La transcription ne dit pas si elle révèle au Sujet 07 que Lucas est son frère.
 
+## Savoir
+
+- **Sait** : sa grossesse (β-hCG 1 860 UI/L), son arythmie inexpliquée, le suivi de Brahim ; le dossier 07 et une partie de PROMÉTHÉE ; la photo de Lucas et le test de reconnaissance émotionnelle ; l'opacité de la direction.
+- **Ignore** : l'origine exacte du Sujet 07 ; l'étendue complète de PROMÉTHÉE ; ce qu'Adrien cache ; la cause de son arythmie ; l'identité du père de l'enfant n'est pas établie dans les documents.
+- **Veut** : protéger le Sujet 07 ; obtenir des examens et des décisions claires ; ne pas le traiter en objet ; préserver sa grossesse.
+- **Craint** : perdre le Sujet 07, que l'institution l'instrumentalise, que sa grossesse ou son arythmie dégénère, qu'il lui cache des choses.
+- **Ment sur** : rien d'établi ; elle refuse le mensonge confortable, mais omet ce qu'elle ne peut pas dire (informations classifiées, deuil de Lucas).
+
+## Voix
+
+- **Tics** : nomme les faits et les incertitudes ; coupe court aux formules maternantes ; vérifie avant de conclure.
+- **Tabou** : le mensonge confortable.
+
 ## Capacités
 
 - Médecine clinique, neurologie, physiologie, imagerie cérébrale.
@@ -128,3 +141,11 @@ Elle porte une partie du secret institutionnel : elle n'ignore pas que la situat
 - **Psychologie.** Refuse la logique de dette : « tu es une personne, pas une dette à rembourser » (t. 628) ; exige que le Sujet 07 ne suspende pas seul les règles (t. 628) ; refuse qu'il redevienne « objet d'enquête » (t. 743).
 - **Goûts.** Piano dans l'enfance (t. 482), chant, Ceylan au quotidien (t. 456) ; veut apprendre la chanson celtique et rejoindre la chorale (t. 717-718, 762).
 - **Vie privée.** Chat Newton, resté chez elle (t. 402-404). Identité du père de l'enfant : non établie.
+
+## Mise à jour — 22 novembre 2058
+
+- **Rétcon de la photographie** : « Notre petit Lucas — 8 ans — Noël 2049 » ne montre pas l'enfant d'Élise. Lucas était son **petit frère**, mort d'une leucémie en **novembre 2051**, à une dizaine d'années. Les deux adultes de la photo sont leurs parents (t. 819).
+- **Élise n'a pas d'enfant.** Elle a une **sœur**, qui garde son chat Newton (t. 819).
+- Elle est enceinte depuis peu (β-hCG 1 860 UI/L confirmé le 20/11), grossesse suivie par le docteur Brahim Malime ; terme et localisation à établir par échographie.
+- Son malaise du 20/11 avec arythmie reste inexpliqué.
+- Elle participe au thé diplomatique du 22/11 à 17 h, en retard, et soutient le projet musical.

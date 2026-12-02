@@ -37,7 +37,7 @@ Ordinaire, bruyante, presque rassurante. C'est l'un des rares endroits où les p
 
 | Personnage | Lien avec le lieu |
 |---|---|
-| [Sujet 07](../personnages/sujet-07.md) | Y mange, y observe, y teste le badge de Julien |
+| [Sujet 07](../personnages/sujet-07.md) | Y mange, y observe, y teste le badge de Julien Morel |
 | [Élise Moreau](../personnages/elise-moreau.md) | Y accompagne le Sujet 07 |
 | [Julien Morel](../personnages/julien-morel.md) | Administrateur des systèmes, badge scanné à la cafétéria |
 | [Sophie Favre](../personnages/sophie-favre.md) | Serveuse de la salle de restauration |

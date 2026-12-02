@@ -33,6 +33,19 @@ Homme d'une cinquantaine d'années, veste de cuisine blanche, manches retroussé
 - **Passionné.** Il aime parler de sa cuisine et propose de donner sa recette exacte (t. 100, 289).
 - **Chaleureux.** Il rit franchement, s'assoit à la table et met les convives à l'aise (t. 289).
 
+## Savoir
+
+- **Sait** : sa cuisine, ses proportions, ses textures et ses cuissons ; sa brigade et son restaurant ; que le Sujet 07 a retrouvé une bonne partie de sa recette.
+- **Ignore** : les secrets du Consortium, PROMÉTHÉE, l'origine du Sujet 07, les détails de la crise.
+- **Veut** : servir une cuisine qu'il aime, partager sa fiche technique, garder son restaurant vivant.
+- **Craint** : que la crise d'approvisionnement ou les coupures perturbent le service.
+- **Ment sur** : rien d'établi.
+
+## Voix
+
+- **Tics** : parle en proportions et en gestes de cuisine ; vient s'asseoir à la table ; rit franchement.
+- **Tabou** : la cuisine bâclée ou la prétention de savoir sans avoir goûté.
+
 ## Capacités
 
 - Cuisine professionnelle, maîtrise des proportions, des textures et des cuissons.

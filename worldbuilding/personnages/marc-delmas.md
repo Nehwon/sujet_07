@@ -35,6 +35,19 @@ Agent de sécurité en tenue professionnelle, registre sous le bras. Présence s
 - **Fiable.** Respecte les procédures, préserve les originaux, documente les accès.
 - **Pragmatique.** Comprend vite l'intérêt d'une preuve et les limites d'une hypothèse.
 
+## Savoir
+
+- **Sait** : la direction administrative et scientifique du complexe ; les registres, badges, caméras et procédures ; la convention de 2047 avec l'IERSC ; le transfert du dossier 07 ; le compte `D. DELMAS` ; l'autorisation familiale vide et le document manquant ; l'entretien du 22/11.
+- **Ignore** : l'identité des parents du Sujet 07 ; l'origine réelle du Sujet 07 ; ce que l'IERSC est devenu ; qui se cache derrière `D. DELMAS` ; la nature exacte de Sixt.
+- **Veut** : protéger l'institution et sa responsabilité ; garder le Sujet 07 dans un cadre légal ; préserver les archives ; obtenir une vérification interne et un rendez-vous juridique.
+- **Craint** : un scandale, une responsabilité pénale, une perte de contrôle, une compromission de la direction.
+- **Ment sur** : rien d'établi ; il temporise et préfère parler de vive voix (t. 741-742), ce qui peut ressembler à une omission.
+
+## Voix
+
+- **Tics** : parle en cadre, procédure et responsabilité ; ramène la tension au concret (sport, budget, temps-homme) ; préfère différer un engagement jusqu'à l'avis juridique.
+- **Tabou** : décider sans trace écrite ou sans cadre légal.
+
 ## Capacités
 
 - Surveillance, contrôle d'accès, gestion des badges.
@@ -109,3 +122,11 @@ Il est aussi un rappel que l'enquête se déroule dans une institution réelle, 
 - **Position.** « Rien ne sera engagé avant que tu aies pu examiner les termes et donner ton accord. » (t. 573) ; refuse qu'il travaille officiellement avant règlement des points juridiques (t. 572).
 - **Message confidentiel.** Accuse réception de la demande sur le site expérimental et préfère en discuter directement (t. 741-742).
 - **Zone d'ombre.** Le groupe envisage qu'il soit informé ou qu'il protège quelqu'un ; rien n'est établi (t. 742-743).
+
+## Mise à jour — 22 novembre 2058
+
+- Reçoit Will et Adrien le matin, en présence de **Catherine Delmas**, responsable des archives institutionnelles (t. 778-799).
+- Présente la **convention de 2047** avec l'IERSC : le Consortium n'était que partenaire d'accueil clinique et de suivi expérimental (t. 784-786).
+- Valide la **préservation des archives** (journaux d'authentification, vidéos, compte D. Delmas, dossier d'origine), une **vérification interne de responsabilité** et un rendez-vous avec l'entité juridique actuelle de l'IERSC (t. 800-805).
+- Propose à Will un **statut de jeune résident en parcours d'études et de recherche**, une allocation mensuelle, une avance exceptionnelle sans remboursement et un budget d'équipement (t. 799-800).
+- Maintient le Tai Chi, met orchestre et chorale à l'étude, envisage un intervenant extérieur pour la direction musicale et un noyau jazz avec Brahim (t. 866-872).

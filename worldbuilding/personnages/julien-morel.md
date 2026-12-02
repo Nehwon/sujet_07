@@ -1,7 +1,7 @@
 ---
 type: personnage
 statut: secondaire
-alias: [Julien]
+alias: [Julien Morel]
 tags: [consortium, infrastructure, badge, secondaire]
 age: une quarantaine d'années
 affiliation: Consortium — administration des systèmes
@@ -32,6 +32,19 @@ Homme d'une quarantaine d'années, chemise bleu sombre, badge du département de
 - **Sur ses gardes.** Son regard passe brièvement sur Adrien puis sur Marc ; il se crispe quand on mentionne `PRM-AUTH-01` (t. 195).
 - **Coopératif mais prudent.** Il ne refuse pas de répondre, mais demande pourquoi on l'interroge (t. 197).
 - **Pragmatique.** Il suggère de vérifier les journaux locaux des lecteurs de badges, indépendamment du serveur central (t. 199).
+
+## Savoir
+
+- **Sait** : l'administration des systèmes et des infrastructures ; les services d'authentification et les contrôleurs d'accès ; les journaux locaux des lecteurs de badges ; son propre agenda et son badge.
+- **Ignore** : qui a utilisé ou cloné son badge ; les secrets de PROMÉTHÉE ; l'origine du Sujet 07 ; les raisons exactes de son propre scanner.
+- **Veut** : faire son travail, comprendre pourquoi on l'interroge, se protéger.
+- **Craint** : être accusé sans preuve, que son badge soit compromis, la pression institutionnelle.
+- **Ment sur** : rien de prouvé ; il peut omettre ou minimiser son lien avec `PRM-AUTH-01`.
+
+## Voix
+
+- **Tics** : vocabulaire d'infrastructure (« journaux locaux », « lecteurs », « serveur central ») ; prudent, se crispe quand on mentionne `PRM-AUTH-01` ; demande pourquoi on l'interroge.
+- **Tabou** : être accusé sans preuve.
 
 ## Capacités
 
@@ -68,7 +81,7 @@ Homme d'une quarantaine d'années, chemise bleu sombre, badge du département de
 
 ## Rôle dans l'histoire
 
-Julien est un témoin périphérique et un expert technique. Son badge sert de test : il montre qu'un badge répond à une lecture NFC sans livrer ses données protégées, et que les journaux locaux peuvent être plus fiables que le serveur central.
+Julien Morel est un témoin périphérique et un expert technique. Son badge sert de test : il montre qu'un badge répond à une lecture NFC sans livrer ses données protégées, et que les journaux locaux peuvent être plus fiables que le serveur central.
 
 Il fournit surtout la piste des **contrôleurs de portes à mémoire interne**, qui relance l'enquête après la remise en cause des journaux centralisés (t. 199).
 

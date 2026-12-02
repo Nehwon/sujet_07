@@ -33,6 +33,19 @@ Femme d'une trentaine d'années, cheveux foncés. Elle porte un plateau, débarr
 - **Maîtrisée.** Sa voix reste posée quand elle évoque Lucas, mais elle baisse les yeux (t. 102).
 - **Reconnaissante.** Le geste du Sujet 07 la touche ; elle retrouve un peu d'énergie après la promesse d'un appel (t. 103–104).
 
+## Savoir
+
+- **Sait** : la salle de restauration, son fils Lucas, l'appel vidéo, la gentillesse du Sujet 07.
+- **Ignore** : les secrets du Consortium, PROMÉTHÉE, l'origine du Sujet 07.
+- **Veut** : revoir son fils, garder son travail, retrouver une stabilité.
+- **Craint** : perdre Lucas, la crise, être séparée de lui.
+- **Ment sur** : rien d'établi ; elle est discrète, pas trompeuse.
+
+## Voix
+
+- **Tics** : vocabulaire de service ; gestes lents ; reste discrète sur sa famille.
+- **Tabou** : qu'on la plaigne ou qu'on décide pour elle.
+
 ## Capacités
 
 - Service en salle, connaissance du fonctionnement de la restauration du personnel.

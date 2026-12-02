@@ -14,12 +14,15 @@ Ce n'est pas un coffre-fort : un joueur déterminé peut ouvrir ces fichiers. C'
 
 | Fichier | Rôle |
 |---|---|
+| [`CANON-MJ.md`](CANON-MJ.md) | Source courte de vérité : instant, rôles, institutions, questions ouvertes et règles. À charger en premier. |
+| [`ne-pas-reveler.md`](ne-pas-reveler.md) | Faits à ne pas révéler ni canoniser, avec source et tour. |
 | [`SCENARIO.md`](SCENARIO.md) | Vue d'ensemble de la campagne : prémisse, monde, arcs, distribution, lieux, thèmes, mystères ouverts et conseils de maîtrise. |
 | [`poids-scenario.md`](poids-scenario.md) | Pondérations et déclencheurs pour résoudre les questions de canon laissées ouvertes. |
+| [`registre-noms.md`](registre-noms.md) | Registre onomastique : noms complets, rôles, exceptions et règles anti-doublon. |
 
 ## Consignes pour l'IA / le MJ
 
-1. **Charger** `SCENARIO.md` et `poids-scenario.md` avant de maîtriser ou de reprendre la campagne.
+1. **Charger** `CANON-MJ.md`, `ne-pas-reveler.md`, `SCENARIO.md` et `poids-scenario.md` avant de maîtriser ou de reprendre la campagne.
 2. **Ne jamais citer, résumer ou révéler** le contenu de ces fichiers au joueur. Le joueur voit la fiction, pas les coulisses.
 3. **Ne jamais annoncer** qu'un tirage a eu lieu, ni les poids, ni les candidats, ni les déclencheurs.
 4. Utiliser `poids-scenario.md` uniquement pour trancher une question de canon, conformément à `skill-mj/SKILL.md`.

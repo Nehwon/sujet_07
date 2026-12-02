@@ -196,7 +196,7 @@ La fiche du personnage joueur est [Sujet 07](../worldbuilding/personnages/sujet-
 | [Brahim Malime](../worldbuilding/personnages/brahim-malime.md) | Médecin d'Élise, oudiste, nouveau membre du groupe |
 | [Sophie Favre](../worldbuilding/personnages/sophie-favre.md) | Cafétéria, présence chaleureuse |
 | [Lucas Favre](../worldbuilding/personnages/lucas-favre.md) | Fils de Sophie, 11 ans, chez sa grand-mère ; aucun lien avec le Sujet 07 ni avec le Lucas de la photo |
-| [Camille](../worldbuilding/personnages/camille.md) et [Julien](../worldbuilding/personnages/julien.md) | « Groupies », public et premier cercle social du Sujet 07 |
+| [Camille Lefèvre](../worldbuilding/personnages/camille-lefevre.md) et [Nicolas Aubry](../worldbuilding/personnages/nicolas-aubry.md) | « Groupies », public et premier cercle social du Sujet 07 |
 | [Newton](../worldbuilding/personnages/newton.md) | Chat d'Élise, empereur domestique |
 
 ### Figures du passé
@@ -266,7 +266,8 @@ Ton : **SF discret, réaliste, empathique**. Pas de jargon gratuit, pas de cours
 ## 11. Sources et avertissements de canon
 
 - Transcription : [`transcription-rp.md`](../transcription-rp.md), 766 tours, export du 01/12/2026.
+- Archives brutes : conservées dans le dépôt de travail, non publiées ici.
 - **Géographie** : canon fixé à Saint-Laurent-de-Mure (Rhône), à l'est de Lyon ; la mention alpine des premiers tours est obsolète.
-- **Calendrier** : le MJ date les 20 et 21 novembre 2058 comme jeudi et vendredi ; le calendrier grégorien les donne mercredi et jeudi. Erreur de canon assumée, à ne pas « corriger » silencieusement.
+- **Calendrier** : le MJ a daté certaines journées de la session (20-22 novembre 2058) avec un jour de décalage par rapport au calendrier grégorien. Détail mineur, sans incidence sur les événements ; il peut être corrigé sans casser le scénario.
 - **Repas du soir** appelé « déjeuner » dans les tours 744-758 : incohérence de vocabulaire, sans incidence sur la continuité.
 - **Date de découverte du Sujet 07** : 18/11/2058 est la dernière référence du dossier 07, pas nécessairement la date de découverte ; la transition CONTINUITY/07 est datée du 14/11/2058 (t. 216).

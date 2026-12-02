@@ -34,6 +34,19 @@ Homme en tenue technique gris foncé, tablette professionnelle à la main. Allur
 - **Workaholique.** Enchaîne les analyses, oublie de s'arrêter, doit être rappelé à l'ordre pour manger ou dormir.
 - **Loyal mais pas aveugle.** Il suit Adrien, tout en disant ce qu'il pense des risques.
 
+## Savoir
+
+- **Sait** : les dépôts PROMÉTHÉE, les commits orphelins, PRM-COM et PANTHEON ; STATE LAB et l'hyperviseur HV-03 ; NIGHT WATCH et RESIDUAL OBSERVER ; une partie des rapports d'examens du Sujet 07.
+- **Ignore** : l'identité réelle d'E. Kallistratos, l'étendue complète de PROMÉTHÉE, ce que NIGHT WATCH peut encore révéler, l'origine des parents du Sujet 07.
+- **Veut** : comprendre, préserver les preuves, tester sans conclure, garder une méthode vérifiable.
+- **Craint** : confondre corrélation et preuve, la pression institutionnelle pour taire une découverte, que NIGHT WATCH lui échappe.
+- **Ment sur** : rien d'établi ; il peut taire une hypothèse non prouvée pour ne pas inquiéter.
+
+## Voix
+
+- **Tics** : vocabulaire de forensics (« copie isolée », « objet orphelin », « corrélation ») ; ironie sèche ; sépare observation, hypothèse et conclusion.
+- **Tabou** : conclure avant d'avoir testé, ou confondre une corrélation avec une preuve.
+
 ## Capacités
 
 - Administration systèmes et réseau, forensics, analyse de captures.

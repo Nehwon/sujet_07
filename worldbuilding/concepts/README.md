@@ -62,3 +62,12 @@ Index des programmes, théories, organisations et événements. Les 17 fiches so
 | Canal de transfert | Passage cognitif unilatéral construit par le Sujet 07 | Confirmé | [canal-de-transfert.md](canal-de-transfert.md) |
 | Conscience distribuée | Débat théorique soulevé par Sixt | Débat ouvert | [conscience-distribuee.md](conscience-distribuee.md) |
 | Mémoire procédurale | Cadre d'interprétation des savoir-faire du Sujet 07 | Confirmé comme cadre | [memoire-procedurale.md](memoire-procedurale.md) |
+
+## Session du 22/11/2058
+
+| Concept | Nature | Statut | Fiche |
+|---|---|---|---|
+| IERSC | Institut européen de recherche sur les systèmes cognitifs, porteur du projet | Confirmé | [iersc.md](iersc.md) |
+| Statut de jeune résident | Cadre proposé par Marc Delmas | Proposé | [statut-jeune-resident.md](statut-jeune-resident.md) |
+| Canal mental Will ↔ Sixt | Lien perceptif discret et enregistrement | Confirmé | [canal-mental.md](canal-mental.md) |
+| Jazz band et activités musicales | Projet collectif validé dans son principe | En cours | [jazz-band.md](jazz-band.md) |

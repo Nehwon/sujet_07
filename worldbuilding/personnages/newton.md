@@ -43,3 +43,8 @@ Détail domestique qui humanise Élise et allège les scènes médicales. Il rap
 
 - **Ne pas le faire apparaître au Consortium** : le texte précise qu'il n'est pas dans le bâtiment.
 - Aucune description physique détaillée.
+- Pas de section `Savoir` / `Voix` : animal non parlant ; son comportement ci-dessus tient lieu de caractérisation.
+
+## Mise à jour — 22 novembre 2058
+
+- Newton n'est pas gardé par Élise au quotidien mais par la **sœur d'Élise** (t. 819). Il reste le chat de la famille, et non un animal présent au Consortium.
