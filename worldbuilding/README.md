@@ -45,14 +45,10 @@ Index et fiches : [concepts/README.md](concepts/README.md). 31 concepts document
 
 ## Conventions
 
-- **Canon** : information explicitement présente dans `transcription-rp.md`. La référence du tour est indiquée entre parenthèses, par exemple `(t. 122)`.
+- **Canon** : information explicitement présente dans les archives privées de la campagne, si elles sont disponibles. La référence du tour est indiquée entre parenthèses, par exemple `(t. 122)`.
 - **Hypothèse** : déduction plausible mais non confirmée. Toujours signalée comme telle.
 - **Secret** : information connue d'un personnage mais pas encore révélée au Sujet 07.
 - **Fils ouverts** : questions laissées en suspens par la campagne.
 - Une fiche ne doit pas inventer de fait pour combler un vide. En cas de doute, écrire « non établi ».
-- Les liens vers la transcription sont relatifs : `../../transcription-rp.md`.
+- Les références aux archives privées ne sont pas publiées dans le dépôt public.
 - **Mécanique** : les actions incertaines se résolvent par la probabilité pondérée de [`skill-mj/SKILL.md`](../skill-mj/SKILL.md#résolution-des-actions-incertaines), avec les poids de compétences des fiches.
-
-## État de la campagne
-
-Dernier état connu : **nuit du 21 au 22 novembre 2058**, chambre du Sujet 07 (t. 766). La veille, Sixt a retrouvé le dossier 07 et trois documents PROMÉTHÉE, révélant l'existence d'un site expérimental extérieur et d'un document manquant, « Origine et statut du sujet avant intégration ». Élise est enceinte (β-hCG 1 860 UI/L), suivie par le Dr Brahim Malime ; le Sujet 07 n'a toujours pas de contrat.

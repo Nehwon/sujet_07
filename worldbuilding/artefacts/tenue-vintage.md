@@ -38,7 +38,7 @@ Couvrir, protéger du froid et surtout **changer de statut** : le Sujet 07 ne ve
 
 Le Sujet 07 demande à Élise s'il peut sortir habillé autrement. Le groupe l'emmène dans le quartier commerçant. Il choisit lui-même les matières, les coupes et les couleurs, refuse les vêtements trop adolescents et compose une silhouette inspirée des années 1920. Il essaie l'ensemble, valide devant le miroir et garde tout, manteau compris (t. 270–278).
 
-L'image générée de cette scène est conservée dans `assets/will-essayage-vintage.jpg`.
+L'image générée de cette scène est conservée dans les archives privées de la campagne.
 
 ## Pouvoir narratif
 

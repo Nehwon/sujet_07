@@ -2,7 +2,7 @@
 
 > **Document de contexte pour le MJ et pour ChatGPT.** État des connaissances au **21 novembre 2058 au soir**, **extension proposée jusqu'en 2068**, puis raccord avec la chronologie longue d'**Earth-2569**.
 >
-> Il distingue le **canon établi** (référencé par un tour de `transcription-rp.md`), le **canon Earth-2569** (référencé par les fichiers de `Spoilers/Fabrice/la morsure de l'hiver/`), les **hypothèses** des personnages, et les **propositions d'extension** clairement marquées.
+> Il distingue le **canon établi** (référencé par un tour des archives privées de la campagne, si elles sont disponibles), le **canon Earth-2569** (référencé par les fichiers de `Spoilers/Earth-2569/la morsure de l'hiver/`), les **hypothèses** des personnages, et les **propositions d'extension** clairement marquées.
 >
 > **Décisions validées :** même ligne temporelle qu'Earth-2569 ; PROMÉTHÉE est un ancêtre précurseur lointain de Boreas ; l'avenir du Sujet 07 n'est pas fixé ; les Titans et le surnaturel restent hors cadre avant 2098/2100 ; aucune corporation n'est active en 2058 ; le Consortium est une institution internationale normale en 2058, dont les branches deviendront des corporations après 2068.
 >
@@ -260,7 +260,7 @@ Ces événements ne sont pas une apocalypse soudaine. Ils suivent plusieurs méc
 
 ## 2 ter. Raccord avec Earth-2569
 
-> Earth-2569 est la **chronologie longue de référence**. Sujet 07 en est la préhistoire locale. Les faits ci-dessous sont canon dans `Spoilers/Fabrice/la morsure de l'hiver/` et dans `frise-chronologique/data/events.json`.
+> Earth-2569 est la **chronologie longue de référence**. Sujet 07 en est la préhistoire locale. Les faits ci-dessous sont canon dans `Spoilers/Earth-2569/la morsure de l'hiver/` et dans `frise-chronologique/data/events.json`.
 
 | Date | Événement canon Earth-2569 | Place de Sujet 07 |
 |---|---|---|
@@ -543,37 +543,18 @@ Le monde n'est pas un décor de ruines. C'est un monde sous tension, avec des in
 
 ### Sujet 07
 
-- `transcription-rp.md` — 766 tours ; tours 1, 54, 77–81, 122, 132, 162–164, 206, 209, 226, 257–258, 301–305, 323–334, 375–452, 463–474, 485–550, 571–574, 587–647, 664–712, 722–766.
+- Archives privées de la campagne, si elles sont disponibles — transcription et notes de développement.
 - `SPOILER/SCENARIO.md` — vue d'ensemble, arcs, distribution, mystères ouverts et conseils de maîtrise.
 - `worldbuilding/concepts/` — fiches détaillées : PROMÉTHÉE, CONTINUITY, BIO-HOST, PHASE-IV, substrat biologique, états persistants, dossier 07, site expérimental, canal de transfert, consolidation nocturne, compartimentation.
 - `worldbuilding/lieux/monde-exterieur.md` — description du monde extérieur.
-- `Archives/` — exports ChatGPT d'origine, compressés en `.xz`.
+- `Archives brutes` — exports ChatGPT d'origine, conservés avec les archives privées de la campagne.
 
 ### Earth-2569
 
-- `Spoilers/Fabrice/la morsure de l'hiver/01 - Contexte/` — contexte historique, frises chronologiques, Titan, Néo-Atlantis, Guerres Boréales.
-- `Spoilers/Fabrice/la morsure de l'hiver/02 - Factions/` — factions d'Alaska 2560–2570.
-- `Spoilers/Fabrice/la morsure de l'hiver/03 - Lieux/` — zones mortes, Ankarea, Néo-Eden, Néo-Anchorage, etc.
-- `Spoilers/Fabrice/la morsure de l'hiver/04 - Personnages/` — antagonistes et archétypes.
+- `Spoilers/Earth-2569/la morsure de l'hiver/01 - Contexte/` — contexte historique, frises chronologiques, Titan, Néo-Atlantis, Guerres Boréales.
+- `Spoilers/Earth-2569/la morsure de l'hiver/02 - Factions/` — factions d'Alaska 2560–2570.
+- `Spoilers/Earth-2569/la morsure de l'hiver/03 - Lieux/` — zones mortes, Ankarea, Néo-Eden, Néo-Anchorage, etc.
+- `Spoilers/Earth-2569/la morsure de l'hiver/04 - Personnages/` — antagonistes et archétypes.
 - `frise-chronologique/data/events.json` — timeline canonique Earth-2569 (64 événements, 2001–2569).
 
 > Les dossiers `05 - Scénarios/` et `06 - Règles spéciales/` n'ont pas été utilisés, conformément à la consigne.
-
-## 14. Mise à jour du 22 novembre 2058
-
-**Journée in-game :** samedi 22 novembre 2058, du réveil au thé de fin d'après-midi (t. 767-872).
-
-- **Entretien avec la direction** : Marc Delmas reçoit le Sujet 07 et Adrien, en présence de **Catherine Delmas**, responsable des archives institutionnelles.
-- **Convention de 2047** : l'**IERSC** (Institut européen de recherche sur les systèmes cognitifs), **structure privée internationale**, est le porteur du projet sur les architectures cognitives hybrides ; le Consortium n'est que **partenaire d'accueil clinique et de suivi expérimental** (t. 784-786).
-- **Distinction** : l'IERSC et l'**IEB** (Institut européen de bio-ingénierie) sont **deux entités distinctes** ; aucune relation validée ne les unit. L'IEB est **publique transfrontalière** ; l'IERSC est **privée internationale**, malgré son nom. Ne pas les confondre ni présenter l'IERSC comme un alias de l'IEB.
-- **Filiale balkanique** : **BICS** (Balkan Institute for Cognitive Systems), firme fictive de Banja Luka, façade neuro-réhabilitation et sommeil. Son indice **PIF** (probabilité d'inclusion forcée) sert à évaluer le risque de protocoles précoces non consentis. Aucun pays n'est accusé ; l'inclusion forcée est illégale et le PIF reste un indice narratif.
-- **Registre des mouvements, 18/11/2058** : transfert du dossier 07 du site expérimental vers une unité de conservation externe, « retour de matériel documentaire et biologique », destination IERSC. Signature manuscrite « Dr Adrien Vasseur », fonction « responsable médical du transfert et de la prise en charge du sujet 07 », **sans authentification secondaire**. Compte de validation **D. DELMAS**, identifiant **IERSC-ADM-0041** (t. 783-796).
-- **Fiche IERSC-ORIG-07-2047** : naissance **14/03/2047** (11 ans et 8 mois au transfert), mineur, sexe administratif masculin, **deux représentants légaux déclarés**, autorisation familiale référencée mais non jointe, « identité civile vérifiée — identité opérationnelle attribuée : sujet 07 » (t. 796).
-- Le document « Origine et statut du sujet avant intégration » reste manquant.
-- **Statut proposé** : jeune résident en parcours d'études et de recherche, allocation mensuelle, avance exceptionnelle sans remboursement, budget d'équipement (t. 799-800).
-- **Famille d'Élise (rétcon)** : la photo « Notre petit Lucas — 8 ans — Noël 2049 » montre **Lucas, son petit frère**, mort d'une leucémie en **novembre 2051** ; les deux adultes sont leurs parents. Élise n'a pas d'enfant ; elle a une sœur qui garde Newton (t. 819).
-- **Examens de médecine 3e année** : 86,4 % puis **92,1 %** (+5,7 points) (t. 838-843).
-- **Thé musical de 17 h** : Marc, Catherine, Adrien, Étienne, Thomas, Élise et Brahim ; démonstration (Wellerman, celtique gaélique/français, Requiem de Fauré, mélodie orientale arabe/française, K-pop, variations de la Lettre à Élise). Le Sujet 07 présente la musique comme du bien-être au travail, pas comme une offre commerciale ; Marc valide le principe, évoque un brainstorming trimestriel, un intervenant extérieur et un noyau jazz avec Brahim à l'oud (t. 854-872).
-- **Canal mental Sujet 07 ↔ Sixt** : Sixt a reçu en direct ce que le Sujet 07 lui transmettait de sa vue et de son ouïe, et a conservé des enregistrements horodatés (t. 776-805).
-
-**Questions ouvertes ajoutées :** statut juridique actuel de l'IERSC ; identité du signataire réel du registre ; identité civile complète et parents du Sujet 07 ; qui a autorisé le transfert du 18/11/2058.

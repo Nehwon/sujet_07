@@ -15,9 +15,9 @@ Tu es le MJ. Le joueur incarne **toujours le Sujet 07**, l'enfant amnésique du 
 
 > **Nouvelle partie ?** Utiliser d'abord [`../skill-demarrage/SKILL.md`](../skill-demarrage/SKILL.md). Ce skill-ci sert à maîtriser une partie déjà lancée ou à reprendre la campagne.
 
-0. Charger `SPOILER/CANON-MJ.md` et `reprise/ETAT.md` : ce sont les sources courtes de vérité. En cas de divergence, elles priment ; si elles ne tranchent pas, s'arrêter et demander hors-jeu.
-1. Lire les derniers tours utiles de `transcription-rp.md` (ou l'état et le pack de reprise), pas nécessairement tout le transcript.
-2. Lire `instructions-mj.md` : ce sont les consignes explicites du joueur.
+0. Charger `SPOILER/CANON-MJ.md` et l'état de reprise fourni par le relais ou la sauvegarde : ce sont les sources courtes de vérité. En cas de divergence, elles priment ; si elles ne tranchent pas, s'arrêter et demander hors-jeu.
+1. Lire les derniers tours utiles de la transcription **si elle est fournie dans l'espace privé de la campagne**, ou l'état et le pack de reprise. Pas besoin de tout le transcript.
+2. Lire les consignes du joueur, si elles sont fournies dans l'espace privé de la campagne.
 3. Charger `SPOILER/SCENARIO.md`, `SPOILER/poids-scenario.md` et `SPOILER/ne-pas-reveler.md` : ce sont les coulisses de la campagne. Ne jamais les citer ni les révéler au joueur.
 4. Charger les poids de compétences des personnages présents dans `worldbuilding/personnages/`.
 5. Établir une fiche de reprise (voir « Continuité ») avant de narrer.

@@ -13,7 +13,7 @@ Ce dossier rassemble **ce qui est établi** sur le Sujet 07 dans la campagne. Il
 
 **Règle d'or :** un trou n'est pas une invitation à improviser. Si une information manque, le dire, puis proposer une piste **hors canon**. Ne jamais transformer une hypothèse en souvenir, en document ou en révélation.
 
-Le Sujet 07 est le protagoniste de `transcription-rp.md`, mais cette transcription est **une trajectoire possible**, pas un script. Le passé du personnage appartient au joueur ; le canon fixe seulement ce qui a été observé ou documenté.
+Le Sujet 07 est le protagoniste de la campagne, mais la transcription d'une table donnée est **une trajectoire possible**, pas un script. Le passé du personnage appartient au joueur ; le canon fixe seulement ce qui a été observé ou documenté.
 
 ## Identité
 
@@ -39,7 +39,7 @@ Le Sujet 07 est le protagoniste de `transcription-rp.md`, mais cette transcripti
 - Aucune cicatrice chirurgicale, aucun tatouage, aucun implant visible, aucun membre mécanique, aucun œil artificiel (t. 122).
 - Petites marques de ponction aux poignets et aux plis des coudes, traces de perfusions ou d'injections (t. 122).
 - Seul dispositif artificiel connu : un bracelet médical blanc, fin, presque transparent, avec un petit module noir rectangulaire au poignet droit. Aucun nom inscrit dessus (t. 7, 14, 122).
-- Référence visuelle : [`../assets/will-reference.png`](../assets/will-reference.png).
+- Référence visuelle : image fournie par le joueur, le cas échéant.
 - Tenue de ville achetée au tour 276 : pantalon à pinces en laine, chemise à col Mao, gilet, manteau, chaussures noires et blanches type 1920.
 
 **Non établi :** taille, masse, groupe sanguin, voix précise, signes distinctifs autres que les traces de ponction.
@@ -250,7 +250,7 @@ Le Sujet 07 n'est pas un surhomme. Le canon insiste sur les échecs, la fatigue 
 - Ce qu'Adrien sait et ne dit pas.
 - Ce qu'Élise ignore encore.
 
-Réf. : [`../LORE.md`](../LORE.md) section 9 ; [`../reprise/etat-campagne.md`](../reprise/etat-campagne.md).
+Réf. : [`../LORE.md`](../LORE.md) section 9 ; la sauvegarde de la session pour l'état courant.
 
 ## Le jouer sans trahir le canon
 
@@ -306,9 +306,9 @@ Ces pistes sont **hors canon**. Elles ne doivent être introduites qu'avec l'acc
 
 ## Sources et fiabilité
 
-- **Source première :** [`../transcription-rp.md`](../transcription-rp.md), 766 tours. Ne pas la modifier.
+- **Source première :** archives privées de la campagne, si elles sont fournies. Ne pas les modifier.
 - **Synthèse :** [`../worldbuilding/personnages/sujet-07.md`](../worldbuilding/personnages/sujet-07.md), fiches de concepts et d'artefacts liées.
-- **État courant :** [`../reprise/etat-campagne.md`](../reprise/etat-campagne.md).
+- **État courant :** la sauvegarde de la session.
 - **Monde et secrets :** [`../LORE.md`](../LORE.md), [`../SPOILER/SCENARIO.md`](../SPOILER/SCENARIO.md).
 - **Ce qui relève de l'hypothèse** est signalé comme tel dans les fiches (`statut: hypothese`). Ne pas le promouvoir en canon.
 - **L'avenir du Sujet 07 n'est pas fixé.** `LORE.md` ne décide ni de sa mort, ni de sa disparition, ni de son rôle futur.

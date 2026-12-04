@@ -13,7 +13,7 @@ couverture: tours 1 à 766
 
 > **Un enfant se réveille sans mémoire dans un laboratoire du Consortium. Il apprend qu'il peut parler aux machines, qu'il apprend plus vite qu'on ne devrait, et qu'un programme nommé PROMÉTHÉE a laissé une référence à son sujet dans des archives qu'on ne lui montre pas.**
 
-Ce document est la vue d'ensemble de la campagne : prémisse, monde, arcs, distribution, mystères ouverts et manière de mener. Les détails vérifiés, tour par tour, restent dans [`transcription-rp.md`](../transcription-rp.md) ; l'encyclopédie du monde dans [`worldbuilding/`](../worldbuilding/README.md) ; l'état courant dans [`reprise/etat-campagne.md`](../reprise/etat-campagne.md).
+Ce document est la vue d'ensemble de la campagne : prémisse, monde, arcs, distribution, mystères ouverts et manière de mener. Les détails vérifiés, tour par tour, restent dans les archives privées de la campagne, si elles sont disponibles ; l'encyclopédie du monde dans [`worldbuilding/`](../worldbuilding/README.md).
 
 > **Convention de lecture.** Le personnage joueur est **toujours** le **Sujet 07** : son sexe est choisi par le joueur à l'ouverture, son prénom est choisi avec Élise dans la première scène.
 
@@ -279,7 +279,8 @@ Ton : **SF discret, réaliste, empathique**. Pas de jargon gratuit, pas de cours
 
 ## 11. Sources et avertissements de canon
 
-- Transcription : [`transcription-rp.md`](../transcription-rp.md), 766 tours, export du 01/12/2026.
+- Archives privées de la campagne, si elles sont disponibles.
+- Archives brutes : exports ChatGPT d'origine, conservés avec les archives privées de la campagne.
 - **Géographie** : canon fixé à Saint-Laurent-de-Mure (Rhône), à l'est de Lyon ; la mention alpine des premiers tours est obsolète.
 - **Calendrier** : le MJ a daté certaines journées de la session (20-22 novembre 2058) avec un jour de décalage par rapport au calendrier grégorien. Détail mineur, sans incidence sur les événements ; il peut être corrigé sans casser le scénario.
 - **Repas du soir** appelé « déjeuner » dans les tours 744-758 : incohérence de vocabulaire, sans incidence sur la continuité.

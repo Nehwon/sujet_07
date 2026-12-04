@@ -32,4 +32,4 @@ Ce n'est pas un coffre-fort : un joueur déterminé peut ouvrir ces fichiers. C'
 
 ## Ce que le joueur peut lire
 
-Le reste du dépôt est public et jouable : `README.md`, `LORE.md`, `skill-demarrage/`, `skill-mj/`, `skill-sujet-07/`, `worldbuilding/`, `reprise/`, la transcription et les assets. Ce dossier `SPOILER/` est la seule zone réservée à la maîtrise.
+Le moteur public est dans `README.md`, `LORE.md`, `skill-demarrage/`, `skill-mj/`, `skill-sujet-07/`, `worldbuilding/` et `relais/`. Les archives d'une campagne (transcription, état courant, derniers tours, images de référence) restent privées. Ce dossier `SPOILER/` est la seule zone réservée à la maîtrise.

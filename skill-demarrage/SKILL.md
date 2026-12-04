@@ -7,7 +7,7 @@ description: Use when starting the Sujet 07 campaign from the beginning. The pla
 
 ## Principe
 
-Cette campagne est une **instance neuve**. Elle part du même monde, de la même date et des mêmes lieux que `transcription-rp.md`, mais elle ne rejoue pas la partie de Fabrice. La transcription est une **trajectoire possible**, pas un script.
+Cette campagne est une **instance neuve**. Elle part du même monde, de la même date et des mêmes lieux qu'une campagne de référence, mais elle ne rejoue pas la partie d'une autre table. Une transcription éventuelle est une **trajectoire possible**, pas un script.
 
 **Le joueur incarne toujours le Sujet 07.** C'est le personnage du prologue : l'enfant amnésique du centre, âgé de dix à douze ans. La campagne est écrite autour de lui ; jouer un autre personnage casse la cohérence des arcs, des secrets et de la progression. Ne pas proposer de membre de l'équipe, de personnage libre ni de Sujet 07 en PNJ.
 
@@ -57,7 +57,7 @@ Le Sujet 07 est un **enfant de dix à douze ans**. La campagne peut aborder des 
 - `worldbuilding/` — lieux, personnages, artefacts, concepts.
 - `skill-mj/SKILL.md` — narration, agence du joueur, résolution 0–1.
 - `AMBIANCE.md` — réglages, images et musique facultatifs.
-- `transcription-rp.md` — source de ton, de scènes et de chronologie ; **ne pas s'en servir comme script**.
+- Une **archive privée éventuelle** — source de ton et de chronologie si elle est fournie ; **ne pas s'en servir comme script**.
 - `worldbuilding/personnages/sujet-07.md` — fiche du personnage joueur.
 - `worldbuilding/personnages/elise-moreau.md`, `adrien-vasseur.md`, `etienne-marchal.md`, `marc-delmas.md` — pour jouer les PNJ de la première scène.
 
@@ -70,6 +70,30 @@ Ne pas demander « qui veux-tu incarner ? ». Le joueur est le Sujet 07. Commenc
 Attendre la réponse. Ne pas commencer la scène avant le choix du sexe.
 
 Demander ensuite, en une seule phrase hors-jeu, le réglage d'ambiance : `(( Ambiance : texte seul / images / musique / les deux ))`. C'est une préférence de table, pas un choix de personnage. Elle n'a aucun effet mécanique et peut changer en cours de partie. Ne pas générer d'image ni proposer de musique avant la réponse.
+
+## Étape 0 bis — Sauvegarde Dropbox (facultative)
+
+Après le choix du sexe et de l'ambiance, puis après l'ouverture où Élise propose le prénom, et **avant le premier choix de jeu**, proposer la sauvegarde Dropbox en hors-jeu :
+
+> « Veux-tu activer la sauvegarde Dropbox pour retrouver cette partie plus tard, même si tu joues plusieurs campagnes ? »
+
+C'est une proposition, jamais une obligation. Si le joueur refuse, continue sans Dropbox : la sauvegarde manuelle ou le Gist reste disponible.
+
+S'il accepte, le guider pas à pas :
+
+1. **Ouvrir les réglages de ChatGPT** → Applications / Connecteurs / Intégrations → Dropbox → Connecter, puis autoriser l'accès.
+2. **Vérifier l'intégration** en listant les dossiers dont le nom commence par `sujet-07-`. Si l'IA ne peut pas lister, l'intégration n'est pas active : le dire et proposer le mode manuel.
+3. **Tester l'écriture** avec un petit fichier temporaire, le relire, puis le supprimer avec l'accord du joueur. Si l'écriture échoue, passer en lecture seule ou en mode manuel.
+4. **Créer un dossier par campagne** : `sujet-07-<hash>/`. Le hash est un identifiant court et non personnel : 6 caractères base32 tirés au hasard, ou `sha256(prenom|date_reelle_debut)` tronqué. Si l'IA ne peut pas créer de dossier, demander au joueur de créer exactement ce nom.
+5. **Créer `index.md`** avec le schéma `sujet-07/dropbox-index/v1` : campagne, prénom, `date_debut` (en jeu), `date_reelle_debut`, `dernier_tour`, `date_en_jeu`, `derniere_sauvegarde`.
+6. **Charger** [`skill-dropbox/SKILL.md`](../skill-dropbox/SKILL.md) pour l'écriture et la lecture des sauvegardes.
+
+Règles :
+
+- Un dossier = une campagne. Ne jamais mélanger deux parties.
+- Ne jamais écraser une sauvegarde : chaque fin de session ajoute un fichier daté et numéroté.
+- Ne pas écrire de nom réel, d'adresse, de téléphone, de mot de passe ou de jeton.
+- Si Dropbox est absent, en lecture seule ou refusé, ne pas bloquer la partie : afficher la sauvegarde dans le chat et indiquer le chemin attendu.
 
 ## Le Sujet 07 — personnage joueur
 
@@ -169,12 +193,13 @@ Le joueur débutant ne doit pas avoir à quémander ces informations. Le MJ les 
 ## Première session — déroulé conseillé
 
 1. **Rappel du cadre** : le joueur est le Sujet 07 ; choix du sexe avant l'ouverture.
-2. **Scène d'ouverture** : la chambre blanche, le réveil, la voix d'Élise.
-3. **Premier incident** : la voix, la porte, le dossier manquant, ou l'alarme.
-4. **Premier choix** : coopérer, cacher, enquêter, fuir.
-5. **Première conséquence** : un PNJ réagit, un accès change, un secret s'installe.
-6. **Fin de session** : un point d'ancrage clair — lieu, heure, présence, prochaine pression.
+2. **Sauvegarde Dropbox (facultative)** : proposer, guider, vérifier, créer le dossier et charger `skill-dropbox` — sans bloquer si le joueur refuse.
+3. **Scène d'ouverture** : la chambre blanche, le réveil, la voix d'Élise.
+4. **Premier incident** : la voix, la porte, le dossier manquant, ou l'alarme.
+5. **Premier choix** : coopérer, cacher, enquêter, fuir.
+6. **Première conséquence** : un PNJ réagit, un accès change, un secret s'installe.
+7. **Fin de session** : un point d'ancrage clair — lieu, heure, présence, prochaine pression. Produire la sauvegarde.
 
 ## Note pour les LLM
 
-Ce fichier est un point d'entrée. Il ne remplace pas `skill-mj/SKILL.md` : il l'active. Il ne couvre que le Sujet 07 comme personnage joueur. Si le joueur veut reprendre la campagne de Fabrice, utiliser la transcription et le dernier état connu. S'il veut une nouvelle partie, utiliser ce skill et laisser la transcription comme source.
+Ce fichier est un point d'entrée. Il ne remplace pas `skill-mj/SKILL.md` : il l'active. Il ne couvre que le Sujet 07 comme personnage joueur. Si le joueur veut reprendre une campagne existante, utiliser le relais de reprise et sa sauvegarde. S'il veut une nouvelle partie, utiliser ce skill.

@@ -43,7 +43,7 @@ affiliation: aucune (sujet d'étude du Consortium)
 
 ## Savoir et voix
 
-- **Savoir** : dynamique, dépend de la partie ; l'état courant est dans `reprise/ETAT.md` ou le fichier de sauvegarde. Ne pas le figer dans cette fiche.
+- **Savoir** : dynamique, dépend de la partie ; l'état courant est dans la sauvegarde de la session. Ne pas le figer dans cette fiche.
 - **Voix** : choisie par le joueur ; aucun tic ni tabou imposé. Cette fiche décrit le corps et les capacités, pas une personnalité canonique.
 
 ## Apparence
@@ -56,7 +56,7 @@ Enfant prépubère de proportions humaines normales. Silhouette mince et athlét
 - Aucun implant visible, aucun membre mécanique, aucun œil artificiel.
 - Seul dispositif artificiel connu : un bracelet médical blanc avec un petit module noir rectangulaire, au poignet droit. Aucun nom inscrit dessus.
 
-Référence visuelle : [`../assets/will-reference.png`](../../assets/will-reference.png). Tenue de ville achetée au tour 276 : pantalon à pinces en laine, chemise à col Mao, gilet, manteau, chaussures noires et blanches type 1920.
+Référence visuelle : image fournie par le joueur, le cas échéant. Tenue de ville achetée au tour 276 : pantalon à pinces en laine, chemise à col Mao, gilet, manteau, chaussures noires et blanches type 1920.
 
 ## Psychologie
 

@@ -81,7 +81,7 @@ Image produite puis validée comme référence canonique du Sujet 07 (tour 176).
 - Équipement : bracelet blanc avec module noir au poignet droit.
 - Style : illustration réaliste dessinée à la main, encrage fin et lavis aquarelle, fond ivoire.
 
-**Fichier :** `assets/will-reference.png`
+**Fichier :** image de référence fournie par le joueur, le cas échéant.
 
 ---
 
@@ -152,7 +152,7 @@ photorealistic, 3D render, anime, manga, cartoon, superhero movements, exaggerat
 - Vérifier le bracelet au poignet droit : les mains et poignets sont les zones les plus sujettes aux déformations.
 - Deux générations séparées (taï-chi lent, puis kung-fu rapide) seront plus cohérentes qu'une longue séquence.
 
-**Image d'entrée :** `assets/will-reference.png`
+**Image d'entrée :** image de référence fournie par le joueur.
 
 ---
 
@@ -166,7 +166,7 @@ photorealistic, 3D render, anime, manga, cartoon, superhero movements, exaggerat
 
 **Réponse :** ChatGPT a généré l'image directement, sans fournir de prompt exploitable.
 
-**Fichier :** `assets/will-essayage-vintage.jpg`
+**Fichier :** conservé dans les archives privées de la campagne.
 
 **Note :** si tu veux régénérer cette scène, réutilise le prompt de référence du Sujet 07 et ajoute la description de la tenue ci-dessus, plus le décor (boutique élégante, miroir, vendeuse, Élise et les autres en arrière-plan).
 
@@ -194,7 +194,7 @@ Ces images proviennent des recherches web intégrées par ChatGPT. Elles illustr
 
 Pour toute nouvelle illustration du Sujet 07 :
 
-1. Partir de `assets/will-reference.png` en image de référence (img2img ou I2V).
+1. Partir de votre image de référence en img2img ou I2V, si vous en avez une.
 2. Conserver le style : encrage fin, lavis aquarelle/gouache, couleurs désaturées, fond ivoire.
 3. Rappeler explicitement : préadolescent de 10–12 ans, proportions naturelles, pas de cyborg, bracelet médical au poignet droit.
 4. Adapter la tenue et le décor à la scène, sans changer le visage ni la silhouette.

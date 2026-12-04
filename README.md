@@ -2,13 +2,13 @@
 
 **Un thriller de science-fiction en 2058. Un enfant sans mémoire. Un monde qui déraille.**
 
-Dossier de campagne issu d'une partie jouée avec ChatGPT du 24 novembre au 2 décembre 2026 (872 tours).
+Moteur de campagne complet : skills, lore, scénario et relais pour jouer avec l'IA de votre choix.
 
 > 🎭 **Vous incarnez toujours le Sujet 07.** Jamais un autre personnage. Le sexe est choisi avant l'ouverture ; le prénom est proposé par Élise dans les premières répliques.
 
 <div align="center">
 
-![Version](https://img.shields.io/badge/version-3.1.2-blue?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-3.2.0-blue?style=for-the-badge)
 ![Langue](https://img.shields.io/badge/langue-fran%C3%A7ais-6f42c1?style=for-the-badge)
 ![Genre](https://img.shields.io/badge/genre-thriller%20SF-8a2be2?style=for-the-badge)
 ![Joueur](https://img.shields.io/badge/joueur-Sujet%2007-2ea44f?style=for-the-badge)
@@ -34,8 +34,6 @@ Le Sujet 07 devra apprendre à connaître ses capacités, choisir à qui faire c
 
 *Le sexe du Sujet 07 est choisi avant l'ouverture ; son prénom lui est proposé par Élise dans les premières répliques.*
 
-> 📍 **Point de reprise.** La transcription couvre **872 tours**, jusqu'au **22 novembre 2058**. La reprise se fait **après le tour 872** : lire les tours 871-872 dans [`reprise/derniers-tours.md`](reprise/derniers-tours.md), puis reprendre sans rejouer la scène. Au dernier tour : cafétéria, thé musical, Élise vient d'arriver, le Sujet 07 vient de jouer cinq variations de la *Lettre à Élise*, et Marc parle d'un premier artiste résident.
-
 ---
 
 <div align="center">
@@ -46,7 +44,21 @@ Le Sujet 07 devra apprendre à connaître ses capacités, choisir à qui faire c
 
 ## 🚀 Démarrer la campagne avec votre IA préférée
 
-Le protocole fonctionne avec **ChatGPT**, **Claude**, **Gemini** ou un agent local capable de lire des fichiers. Le plus simple : ouvrir un nouveau chat, coller le prompt ci-dessous, et laisser le modèle charger les fichiers du dépôt.
+### ⚡ Démarrer en un lien
+
+Le plus court : ouvrir un nouveau chat et écrire
+
+```text
+lis https://raw.githubusercontent.com/Nehwon/sujet_07/main/relais/demarrer.md
+```
+
+Le relais charge le skill de démarrage, le monde et les règles, puis ouvre la session zéro. Il propose aussi, sans l'imposer, la sauvegarde Dropbox pour retrouver la partie plus tard.
+
+Aucun compte, aucune inscription, aucun site privé n'est nécessaire.
+
+### Choisir son IA
+
+Le moteur fonctionne avec **ChatGPT**, **Claude**, **Gemini** ou un agent local capable de lire des fichiers. Le plus simple reste le relais en un lien. Si votre modèle n'ouvre pas les URLs, utilisez un projet avec les fichiers joints.
 
 | IA | Mode recommandé |
 |---|---|
@@ -64,38 +76,6 @@ git clone https://github.com/Nehwon/sujet_07.git
 ```
 
 Certaines plateformes savent lire un dépôt GitHub sans clone local : ChatGPT via son connecteur GitHub ou Codex, Claude via l'intégration GitHub ou Claude Code. Ces fonctions dépendent de l'offre, des droits d'accès et de la configuration ; un connecteur en lecture ne remplace pas un clone pour un usage Git complet. Vérifiez la documentation de votre plateforme avant de compter sur elle.
-
-### Le prompt de démarrage
-
-```text
-Tu es le maître du jeu de la campagne « Sujet 07 », un thriller de science-fiction en 2058.
-
-Lis d'abord ces fichiers, dans cet ordre :
-1. https://raw.githubusercontent.com/Nehwon/sujet_07/main/skill-demarrage/SKILL.md
-2. https://raw.githubusercontent.com/Nehwon/sujet_07/main/LORE.md
-3. https://raw.githubusercontent.com/Nehwon/sujet_07/main/skill-mj/SKILL.md
-4. https://raw.githubusercontent.com/Nehwon/sujet_07/main/SPOILER/SCENARIO.md
-5. https://raw.githubusercontent.com/Nehwon/sujet_07/main/SPOILER/poids-scenario.md
-6. https://raw.githubusercontent.com/Nehwon/sujet_07/main/SPOILER/chronologie-origine.md
-7. https://raw.githubusercontent.com/Nehwon/sujet_07/main/SPOILER/chaine-preuves.md
-8. https://raw.githubusercontent.com/Nehwon/sujet_07/main/worldbuilding/personnages/sujet-07.md
-9. https://raw.githubusercontent.com/Nehwon/sujet_07/main/worldbuilding/personnages/README.md
-
-Les fichiers `SPOILER/` sont les coulisses : lis-les pour maîtriser, ne les cite jamais et ne révèle jamais leur contenu au joueur.
-
-Si tu ne peux pas ouvrir un lien, dis-le et demande-moi de joindre les fichiers.
-
-Applique le skill de démarrage. Je joue toujours le Sujet 07, jamais un autre personnage. Commence par la session zéro : demande-moi le sexe du Sujet 07, puis ouvre la chambre blanche et laisse Élise proposer un prénom.
-
-Rappelle-moi le protocole de messages :
-- `(( ))` = hors-jeu (HRP) ;
-- `( )` = action ou demande d'information ;
-- `(VOILE)` = je suis mal à l'aise, corrige le tir et propose une sortie douce.
-
-Après mon choix de sexe, demande-moi mon réglage d'ambiance : texte seul, images, musique, ou les deux.
-
-N'ouvre pas la scène avant mon choix de sexe. Ne me révèle pas les secrets du scénario.
-```
 
 ### ✍️ Écrire ses messages
 
@@ -117,21 +97,15 @@ Le détail du protocole et le cadre sensible sont dans [`skill-demarrage/SKILL.m
 
 </div>
 
-## 🎨 Ambiance — images et musique
+## 🎨 Ambiance — option facultative
 
-L'ambiance est **facultative**. Le texte doit tenir seul ; une image ou un thème ne remplace jamais une description, un dialogue ou un jet. Le joueur choisit son réglage en hors-jeu :
+L'ambiance est **facultative**. Le joueur choisit son réglage en hors-jeu :
 
 ```text
 (( Ambiance : texte seul / images / musique / les deux ))
 ```
 
-> 🖼️ **Images.** Deux sources : une recherche web (source et lien donnés, mention « image d'ambiance, non canonique ») ou une génération IA dans la limite du compte utilisé. Le MJ donne aussi le **prompt** pour que l'image puisse être refaite ailleurs. Une image ne montre que ce que le Sujet 07 perçoit : pas de personnage caché, pas de document non lu, pas de scène future.
-
-> 🎵 **Musique.** Le MJ ne peut pas lancer l'audio : il donne un titre, un lien et le moment. YouTube, Bandcamp, Free Music Archive, Pixabay, Musopen ou Internet Archive suffisent. Un seul thème par scène, sans paroles qui racontent l'intrigue. Les morceaux joués par le Sujet 07 sont canoniques ; les enregistrements proposés sont des interprétations.
-
-> ⚖️ **Limites.** Pas de visage d'enfant réel, pas de rendu photoréaliste du Sujet 07, pas de téléchargement ni de réupload d'un morceau protégé. Si le compte n'a plus de quota ou si l'outil refuse, le MJ propose le prompt ou une alternative ; il ne contourne ni le filtre, ni le paywall, ni les droits.
-
-Le protocole complet, les formats de messages et la banque de thèmes sont dans [`AMBIANCE.md`](AMBIANCE.md).
+Le texte doit tenir seul : une image ou un thème ne remplace jamais une description, un dialogue ou un jet. Le détail des sources, des formats de messages et des limites est dans [`AMBIANCE.md`](AMBIANCE.md).
 
 ---
 
@@ -143,52 +117,33 @@ Le protocole complet, les formats de messages et la banque de thèmes sont dans 
 
 ## 🔁 Poursuivre la campagne
 
-Quand la conversation d'origine sature, ou quand vous voulez reprendre plus tard, ouvrez un nouveau chat et collez le prompt ci-dessous. Le modèle lit l'état de la campagne et les ajustements de conduite, puis reprend exactement au point d'arrêt, sans rejouer le début.
+### ⚡ Reprendre en un lien
 
-### Le prompt de reprise
+**Avec Dropbox.** Si Dropbox est connecté à ChatGPT :
 
 ```text
-Tu es le maître du jeu de la campagne « Sujet 07 », un thriller de science-fiction en 2058.
-
-La campagne est déjà en cours. Tu ne la redémarres pas : tu la reprends exactement après le tour 872, le samedi 22 novembre 2058 en fin d'après-midi, à la cafétéria du Consortium, pendant le thé musical. Les tours 871 et 872 sont la référence : Élise vient d'arriver, le Sujet 07 vient de jouer cinq variations de la *Lettre à Élise*, et Marc parle d'un premier artiste résident. Ne rejoue pas ces deux tours.
-
-Lis d'abord ces fichiers, dans cet ordre :
-1. https://raw.githubusercontent.com/Nehwon/sujet_07/main/SPOILER/CANON-MJ.md
-2. https://raw.githubusercontent.com/Nehwon/sujet_07/main/SPOILER/ne-pas-reveler.md
-3. https://raw.githubusercontent.com/Nehwon/sujet_07/main/reprise/ETAT.md
-4. https://raw.githubusercontent.com/Nehwon/sujet_07/main/reprise/etat-campagne.md
-5. https://raw.githubusercontent.com/Nehwon/sujet_07/main/reprise/SKILL.md
-6. https://raw.githubusercontent.com/Nehwon/sujet_07/main/LORE.md
-7. https://raw.githubusercontent.com/Nehwon/sujet_07/main/skill-mj/SKILL.md
-8. https://raw.githubusercontent.com/Nehwon/sujet_07/main/SPOILER/SCENARIO.md
-9. https://raw.githubusercontent.com/Nehwon/sujet_07/main/SPOILER/poids-scenario.md
-10. https://raw.githubusercontent.com/Nehwon/sujet_07/main/SPOILER/chronologie-origine.md
-11. https://raw.githubusercontent.com/Nehwon/sujet_07/main/SPOILER/chaine-preuves.md
-12. https://raw.githubusercontent.com/Nehwon/sujet_07/main/worldbuilding/personnages/sujet-07.md
-13. https://raw.githubusercontent.com/Nehwon/sujet_07/main/worldbuilding/personnages/README.md
-14. https://raw.githubusercontent.com/Nehwon/sujet_07/main/reprise/derniers-tours.md
-
-Les fichiers `SPOILER/` sont les coulisses : lis-les pour maîtriser, ne les cite jamais et ne révèle jamais leur contenu au joueur.
-
-Si tu ne peux pas ouvrir un lien, dis-le et demande-moi de joindre le fichier. Ne compense jamais un fichier manquant par une invention.
-
-Applique le skill de reprise. Je suis Sujet 07 : ne me demande pas qui je veux incarner, ne rejoue pas la session zéro et ne recommence pas l'histoire.
-
-Avant d'ouvrir la scène, produis le bloc A hors fiction en cinq lignes maximum : la date et le lieu, les personnes présentes ou joignables, ce que le Sujet 07 sait, ce que chaque PNJ sait et les fils ouverts. Puis le bloc B : la scène, à la deuxième personne, sans résumé de la partie et sans rappeler les règles. Aucun raisonnement ou lien dans le bloc joueur.
-
-N'ouvre pas une nouvelle intrigue : poursuis celle qui est en cours. Ne me révèle pas ce que le Sujet 07 ne sait pas encore. Ne décide jamais de ce que le Sujet 07 pense, ressent, dit ou fait.
-
-Protocole de messages : `(( ))` = hors-jeu (HRP) ; `( )` = action ou demande d'information ; `(VOILE)` = je suis mal à l'aise, arrête la scène et propose une sortie douce.
+lis https://raw.githubusercontent.com/Nehwon/sujet_07/main/relais/reprendre-dropbox.md
 ```
+
+Le relais liste les dossiers `sujet-07-*`, lit les `index.md` et propose les campagnes trouvées. Le joueur choisit ; l'IA ne devine pas. Un dossier = une campagne, ce qui permet de jouer plusieurs parties en parallèle.
+
+**Avec un autre stockage.** Gist, OneDrive, Google Drive, Nextcloud, Dropbox par lien… Il faut une **URL directe** vers la sauvegarde, puis :
+
+```text
+lis https://raw.githubusercontent.com/Nehwon/sujet_07/main/relais/reprendre-cloud.md <URL directe de la sauvegarde>
+```
+
+Le premier lien charge la procédure de reprise ; le second pointe la sauvegarde. Si le lien renvoie une page HTML au lieu du fichier, demandez un lien `raw` ou un téléchargement direct.
 
 ### 💾 Reprise locale — même conversation
 
-Si vous gardez la conversation d'origine, pas besoin de prompt de reprise :
+Si vous gardez la conversation d'origine, le contexte est déjà là. Demandez simplement :
 
-1. Lire [`skill-mj/SKILL.md`](skill-mj/SKILL.md).
-2. Lire les derniers tours de [`transcription-rp.md`](transcription-rp.md) — à partir du tour 740 environ, jusqu'au tour 872.
-3. Ouvrir [`assets/will-reference.png`](assets/will-reference.png) pour garder le Sujet 07 en tête.
-4. Lire [`reprise/derniers-tours.md`](reprise/derniers-tours.md) pour les tours 871-872, puis reprendre juste après le tour 872, sans rejouer la scène.
+```text
+(( On reprend. ))
+```
+
+Le MJ reprend au dernier tour joué. Pour une nouvelle session, utilisez un relais : il recharge l'état sans dépendre de la mémoire du modèle.
 
 ---
 
@@ -215,13 +170,13 @@ Certains modèles n'ouvrent pas les URLs, ou refusent de le faire. Dans ce cas :
    - `SPOILER/chronologie-origine.md`
    - `SPOILER/chaine-preuves.md`
    - `worldbuilding/personnages/sujet-07.md`
-4. Collez le prompt de démarrage **sans les liens**, en disant : « Utilise les fichiers joints. »
+4. Demandez au modèle d'appliquer `skill-demarrage/SKILL.md` en utilisant les fichiers joints, sans chercher à ouvrir de liens.
 
-Pour une reprise, joignez plutôt `reprise/SKILL.md`, `reprise/etat-campagne.md`, `reprise/derniers-tours.md`, `skill-mj/SKILL.md`, `SPOILER/SCENARIO.md`, `SPOILER/poids-scenario.md`, `SPOILER/chronologie-origine.md`, `SPOILER/chaine-preuves.md` et `worldbuilding/personnages/sujet-07.md`.
+Pour une reprise, joignez plutôt le relais de reprise utilisé, la sauvegarde de session, `skill-reprise/SKILL.md`, `skill-mj/SKILL.md`, `SPOILER/CANON-MJ.md`, `SPOILER/SCENARIO.md`, `SPOILER/poids-scenario.md`, `SPOILER/chronologie-origine.md`, `SPOILER/chaine-preuves.md` et `worldbuilding/personnages/sujet-07.md`.
 
 ### 🧠 Le LLM oublie un fichier ou invente
 
-Le prompt demande déjà au modèle de signaler un lien inaccessible. Si malgré tout il invente :
+Le relais demande déjà au modèle de signaler un lien inaccessible. Si malgré tout il invente :
 
 > `(( Tu as inventé une information absente des fichiers. Reprends uniquement ce que disent les documents, et dis-moi ce qui manque. ))`
 
@@ -248,13 +203,13 @@ Si le problème persiste, changez de session ou de modèle : un modèle qui a d�
 Pour réduire au strict nécessaire :
 
 1. [`SPOILER/CANON-MJ.md`](SPOILER/CANON-MJ.md) — source courte de vérité : instant, rôles, institutions et règles.
-2. [`reprise/ETAT.md`](reprise/ETAT.md) — date, tour, commit et statut de reprise.
-3. [`reprise/derniers-tours.md`](reprise/derniers-tours.md) — les tours 871-872, référence de reprise.
-4. [`skill-mj/SKILL.md`](skill-mj/SKILL.md) — narration, protocole d'ouverture et résolution des actions.
-5. [`SPOILER/SCENARIO.md`](SPOILER/SCENARIO.md) — arcs et conseils de maîtrise.
-6. [`SPOILER/poids-scenario.md`](SPOILER/poids-scenario.md) — pondérations secrètes des questions de canon.
-7. [`SPOILER/chronologie-origine.md`](SPOILER/chronologie-origine.md) — chronologie canon de l'origine.
-8. [`SPOILER/chaine-preuves.md`](SPOILER/chaine-preuves.md) — preuves et points de rupture.
+2. [`skill-reprise/SKILL.md`](skill-reprise/SKILL.md) — procédure de reprise : bloc A/B, ordre de lecture, priorités.
+3. [`skill-mj/SKILL.md`](skill-mj/SKILL.md) — narration, protocole d'ouverture et résolution des actions.
+4. [`SPOILER/SCENARIO.md`](SPOILER/SCENARIO.md) — arcs et conseils de maîtrise.
+5. [`SPOILER/poids-scenario.md`](SPOILER/poids-scenario.md) — pondérations secrètes des questions de canon.
+6. [`SPOILER/chronologie-origine.md`](SPOILER/chronologie-origine.md) — chronologie canon de l'origine.
+7. [`SPOILER/chaine-preuves.md`](SPOILER/chaine-preuves.md) — preuves et points de rupture.
+8. La sauvegarde de votre session, ou le relais qui la référence.
 
 Le personnage joueur reste toujours le Sujet 07, décrit dans [`worldbuilding/personnages/sujet-07.md`](worldbuilding/personnages/sujet-07.md).
 
@@ -278,19 +233,18 @@ Le personnage joueur reste toujours le Sujet 07, décrit dans [`worldbuilding/pe
 | [`SPOILER/chronologie-origine.md`](SPOILER/chronologie-origine.md) | Chronologie canon 3.0.0 de l'origine du Sujet 07. |
 | [`SPOILER/chaine-preuves.md`](SPOILER/chaine-preuves.md) | Tableau des preuves et points de rupture de la chaîne BICS → BIRCS → IERSC → Consortium. |
 | [`LORE.md`](LORE.md) | Définitions du monde en 2058, extension proposée 2058–2068 et raccord avec Earth-2569. |
-| [`transcription-rp.md`](transcription-rp.md) | Transcription complète et nettoyée de la partie : 872 tours, du réveil du Sujet 07 au thé musical du 22 novembre 2058. |
-| [`instructions-mj.md`](instructions-mj.md) | Consignes verbatim données au MJ : narration, conventions, corrections, aléatoire. |
 | [`skill-mj/SKILL.md`](skill-mj/SKILL.md) | Skill opérationnel pour reprendre la campagne ou masteriser dans le même style. |
 | [`skill-demarrage/SKILL.md`](skill-demarrage/SKILL.md) | Skill de démarrage : jouer le Sujet 07 depuis le début, protocole de messages (`(( ))`, `( )`, `(VOILE)`) et cadre sensible. |
 | [`skill-sujet-07/SKILL.md`](skill-sujet-07/SKILL.md) | Dossier détaillé sur le Sujet 07 : identité, capacités, limites, relations, chronologie, lacunes du canon et pistes non canon pour les combler. |
-| [`reprise/SKILL.md`](reprise/SKILL.md) | Skill de reprise : continuer la campagne en cours, avec les ajustements de conduite et de monde. |
-| [`reprise/ETAT.md`](reprise/ETAT.md) | En-tête de reprise machine : date, tour, commit, sources vérifiées et statut. |
-| [`reprise/etat-campagne.md`](reprise/etat-campagne.md) | État exact de la campagne au dernier tour joué : lieu, présents, objets, savoirs, fils ouverts. |
-| [`reprise/derniers-tours.md`](reprise/derniers-tours.md) | Instantané des tours 871-872 pour reprendre après le thé musical sans recharger la transcription. |
+| [`skill-reprise/SKILL.md`](skill-reprise/SKILL.md) | Procédure générique de reprise d'une campagne : manifeste, état, derniers tours, bloc A/B, sans état codé en dur. |
+| [`skill-dropbox/SKILL.md`](skill-dropbox/SKILL.md) | Stockage Dropbox : un dossier `sujet-07-<hash>` par campagne, `index.md`, sauvegardes datées, mode manuel. |
+| [`relais/`](relais/index.md) | Relais publics : démarrage, reprise Dropbox, reprise cloud, modèle Gist, index. |
+| [`sauvegarde-modele.md`](sauvegarde-modele.md) | Modèle de sauvegarde mono-fichier `sujet-07/save-md/v1`, lisible par lien ou par Dropbox. |
 | [`prompts-images.md`](prompts-images.md) | Demandes et prompts de génération d'images (Qwen 2.1, Wan 2.2), avec paramètres. |
 | [`AMBIANCE.md`](AMBIANCE.md) | Images et musique facultatives : réglages, sources libres, formats de messages et banque de thèmes. |
 | [`worldbuilding/`](worldbuilding/README.md) | Base de connaissances : [personnages](worldbuilding/personnages/README.md), lieux, artefacts, concepts. |
-| [`assets/`](assets/README.md) | Images de la campagne, renommées et référencées dans la transcription. |
+
+Les fichiers propres à une campagne — transcription, état courant, derniers tours, images de référence — ne font pas partie du moteur public. Ils restent dans l'espace privé de la campagne et ne sont pas nécessaires pour lancer une nouvelle partie.
 
 ---
 
