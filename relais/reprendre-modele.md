@@ -5,7 +5,7 @@ stockage: externe
 relay_version: 1
 session: "{{SESSION}}"
 save_version: "{{SAVE_VERSION}}"
-engine_version: 3.1.2
+engine_version: 3.2.1
 engine_commit: "{{ENGINE_COMMIT}}"
 save_url: "{{SAVE_URL}}"
 dernier_tour: "{{LAST_TURN}}"

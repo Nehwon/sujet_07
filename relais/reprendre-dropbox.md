@@ -3,8 +3,8 @@ relais: reprise
 cercle: public
 stockage: dropbox
 relay_version: 1
-engine_version: 3.1.2
-engine_commit: 07c9d99
+engine_version: 3.2.1
+engine_commit: main
 dropbox_prefix: sujet-07-
 dropbox_index: index.md
 ---
@@ -43,7 +43,7 @@ Les fichiers `SPOILER/` sont les coulisses : lis-les pour maîtriser, ne les cit
 
 Si un lien est inaccessible, dis-le et demande le fichier. Ne compense jamais un fichier manquant par une invention.
 
-> Note de publication : les URLs pointent `main` pour rester utilisables dès la publication. Le front matter épingle `07c9d99` ; lors d'une publication, épingler le commit qui contient réellement `skill-dropbox/SKILL.md` et `skill-reprise/SKILL.md`.
+> Note de publication : les URLs pointent `main` pour rester utilisables dès la publication. Le front matter indique aussi `main` ; en phase 1, aucun commit GitHub n'est épinglé. Après publication, on pourra épingler le commit public si nécessaire.
 
 ## Trouver les campagnes
 

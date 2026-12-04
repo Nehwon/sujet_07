@@ -3,8 +3,8 @@ relais: demarrage
 cercle: public
 stockage: github
 relay_version: 1
-engine_version: 3.1.2
-engine_commit: 07c9d99
+engine_version: 3.2.1
+engine_commit: main
 genere_le: 2026-12-04
 ---
 
@@ -54,13 +54,13 @@ Appliquer `skill-demarrage/SKILL.md` :
 
 1. Rappeler le cadre : le joueur est le Sujet 07.
 2. Demander le sexe du Sujet 07 avant d'ouvrir la scène.
-3. Demander le réglage d'ambiance (voir la section ci-dessus).
-4. Ouvrir la chambre blanche ; Élise propose un prénom.
+3. Demander le réglage d'ambiance (voir la section ci-dessus) et **poser explicitement la question Dropbox** (voir ci-dessous). Ne pas se contenter de dire qu'on en reparlera.
+4. Ouvrir la chambre blanche ; Élise **propose** un prénom (elle ne demande pas au joueur de le choisir à sa place).
 5. Ne pas ouvrir la scène avant le choix du sexe.
 
 ## Sauvegarde Dropbox — proposition, pas obligation
 
-Après la session zéro — sexe, ambiance, prénom proposé par Élise — et **avant le premier choix de jeu**, proposer hors-jeu :
+Au démarrage, avec le sexe et l'ambiance, et **avant d'ouvrir la scène**, proposer hors-jeu :
 
 > « Veux-tu activer la sauvegarde Dropbox pour retrouver cette partie plus tard, même si tu joues plusieurs campagnes ? »
 
@@ -89,4 +89,4 @@ Ne jamais présenter Dropbox comme obligatoire. Ne jamais affirmer qu'un fichier
 
 ## Note de publication
 
-Les liens pointent la branche `main`. Le front matter épingle le commit `07c9d99` ; lors d'une publication, remplacer les URLs par le commit qui contient réellement `skill-dropbox/SKILL.md`.
+Les liens pointent la branche `main` pour rester utilisables dès la publication. Le front matter indique `main` : en phase 1, le relais n'épingle pas encore un commit GitHub. Après publication, on pourra épingler le commit public si nécessaire.

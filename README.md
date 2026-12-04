@@ -8,7 +8,7 @@ Moteur de campagne complet : skills, lore, scénario et relais pour jouer avec l
 
 <div align="center">
 
-![Version](https://img.shields.io/badge/version-3.2.0-blue?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-3.2.1-blue?style=for-the-badge)
 ![Langue](https://img.shields.io/badge/langue-fran%C3%A7ais-6f42c1?style=for-the-badge)
 ![Genre](https://img.shields.io/badge/genre-thriller%20SF-8a2be2?style=for-the-badge)
 ![Joueur](https://img.shields.io/badge/joueur-Sujet%2007-2ea44f?style=for-the-badge)

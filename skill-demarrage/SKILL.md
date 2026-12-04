@@ -73,7 +73,7 @@ Demander ensuite, en une seule phrase hors-jeu, le réglage d'ambiance : `(( Amb
 
 ## Étape 0 bis — Sauvegarde Dropbox (facultative)
 
-Après le choix du sexe et de l'ambiance, puis après l'ouverture où Élise propose le prénom, et **avant le premier choix de jeu**, proposer la sauvegarde Dropbox en hors-jeu :
+Après le choix du sexe et de l'ambiance, **avant d'ouvrir la scène** et avant le premier choix de jeu, proposer explicitement la sauvegarde Dropbox en hors-jeu. Ne pas se contenter d'annoncer qu'on en reparlera : poser la question maintenant.
 
 > « Veux-tu activer la sauvegarde Dropbox pour retrouver cette partie plus tard, même si tu joues plusieurs campagnes ? »
 
@@ -125,7 +125,7 @@ Puis seulement : la voix féminine, l'écran qui s'allume, la question « Peux-t
 
 ### Le prénom — proposé par Élise
 
-Après les premières répliques, Élise constate que le bracelet ne porte aucun prénom. Elle demande : « Comment veux-tu qu'on t'appelle ? » Le joueur choisit. Elle peut répéter le prénom pour le valider, mais ne l'impose pas et ne propose pas une liste fermée.
+Après les premières répliques, Élise constate que le bracelet ne porte aucun prénom. Elle **propose** un prénom, par exemple : « On pourrait t'appeler Will. Ça te va ? » Le joueur peut accepter, refuser ou proposer un autre prénom. Elle ne se contente pas de demander « Comment veux-tu qu'on t'appelle ? » et ne demande pas au joueur d'inventer le prénom à sa place. Elle ne l'impose pas et ne propose pas une liste fermée.
 
 ### Ce que le personnage peut déduire de lui-même
 
@@ -192,8 +192,8 @@ Le joueur débutant ne doit pas avoir à quémander ces informations. Le MJ les 
 
 ## Première session — déroulé conseillé
 
-1. **Rappel du cadre** : le joueur est le Sujet 07 ; choix du sexe avant l'ouverture.
-2. **Sauvegarde Dropbox (facultative)** : proposer, guider, vérifier, créer le dossier et charger `skill-dropbox` — sans bloquer si le joueur refuse.
+1. **Rappel du cadre et réglages** : le joueur est le Sujet 07 ; choix du sexe et de l'ambiance avant l'ouverture.
+2. **Sauvegarde Dropbox (facultative)** : poser explicitement la question, guider, vérifier, créer le dossier et charger `skill-dropbox` — sans bloquer si le joueur refuse.
 3. **Scène d'ouverture** : la chambre blanche, le réveil, la voix d'Élise.
 4. **Premier incident** : la voix, la porte, le dossier manquant, ou l'alarme.
 5. **Premier choix** : coopérer, cacher, enquêter, fuir.
