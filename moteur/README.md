@@ -32,6 +32,7 @@ scénario que celui qui a servi à l'écrire.
 | [`skill-demarrage/SKILL.md`](skill-demarrage/SKILL.md) | Protocole générique de démarrage d'une campagne. |
 | [`skill-reprise/SKILL.md`](skill-reprise/SKILL.md) | Reprise à partir d'un manifeste, d'un état et des derniers tours. |
 | [`skill-dropbox/SKILL.md`](skill-dropbox/SKILL.md) | Sauvegarde et reprise via Dropbox. |
+| [`skill-apprentissage/SKILL.md`](skill-apprentissage/SKILL.md) | Apprentissage à partir des exports : corrections au MJ, canon complémentaire, état. |
 | [`AMBIANCE.md`](AMBIANCE.md) | Protocole facultatif images et musique. |
 | [`sauvegarde-modele.md`](sauvegarde-modele.md) | Format de sauvegarde mono-fichier. |
 | [`relais/`](relais/index.md) | Relais de démarrage, reprise Dropbox, reprise cloud et modèle. |

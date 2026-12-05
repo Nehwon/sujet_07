@@ -264,6 +264,8 @@ Le personnage joueur reste toujours le Sujet 07, décrit dans [`campagnes/sujet-
 | [`campagnes/sujet-07/skill-sujet-07/SKILL.md`](campagnes/sujet-07/skill-sujet-07/SKILL.md) | Dossier détaillé sur le Sujet 07 : identité, capacités, limites, relations, chronologie, lacunes du canon et pistes non canon pour les combler. |
 | [`moteur/skill-reprise/SKILL.md`](moteur/skill-reprise/SKILL.md) | Procédure générique de reprise d'une campagne : manifeste, état, derniers tours, bloc A/B, sans état codé en dur. |
 | [`moteur/skill-dropbox/SKILL.md`](moteur/skill-dropbox/SKILL.md) | Stockage Dropbox : un dossier `sujet-07-<hash>` par campagne, `index.md`, sauvegardes datées, mode manuel. |
+| [`moteur/skill-apprentissage/SKILL.md`](moteur/skill-apprentissage/SKILL.md) | Apprentissage à partir des exports : corrections au MJ, canon complémentaire, changements d'état. |
+| [`campagnes/sujet-07/apprentissage.md`](campagnes/sujet-07/apprentissage.md) | Configuration de campagne du skill d'apprentissage : sources, dernier tour, destinations. |
 | [`moteur/relais/`](moteur/relais/index.md) | Relais publics : démarrage, reprise Dropbox, reprise cloud, modèle Gist, index. |
 | [`moteur/sauvegarde-modele.md`](moteur/sauvegarde-modele.md) | Modèle de sauvegarde mono-fichier `campagne/save-md/v1`, lisible par lien ou par Dropbox. |
 | [`campagnes/sujet-07/prompts-images.md`](campagnes/sujet-07/prompts-images.md) | Demandes et prompts de génération d'images (Qwen 2.1, Wan 2.2), avec paramètres. |
