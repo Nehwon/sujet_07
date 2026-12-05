@@ -40,11 +40,11 @@ Ne pas interrompre un dialogue pour générer une image. Finir le beat, puis pro
 
 ### 2.3 Ce qu'une image peut montrer
 
-L'image montre **ce que le Sujet 07 perçoit** : son point de vue, les personnes présentes, la lumière, les objets visibles. Elle ne montre pas :
+L'image montre **ce que le personnage joueur perçoit** : son point de vue, les personnes présentes, la lumière, les objets visibles. Elle ne montre pas :
 
 - un personnage caché ou absent ;
-- un document que le Sujet 07 n'a pas encore lu ;
-- une scène future ou une coulisse de `SPOILER/` ;
+- un document que le personnage joueur n'a pas encore lu ;
+- une scène future ou une coulisse de la campagne ;
 - un détail que le texte n'a pas encore révélé.
 
 Une image ne doit pas spoiler plus que la scène.
@@ -71,7 +71,7 @@ Lumière : [naturelle / écran / néon / lampe].
 À exclure : texte, watermark, photoréalisme, visage d'enfant réel, gore, sexualisation, anatomie héroïque.
 ```
 
-Pour le Sujet 07, rester en **illustration** : pas de rendu photoréaliste d'un enfant réel, pas de visage d'enfant existant, pas de tenue ou de pose sexualisée. Le bracelet médical reste au poignet droit ; les proportions restent celles d'un préadolescent.
+Si le personnage joueur est un enfant ou un adolescent, rester en **illustration** : pas de rendu photoréaliste d'un enfant réel, pas de visage d'enfant existant, pas de tenue ou de pose sexualisée. L'âge et les signes physiques sont fournis par le manifeste ou le module de campagne.
 
 ### 2.6 Limites des comptes et des outils
 
@@ -135,14 +135,14 @@ Les propositions ci-dessous sont des **repères d'ambiance**, pas un canon music
 
 | Moment | Pistes possibles |
 |---|---|
-| Réveil, chambre blanche | Ambient minimal, piano préparé, souffle de machine, battement de cœur discret. |
-| Examens, imagerie, bloc médical | Drone grave, nappe métallique, pulsation lente, électronique froide. |
-| Cafétéria, vie ordinaire | Jazz doux, soul, lo-fi, piano-bar, conversation en fond. |
+| Réveil, première scène | Ambient minimal, piano préparé, souffle de machine, battement de cœur discret. |
+| Examen médical, laboratoire | Drone grave, nappe métallique, pulsation lente, électronique froide. |
+| Repas, vie quotidienne | Jazz doux, soul, lo-fi, piano-bar, conversation en fond. |
 | Entraînement, arts martiaux | Percussions, taiko, basses profondes, rythme respiratoire. |
-| Studio, concert, salle polyvalente | Bach, Paganini, Bartók, Beethoven — *Lettre à Élise* ; le morceau joué est un événement de la scène. |
+| Studio, concert, salle polyvalente | Bach, Paganini, Bartók ; le morceau joué est un événement de la scène. |
 | Réseau, nuit, serveurs | Glitch, ambient industriel, bourdonnement de baies, signaux lointains. |
 | Archives, documents, enquête | Papier, horloge, violoncelle seul, piano retenu. |
-| Extérieur, plaine de l'Est lyonnais | Vent, oiseaux, cordes folk, silence large. |
+| Extérieur, paysage ouvert | Vent, oiseaux, cordes folk, silence large. |
 | Tension, fil rouge | Cordes basses, heartbeat, metal frotté, note tenue. |
 | Famille, deuil, souvenirs | Piano seul, violoncelle, mélodie simple, pas de crescendo. |
 | Fin de séance | Morceau calme et ouvert, ni résolution ni triomphe. |
@@ -160,7 +160,6 @@ Ces liens ouvrent une recherche YouTube, pas une vidéo figée : ils restent uti
 | Violoncelle, Bach | [Bach cello suite no 1](https://www.youtube.com/results?search_query=Bach+cello+suite+no+1) |
 | Violon, Paganini | [Paganini caprice 24 violin](https://www.youtube.com/results?search_query=Paganini+caprice+24+violin) |
 | Bartók, danses roumaines | [Bartok Romanian Folk Dances](https://www.youtube.com/results?search_query=Bartok+Romanian+Folk+Dances) |
-| Beethoven, *Lettre à Élise* | [Beethoven Fur Elise](https://www.youtube.com/results?search_query=Beethoven+Fur+Elise) |
 | Réseau, serveurs | [dark ambient server room](https://www.youtube.com/results?search_query=dark+ambient+server+room) |
 | Archives, enquête | [solo cello melancholy](https://www.youtube.com/results?search_query=solo+cello+melancholy) |
 | Extérieur, plaine | [wind field recording](https://www.youtube.com/results?search_query=wind+field+recording) |
@@ -169,7 +168,7 @@ Ces liens ouvrent une recherche YouTube, pas une vidéo figée : ils restent uti
 
 ### 3.6 Musique et canon
 
-La musique peut être un **indice** si la scène l'établit : un morceau que le Sujet 07 reconnaît, un air que quelqu'un siffle, une répétition au studio. Dans ce cas, le morceau est décrit dans le texte et peut devenir un fait de la campagne.
+La musique peut être un **indice** si la scène l'établit : un morceau que le personnage joueur reconnaît, un air que quelqu'un siffle, une répétition au studio. Dans ce cas, le morceau est décrit dans le texte et peut devenir un fait de la campagne.
 
 Hors de ce cas, la musique reste une **couleur**. Elle ne doit pas :
 
@@ -178,7 +177,7 @@ Hors de ce cas, la musique reste une **couleur**. Elle ne doit pas :
 - remplacer une scène ou un jet ;
 - imposer une émotion que le texte n'a pas construite.
 
-Les morceaux que le Sujet 07 joue dans la transcription sont canoniques. Les enregistrements proposés sont des interprétations, pas la version du personnage.
+Les morceaux que le personnage joueur joue dans la transcription sont canoniques. Les enregistrements proposés sont des interprétations, pas la version du personnage.
 
 ---
 
@@ -197,7 +196,7 @@ Les morceaux que le Sujet 07 joue dans la transcription sont canoniques. Les enr
 ```text
 🖼️ Illustration — Le couloir des archives
 [image ou lien]
-Prompt : couloir souterrain, néons bas, portes métalliques, un enfant de dos, illustration encrée, lavis froids.
+Prompt : couloir souterrain, néons bas, portes métalliques, une silhouette de dos, illustration encrée, lavis froids.
 Note : image d'ambiance, non canonique.
 ```
 
@@ -244,7 +243,7 @@ Le fichier de sauvegarde peut contenir une section `Ambiance` :
 - Réglage du joueur : images + musique, sur demande.
 ```
 
-Ne pas y mettre de secret MJ, de coulisse ou d'information que le Sujet 07 n'a pas découverte. Le fichier est lu par le joueur.
+Ne pas y mettre de secret MJ, de coulisse ou d'information que le personnage joueur n'a pas découverte. Le fichier est lu par le joueur.
 
 ---
 
@@ -253,7 +252,7 @@ Ne pas y mettre de secret MJ, de coulisse ou d'information que le Sujet 07 n'a p
 | À éviter | Pourquoi |
 |---|---|
 | Une image à chaque tour | La narration devient une galerie ; le texte passe au second plan. |
-| Une image de ce que le Sujet 07 ne voit pas | Elle spoile ou contredit la scène. |
+| Une image de ce que le personnage joueur ne voit pas | Elle spoile ou contredit la scène. |
 | Un visage d'enfant réel | Problème de droit à l'image et de sécurité. |
 | Une image photoréaliste d'un enfant | Risque de confusion avec une personne réelle ; rester en illustration. |
 | Un morceau imposé | Le joueur peut ne pas aimer, ne pas avoir de son, ou être dérangé. |
@@ -263,9 +262,13 @@ Ne pas y mettre de secret MJ, de coulisse ou d'information que le Sujet 07 n'a p
 
 ---
 
-## 8. Liens utiles
+## 8. Réglages de campagne
 
-- [`prompts-images.md`](prompts-images.md) — prompts et paramètres des images de la campagne.
-- [`assets/README.md`](assets/README.md) — images déjà référencées.
+Le manifeste de campagne peut déclarer un fichier `ambiance` (par exemple `ambiance.md`) qui précise les images autorisées, les références visuelles, les musiques canoniques et les interdits propres à la campagne. Charger ce fichier s'il existe ; il précise le protocole sans le remplacer.
+
+## 9. Liens utiles
+
 - [`skill-mj/SKILL.md`](skill-mj/SKILL.md) — conduite de maîtrise.
 - [`skill-demarrage/SKILL.md`](skill-demarrage/SKILL.md) — démarrage et réglages de partie.
+- [`gabarits/module-mj.md`](gabarits/module-mj.md) — gabarit de module de campagne.
+- [`gabarits/AGENTS-campagne.md`](gabarits/AGENTS-campagne.md) — gabarit de règles de campagne.
