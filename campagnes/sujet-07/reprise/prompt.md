@@ -66,11 +66,11 @@ DONNEES_SESSION>>>
 
 ## Ordre de lecture
 
-1. https://raw.githubusercontent.com/Nehwon/sujet_07/main/SPOILER/CANON-MJ.md
-2. https://raw.githubusercontent.com/Nehwon/sujet_07/main/SPOILER/ne-pas-reveler.md
-3. https://raw.githubusercontent.com/Nehwon/sujet_07/main/skill-reprise/SKILL.md
-4. https://raw.githubusercontent.com/Nehwon/sujet_07/main/skill-mj/SKILL.md
-5. https://raw.githubusercontent.com/Nehwon/sujet_07/main/LORE.md
+1. https://raw.githubusercontent.com/Nehwon/sujet_07/main/campagnes/sujet-07/SPOILER/CANON-MJ.md
+2. https://raw.githubusercontent.com/Nehwon/sujet_07/main/campagnes/sujet-07/SPOILER/ne-pas-reveler.md
+3. https://raw.githubusercontent.com/Nehwon/sujet_07/main/moteur/skill-reprise/SKILL.md
+4. https://raw.githubusercontent.com/Nehwon/sujet_07/main/moteur/skill-mj/SKILL.md
+5. https://raw.githubusercontent.com/Nehwon/sujet_07/main/campagnes/sujet-07/LORE.md
 6. https://gist.githubusercontent.com/.../sauvegarde.md
 
 ## Reprise

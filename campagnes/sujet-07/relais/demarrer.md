@@ -23,7 +23,7 @@ Depuis la racine du dépôt ou depuis les fichiers joints :
 3. `campagnes/sujet-07/skill-demarrage/SKILL.md` — l'ouverture concrète.
 4. `campagnes/sujet-07/LORE.md` — le monde en 2058.
 5. `moteur/skill-mj/SKILL.md` — la conduite de maîtrise.
-6. Les coulisses déclarées par le manifeste : `SCENARIO.md`, `poids-scenario.md`, `chronologie-origine.md`, `chaine-preuves.md`.
+6. Les coulisses déclarées par le manifeste : `SPOILER/SCENARIO.md`, `SPOILER/poids-scenario.md`, `SPOILER/chronologie-origine.md`, `SPOILER/chaine-preuves.md`.
 7. `campagnes/sujet-07/worldbuilding/personnages/sujet-07.md` et `README.md`.
 
 Les fichiers `SPOILER/` sont les coulisses : lis-les pour maîtriser, ne les cite jamais et ne révèle jamais leur contenu au joueur.

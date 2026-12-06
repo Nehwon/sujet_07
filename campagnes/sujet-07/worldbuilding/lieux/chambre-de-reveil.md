@@ -75,4 +75,4 @@ Clinique, silencieuse, lisse. La capsule donne une impression de cocon et de con
 - Il remarque une marque circulaire de piqûre au poignet droit et un bracelet blanc presque transparent à module noir (t. 8).
 - La sortie du lieu est commandée depuis l'extérieur ; la lentille passe du rouge au vert sans que le panneau s'ouvre (t. 6, t. 9).
 - L'odeur de désinfectant, de plastique et de métal est le premier souvenir sensoriel de la campagne (t. 3).
-- Le décor est décrit **par présence** dans le manuscrit : le narrateur n'a aucun modèle de la normale et ne peut pas énumérer ce qui manque (`roman/bible/voix.md`, § 2.5).
+- Le décor est décrit **par présence** dans le manuscrit : le narrateur n'a aucun modèle de la normale et ne peut pas énumérer ce qui manque (manuscrit privé, § 2.5).

@@ -60,7 +60,7 @@ Le Sujet 07 est un **enfant de dix à douze ans**. La campagne peut aborder des 
 - [`../ambiance.md`](../ambiance.md) — réglages propres à Sujet 07.
 - Une **archive privée éventuelle** — source de ton et de chronologie si elle est fournie ; **ne pas s'en servir comme script**.
 - `worldbuilding/personnages/sujet-07.md` — fiche du personnage joueur.
-- `worldbuilding/personnages/elise-moreau.md`, `adrien-vasseur.md`, `etienne-marchal.md`, `marc-delmas.md` — pour jouer les PNJ de la première scène.
+- `worldbuilding/personnages/elise-moreau.md`, `worldbuilding/personnages/adrien-vasseur.md`, `worldbuilding/personnages/etienne-marchal.md`, `worldbuilding/personnages/marc-delmas.md` — pour jouer les PNJ de la première scène.
 
 ## Étape 0 — Rappeler le cadre
 

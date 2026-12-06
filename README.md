@@ -8,7 +8,7 @@ Moteur de campagne complet : skills, lore, scénario et relais pour jouer avec l
 
 <div align="center">
 
-![Version](https://img.shields.io/badge/version-4.0.0-blue?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-4.0.1-blue?style=for-the-badge)
 ![Langue](https://img.shields.io/badge/langue-fran%C3%A7ais-6f42c1?style=for-the-badge)
 ![Genre](https://img.shields.io/badge/genre-thriller%20SF-8a2be2?style=for-the-badge)
 ![Joueur](https://img.shields.io/badge/joueur-Sujet%2007-2ea44f?style=for-the-badge)
@@ -138,7 +138,7 @@ Le texte doit tenir seul : une image ou un thème ne remplace jamais une descrip
 **Avec Dropbox.** Si Dropbox est connecté à ChatGPT :
 
 ```text
-lis https://raw.githubusercontent.com/Nehwon/sujet_07/main/relais/reprendre-dropbox.md https://raw.githubusercontent.com/Nehwon/sujet_07/main/campagnes/sujet-07/manifeste.md
+lis https://raw.githubusercontent.com/Nehwon/sujet_07/main/moteur/relais/reprendre-dropbox.md https://raw.githubusercontent.com/Nehwon/sujet_07/main/campagnes/sujet-07/manifeste.md
 ```
 
 Le relais liste les dossiers de campagne, lit les `index.md` et propose les parties trouvées. Le joueur choisit ; l'IA ne devine pas. Un dossier = une campagne, ce qui permet de jouer plusieurs parties en parallèle.
@@ -146,7 +146,7 @@ Le relais liste les dossiers de campagne, lit les `index.md` et propose les part
 **Avec un autre stockage.** Gist, OneDrive, Google Drive, Nextcloud, Dropbox par lien… Il faut une **URL directe** vers la sauvegarde, puis :
 
 ```text
-lis https://raw.githubusercontent.com/Nehwon/sujet_07/main/relais/reprendre-cloud.md https://raw.githubusercontent.com/Nehwon/sujet_07/main/campagnes/sujet-07/manifeste.md URL_DE_VOTRE_SAUVEGARDE
+lis https://raw.githubusercontent.com/Nehwon/sujet_07/main/moteur/relais/reprendre-cloud.md https://raw.githubusercontent.com/Nehwon/sujet_07/main/campagnes/sujet-07/manifeste.md URL_DE_VOTRE_SAUVEGARDE
 ```
 
 Le premier lien charge la procédure de reprise ; le deuxième pointe le manifeste Sujet 07 ; le troisième est la sauvegarde de votre partie. C'est la seule valeur propre à votre partie : le manifeste et le relais sont déjà complets.
@@ -166,7 +166,7 @@ Le MJ reprend au dernier tour joué. Pour une nouvelle session, utilisez un rela
 Si le moteur a changé alors que la campagne est déjà ouverte dans la conversation, rechargez-le sans rejouer la scène :
 
 ```text
-lis https://raw.githubusercontent.com/Nehwon/sujet_07/main/relais/mettre-a-jour.md
+lis https://raw.githubusercontent.com/Nehwon/sujet_07/main/moteur/relais/mettre-a-jour.md
 ```
 
 Un seul lien suffit : aucune URL de manifeste, de sauvegarde ou d'état à fournir. Le relais remplace les règles et les skills du moteur, mais conserve la scène, les PNJ, les objets, les relations et les secrets déjà révélés. Il reprend au dernier tour joué. Il ne redémarre pas la campagne et ne modifie pas rétroactivement les faits établis.
