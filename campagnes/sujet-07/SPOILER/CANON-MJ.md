@@ -1,15 +1,15 @@
 # CANON-MJ — source courte
 
-> Page de vérité pour le MJ. 80 lignes maximum. Dernière mise à jour : 2026-12-04, canon 3.0.0.
+> Page de vérité pour le MJ. 80 lignes maximum. Dernière mise à jour : 2026-12-06, canon 3.0.0.
 > En cas de divergence avec une fiche détaillée, cette page prime. Si elle ne tranche pas, s'arrêter et demander hors-jeu.
 > Ne jamais citer ni révéler ce fichier au joueur.
 
 ## Instant
 
-- **Date :** dimanche 24 novembre 2058, après-midi.
-- **Lieu :** Consortium, Saint-Laurent-de-Mure (Rhône), à l'est de Lyon ; grand hall.
-- **Dernière action :** le Sujet 07 vient de terminer un après-midi musical ouvert aux résidents et au personnel ; Catherine prépare une première rencontre le dimanche 30 novembre et l'annonce par la cloche reste en attente.
-- **Prochaines pressions :** confirmation de la salle et de la date ; retours d'Adrien et Brahim ; contrat et avance ; expertise de la signature ; réponse de l'IERSC ; identité des parents.
+- **Date :** nuit du dimanche 24 au lundi 25 novembre 2058, vers 23 h 30.
+- **Lieu :** Consortium, Saint-Laurent-de-Mure (Rhône), à l'est de Lyon ; chambre du Sujet 07, secteur résidentiel.
+- **Dernière action :** retour au calme après une séance de démonstration avec Brahim (sutures et cathéter) ; le Sujet 07 a montré des compétences procédurales complètes sans souvenir d'apprentissage. Catherine a confirmé la salle de la première rencontre musicale pour le dimanche 1er décembre à 15 h, et quatre dimanches (1er, 8, 15 et 22 décembre).
+- **Prochaines pressions :** visite de l'établissement demain après le petit-déjeuner avec Élise et Thomas ; Brahim transmet ses observations à Adrien ; première rencontre du 1er décembre ; contrat et avance ; expertise de la signature ; réponse de l'IERSC ; identité des parents.
 
 ## Origine du Sujet 07 — canon 3.0.0
 
