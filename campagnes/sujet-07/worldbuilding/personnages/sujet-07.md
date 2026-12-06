@@ -200,3 +200,11 @@ Son arc va du cobaye qui subit des examens à l'enquêteur qui décide de ce qu'
 - Se voit proposer un **statut de jeune résident** avec allocation et avance (t. 799-800).
 - Organisation du thé diplomatique du 22/11 à 17 h et démonstration musicale (t. 854-872).
 - Séance de travail physique avec Thomas dans le jardin intérieur, puis deux passes d'armes contrôlées ; Thomas salue son niveau et promet des « surprises » (t. 876-901).
+
+## Mise à jour — nuit du 24 au 25 novembre 2058
+
+- **Compétences procédurales complètes.** Dans son état de conscience altéré, le Sujet 07 découvre qu'il dispose de gestes moteurs complets sans aucun souvenir de les avoir appris (t. 1081-1105). Il améliore surtout l'organisation et la mobilisation de ses connaissances connues ; il **n'obtient pas de savoir extérieur** (le corpus de 4e année de médecine reste à environ 18 %).
+- **Démonstration au secteur médical (salle de consultation 2), devant Brahim Malime** : point simple séparé, surjet simple (point continu), surjet spiralé — trois gestes différents réussis sans démonstration préalable — puis pose de cathéter veineux périphérique sur une veine difficile, **échouée à la première tentative puis réussie à la seconde** avec un ajustement spontané.
+- **Limites.** Le geste n'est pas infaillible et ne prouve pas une maîtrise clinique. Le Sujet 07 ne dispose pas d'un retour conscient précis de l'erreur : c'est le simulateur qui l'a signalée ; l'ajustement est venu avec le geste, sans analyse consciente préalable.
+- **Documentation.** Avec l'accord du Sujet 07, Brahim photographie les quatre supports et note les conditions de chaque essai, en séparant l'observé du déclaré. Il informera **Adrien** le lendemain et propose qu'Adrien vienne en discuter. Il promet de ne pas transformer cela en examen permanent.
+- **Reprise.** Le Sujet 07 rentre à pied dans sa chambre ; la nuit du 24 au 25 novembre n'est pas encore jouée (tour 1105).

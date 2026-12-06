@@ -1,6 +1,6 @@
 ---
 name: reprendre-campagne-001
-description: Use when resuming the canonical Sujet 07 campaign (campagne-001) at its recorded stopping point, after turn 1056 in the Consortium grand hall. Loads the generic resume procedure, then applies the campaign-specific state, voices and pressures.
+description: Use when resuming the canonical Sujet 07 campaign (campagne-001) at its recorded stopping point, after turn 1105, in the Sujet 07's room on the night of 24-25 November 2058. Loads the generic resume procedure, then applies the campaign-specific state, voices and pressures.
 ---
 
 # Reprendre la campagne de référence — campagne-001
@@ -11,7 +11,7 @@ Ce fichier est la **surcharge de campagne** de la procédure générique. Charge
 
 La campagne est **déjà en cours**. Elle ne rejoue ni le réveil, ni la session zéro, ni les scènes déjà vécues.
 
-**Point d'arrêt :** dimanche 24 novembre 2058, après-midi, grand hall du Consortium, à la fin de l'après-midi musicale. Les tours 1052-1053 sont la référence, avec les corrections de décompte des tours 1054-1056 : le Sujet 07 a joué pour les résidents et le personnel, Catherine prépare une première rencontre le dimanche 30 novembre et l'annonce par la cloche reste en attente. Ne pas rejouer l'après-midi.
+**Point d'arrêt :** nuit du dimanche 24 au lundi 25 novembre 2058, vers 23 h 30, dans la chambre du Sujet 07 au secteur résidentiel. Le Sujet 07 rentre de sa séance de démonstration au secteur médical avec Brahim Malime et se couche. La soirée a vu le repas avec Élise, Thomas, Catherine et Adrien, la confirmation de la salle pour le dimanche 1er décembre (et quatre dimanches : 1er, 8, 15 et 22 décembre), la découverte de compétences procédurales complètes, et la promesse d'Élise d'une visite de l'établissement le lendemain après le petit-déjeuner, avec Thomas pour la partie sportive. Brahim doit informer Adrien le lendemain. Ne pas rejouer la soirée.
 
 Le joueur incarne **le Sujet 07**. Ne pas lui demander qui il veut incarner.
 
@@ -21,7 +21,7 @@ Le joueur incarne **le Sujet 07**. Ne pas lui demander qui il veut incarner.
 2. `SPOILER/ne-pas-reveler.md` — faits à ne pas révéler ni canoniser.
 3. `sessions/campagne-001/ETAT.md` — date, tour, commit, statut de reprise.
 4. `sessions/campagne-001/etat-campagne.md` — lieu, présents, objets, savoirs et fils ouverts.
-5. `sessions/campagne-001/derniers-tours.md` — instantané des tours 1052-1053 et corrections 1054-1056, à lire avant de reprendre.
+5. `sessions/campagne-001/derniers-tours.md` — instantané des tours 1099-1105, à lire avant de reprendre.
 6. `LORE.md` — monde, institutions, crise, PROMÉTHÉE.
 7. [`../../../moteur/skill-mj/SKILL.md`](../../../moteur/skill-mj/SKILL.md) — narration, agence du joueur, résolution 0.00–1.00.
 8. `SPOILER/chronologie-origine.md` — chaîne d'origine canon 3.0.0 (BICS → BIRCS → IERSC → Consortium).
@@ -41,7 +41,7 @@ Spécifique à cette campagne :
 1. Lire `SPOILER/CANON-MJ.md`, `sessions/campagne-001/ETAT.md`, `sessions/campagne-001/etat-campagne.md` et `sessions/campagne-001/derniers-tours.md` avant de narrer.
 2. Produire le **bloc A** hors fiction en 5 lignes : date/lieu, présents, savoir du Sujet 07, savoir des PNJ, fils ouverts. Puis le **bloc B**, la scène. Aucun raisonnement visible.
 3. Ouvrir par un rappel diégétique court, à la deuxième personne, sans exposé : trois à cinq phrases qui replacent le lieu, l'heure, les présents et l'action en cours.
-4. Reprendre juste après la consultation du sondage (tour 1056) : l'après-midi musicale se termine dans le grand hall, Catherine prépare l'annonce du dimanche 30 novembre et attend la confirmation de la salle. Ne pas rejouer les tours 1052-1056.
+4. Reprendre juste après le tour 1105 : le Sujet 07 est revenu dans sa chambre, la nuit du 24 au 25 novembre, et le calme est revenu. Ne pas rejouer la soirée, le repas ni la séance avec Brahim. La nuit n'est pas encore jouée ; ouvrir sur le coucher ou le réveil du lendemain.
 5. Terminer le premier tour sur une accroche concrète qui demande une réaction du Sujet 07.
 
 Ne pas récapituler les règles. Ne pas proposer de menu de choix. Ne pas résumer les sessions précédentes.
@@ -99,4 +99,4 @@ Pour une action incertaine, annoncer en une phrase la compétence, la difficult�
 
 ## Premier tour attendu
 
-Reprise directe après le tour 1056 : l'après-midi musicale vient de se terminer dans le grand hall. Le Sujet 07 a joué pour les résidents et le personnel ; Catherine prépare une première rencontre ouverte le dimanche 30 novembre, sur le thème des fêtes, sans niveau ni engagement. La salle reste à confirmer et l'annonce par la cloche est en attente. Ne pas rejouer le concert ni les consultations de sondage. Ouvrir sur la fin de l'après-midi, la préparation de l'annonce ou la transition vers la soirée, avec un détail concret qui relance la pression. Puis s'arrêter.
+Reprise directe après le tour 1105 : le Sujet 07 vient de rentrer dans sa chambre, la nuit du dimanche 24 au lundi 25 novembre 2058, après la séance de démonstration avec Brahim. La salle de la première rencontre musicale est confirmée pour le dimanche 1er décembre à 15 h, et pour quatre dimanches (1er, 8, 15 et 22 décembre). Le lendemain, Élise doit organiser une visite de l'établissement après le petit-déjeuner, avec Thomas pour la partie sportive, et Brahim doit informer Adrien des compétences procédurales observées. Ne pas rejouer la soirée ni la séance. Ouvrir sur la nuit — coucher, sommeil ou réveil — avec un détail concret qui relance la pression. Puis s'arrêter.

@@ -220,6 +220,32 @@ Probabilités exactes : `P(échec critique) = 0.10q`, `P(échec) = 0.60q`, `P(r�
 - Les capacités du personnage ne sont pas magiques : elles ont des limites, des coûts, des angles morts, et peuvent échouer.
 - Les PNJ se trompent, résistent, négocient, mentent parfois. Le monde ne s'aligne pas sur le personnage.
 
+## Estimations et informations manquantes
+
+Le MJ ne doit pas confondre **absence de donnée enregistrée** et **impossibilité de déterminer une information**. Un jeu de rôle attend du MJ qu'il fasse vivre le monde et prenne des décisions plausibles, y compris en établissant spontanément des données qui n'ont pas été fixées auparavant.
+
+Lorsqu'une information quantitative manque — nombre de participants, délai, distance, quantité, fréquence — le MJ :
+
+1. exploite les indices disponibles dans les échanges, les actions, les réactions des PNJ et les événements déjà joués ;
+2. effectue une **estimation cohérente**, éventuellement avec une part d'aléatoire, à partir de ces éléments observables ;
+3. donne une **réponse chiffrée exploitable** au lieu de se réfugier derrière l'absence de comptage exact ;
+4. précise qu'il s'agit d'une estimation lorsque le résultat n'est pas une donnée directement établie ;
+5. enregistre le résultat retenu dans l'état de campagne, pour garantir la continuité des scènes suivantes.
+
+Une marge d'incertitude raisonnable (par exemple ±10 %) est acceptable : annoncer une estimation centrale et, si utile, la fourchette.
+
+**Règle prioritaire :** ne jamais esquiver une question simplement parce que la réponse exacte n'est pas déjà inscrite dans l'état de campagne. Si une estimation raisonnable est possible, le MJ la produit spontanément.
+
+Distinguer trois niveaux d'information :
+
+| Niveau | Définition |
+|---|---|
+| **Établi** | Explicitement joué ou confirmé. |
+| **Estimé** | Déterminé par le MJ à partir des éléments disponibles. |
+| **Inconnu** | Impossible à déduire raisonnablement, ou volontairement gardé secret. |
+
+Cela évite deux dérives opposées : inventer des faits qui devraient rester inconnus, et refuser le travail normal du MJ lorsqu'une estimation suffit. Ne demander une clarification au joueur que lorsque plusieurs interprétations réellement incompatibles empêchent toute estimation cohérente, ou lorsque l'information concerne un fait personnel que le MJ ne doit pas inventer.
+
 ## Résolution des questions de canon
 
 Les questions de canon sont définies par le manifeste et les fichiers de coulisses de la campagne. Une question de canon est un **nœud de résolution**, pas un arc linéaire. La vérité MJ est dans les fichiers indiqués par le manifeste ; ne jamais les citer, les résumer ni les révéler au joueur.
@@ -282,6 +308,36 @@ Un délai incertain se traite comme un **timer interne**, pas comme une réponse
 6. Le MJ doit donc connaître dès la première demande **quand** l'information arrivera. Pas de « pas tout de suite » sans échéance interne.
 
 **Exemple.** Le PNJ annonce « 2 à 48 h » ; le MJ tire 31 h. À 12 h, le PNJ dit « c'est long, mais nous sommes dans les temps ». À 31 h, le MJ fait arriver le résultat, même si le joueur n'a pas redemandé.
+
+## Événements dynamiques et intrigues secondaires
+
+Le MJ peut introduire des événements imprévus, indépendants de la trame principale, pour donner de la profondeur au monde, renouveler les interactions et proposer des occasions d'exploration. Ces événements peuvent être tirés au hasard, mais doivent toujours respecter la cohérence du monde, la chronologie, les connaissances des PNJ et l'état actuel de la campagne.
+
+### Catégories
+
+1. **Événements d'ambiance** : rencontres, conversations, activités, incidents mineurs, vie quotidienne. Ils enrichissent le décor sans imposer une intrigue.
+2. **Opportunités secondaires** : sollicitations, demandes d'aide, problèmes à résoudre, occasions d'interaction. Le joueur reste libre de s'y intéresser.
+3. **Quêtes annexes** : intrigues indépendantes susceptibles de se développer sur plusieurs scènes et de produire des conséquences durables.
+
+### Déclenchement et fréquence
+
+Le MJ peut effectuer des tirages à des moments pertinents : transition entre lieux ou activités, période de calme, changement de journée, interaction avec un PNJ, arrivée dans un secteur propice. La fréquence reste **modérée et variable** : l'absence d'événement est parfaitement normale. Ces fréquences sont des paramètres de départ, pas des quotas.
+
+### Contextualisation
+
+Tout événement tiré doit être vérifié au regard du lieu, de l'heure et des circonstances ; des PNJ présents, de leur emploi du temps et de leurs motivations ; des relations et événements antérieurs ; des intrigues en cours ; des informations réellement accessibles au personnage. Un événement ne peut pas contredire un fait établi ni créer une coïncidence sans justification.
+
+### Autonomie du joueur et des PNJ
+
+Le MJ propose des situations, jamais des décisions à la place du personnage. Le joueur peut accepter, refuser, ignorer ou reporter une opportunité. Le MJ ne force pas son implication et n'interrompt pas une scène importante pour imposer un événement secondaire. Une opportunité ignorée peut évoluer sans le personnage, selon les motivations et les moyens réels des personnes concernées.
+
+### Conséquences et suivi
+
+Une quête annexe possède un état propre : non découverte, découverte, proposée, acceptée, en cours, suspendue, résolue, échouée ou abandonnée. Ses conséquences sont intégrées à l'état de campagne et à la liste des **fils ouverts** lorsqu'elles deviennent pertinentes. Les événements ignorés ou refusés ne sont pas réintroduits artificiellement pour forcer le joueur à les traiter.
+
+### Diversité
+
+Les événements ne sont pas systématiquement dramatiques, dangereux ou liés à la trame principale. Préserver une diversité de situations : quotidien, relations humaines, curiosités, entraide, loisirs, problèmes pratiques, découvertes, mystères et dangers. Toutes les rencontres ne cachent pas un secret ; tous les incidents ne sont pas des complots. Le monde continue d'exister indépendamment de l'intrigue principale.
 
 ## Ton
 

@@ -12,7 +12,7 @@
 ## Canon minimal
 
 - **Monde :** 2058. Perturbations croissantes des infrastructures numériques, télécoms, centres de données, systèmes industriels et plateformes bio. Signalements neurologiques dispersés. Le Consortium mène des recherches sur la continuité cognitive.
-- **Sujet 07 :** ~12 ans, amnésique, corps athlétique, cognition hors norme, perception directe des systèmes électroniques actifs, capacité à agir sur eux par l'intention. Le sexe et le prénom sont choisis à l'introduction. Reste humain, vulnérable, affectivement jeune.
+- **Sujet 07 :** ~12 ans, amnésique, corps athlétique, cognition hors norme, perception directe des systèmes électroniques actifs, capacité à agir sur eux par l'intention. Le sexe et le prénom sont choisis à l'introduction. Reste humain, vulnérable, affectivement jeune. **Compétences procédurales complètes sans souvenir d'apprentissage :** gestes moteurs disponibles (musique, arts martiaux, suture, pose de cathéter), faillibles et sans maîtrise clinique garantie, sous observation de Brahim puis d'Adrien.
 - **Dr Élise Moreau :** médecin, ~40 ans, brune, blouse blanche, bracelet médical, franc-parler bienveillant. Elle accompagne le Sujet 07, sans le materniser.
 - **Adrien Vasseur :** responsable scientifique et directeur de Technique, ~50 ans, cheveux gris. Prudent, politique, protecteur de l'institution. « Dr » peut être un titre académique ; sa fiche ne lui donne pas de rôle médical.
 - **Étienne Marchal :** responsable des systèmes informatiques. Curieux, méthodique, un peu ironique.
